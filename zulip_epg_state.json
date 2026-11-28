@@ -282,14 +282,6 @@
           "title": "<t:1795903200:t> (17:00 ET) WWE Survivor Series War Games"
         },
         {
-          "display_title": "6:00 AM <t:1795878000:t> (10:00 ET) Prelims Kabayel vs Hysa",
-          "slot": "PPV 04",
-          "slot_norm": "PPV 4",
-          "start": "2026-11-28T12:00:00-05:00",
-          "stop": "2026-11-29T00:00:00-05:00",
-          "title": "<t:1795878000:t> (10:00 ET) Prelims Kabayel vs Hysa"
-        },
-        {
           "display_title": "6:00 AM <t:1795881600:t> (11:00 ET) Musas Fight Night 4 Loriga vs Cariaco",
           "slot": "PPV 05",
           "slot_norm": "PPV 5",
@@ -306,12 +298,12 @@
           "title": "<t:1795885200:t> (12:00 ET) KOK Fight Night"
         },
         {
-          "display_title": "6:00 AM <t:1795885200:t> (12:00 ET) Memphis Wrestling Thanksgiving Little Boogeyman",
+          "display_title": "6:00 AM <t:1795885200:t> (12:00 ET) CANCELLED Memphis Wrestling Thanksgiving Little Boogeyman",
           "slot": "PPV 07",
           "slot_norm": "PPV 7",
           "start": "2026-11-28T12:00:00-05:00",
           "stop": "2026-11-29T00:00:00-05:00",
-          "title": "<t:1795885200:t> (12:00 ET) Memphis Wrestling Thanksgiving Little Boogeyman"
+          "title": "<t:1795885200:t> (12:00 ET) CANCELLED Memphis Wrestling Thanksgiving Little Boogeyman"
         },
         {
           "display_title": "6:00 AM <t:1795888800:t> (13:00 ET) Kabayel vs Hysa",
@@ -402,14 +394,6 @@
           "title": "<t:1795903200:t> (17:00 ET) WWE Survivor Series War Games"
         },
         {
-          "display_title": "6:00 AM <t:1795878000:t> (10:00 ET) Prelims Kabayel vs Hysa",
-          "slot": "PPV B 04",
-          "slot_norm": "PPV B 4",
-          "start": "2026-11-28T12:00:00-05:00",
-          "stop": "2026-11-29T00:00:00-05:00",
-          "title": "<t:1795878000:t> (10:00 ET) Prelims Kabayel vs Hysa"
-        },
-        {
           "display_title": "6:00 AM <t:1795881600:t> (11:00 ET) Musas Fight Night 4 Loriga vs Cariaco",
           "slot": "PPV B 05",
           "slot_norm": "PPV B 5",
@@ -426,12 +410,12 @@
           "title": "<t:1795885200:t> (12:00 ET) KOK Fight Night"
         },
         {
-          "display_title": "6:00 AM <t:1795885200:t> (12:00 ET) Memphis Wrestling Thanksgiving Little Boogeyman",
+          "display_title": "6:00 AM <t:1795885200:t> (12:00 ET) CANCELLED Memphis Wrestling Thanksgiving Little Boogeyman",
           "slot": "PPV B 07",
           "slot_norm": "PPV B 7",
           "start": "2026-11-28T12:00:00-05:00",
           "stop": "2026-11-29T00:00:00-05:00",
-          "title": "<t:1795885200:t> (12:00 ET) Memphis Wrestling Thanksgiving Little Boogeyman"
+          "title": "<t:1795885200:t> (12:00 ET) CANCELLED Memphis Wrestling Thanksgiving Little Boogeyman"
         },
         {
           "display_title": "6:00 AM <t:1795888800:t> (13:00 ET) Kabayel vs Hysa",
@@ -512,13 +496,21 @@
           "start": "2026-11-28T12:00:00-05:00",
           "stop": "2026-11-29T00:00:00-05:00",
           "title": "<t:1795907700:t> (18:15 ET) USAC Turkey Night Grand Prix Ventura"
+        },
+        {
+          "display_title": "6:00 AM <t:1795888800:t> (13:00 ET) Kabayel vs Hysa",
+          "slot": "PPV C 005",
+          "slot_norm": "PPV C 5",
+          "start": "2026-11-28T12:00:00-05:00",
+          "stop": "2026-11-29T00:00:00-05:00",
+          "title": "<t:1795888800:t> (13:00 ET) Kabayel vs Hysa"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 644368202,
-      "message_timestamp": 1795876234,
+      "message_id": 644421884,
+      "message_timestamp": 1795908627,
       "timezone": "America/New_York",
-      "updated_at": "2026-11-28T17:00:57.607939+00:00"
+      "updated_at": "2026-11-28T23:47:51.286706+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
