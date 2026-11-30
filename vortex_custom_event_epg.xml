@@ -9622,7 +9622,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001:</display-name>
+    <display-name>PPV C 001: 13:00 Day Three | TV Table | Full Session | Mosconi Cup</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
@@ -16864,6 +16864,11 @@
   </programme>
   <programme start="20261129120000 -0500" stop="20261130000000 -0500" channel="custom.PAY.PER.VIEW.PPV.26">
     <title>6:00 AM &lt;t:1795964400:t&gt; (10:00 ET) UFC Fight Nigh - Special Feed</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261129120000 -0500" stop="20261130000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
+    <title>6:00 AM &lt;t:1795975200:t&gt; (13:00 ET) Day Three \| TV Table \| Full Session \| Mosconi Cup</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
