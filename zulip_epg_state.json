@@ -4,19 +4,35 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796061600:t> (13:00 ET) Millbridge Speedway",
+          "display_title": "6:00 AM <t:1796086500:t> (19:55 ET) iRacing Pro Series \\| Sprint Car",
+          "slot": "DIRT 01",
+          "slot_norm": "DIRT 1",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796086500:t> (19:55 ET) iRacing Pro Series \\| Sprint Car"
+        },
+        {
+          "display_title": "6:00 AM <t:1796086800:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
           "start": "2026-11-30T12:00:00-05:00",
           "stop": "2026-12-01T00:00:00-05:00",
-          "title": "<t:1796061600:t> (13:00 ET) Millbridge Speedway"
+          "title": "<t:1796086800:t> (20:00 ET) iRacing"
+        },
+        {
+          "display_title": "6:00 AM <t:1796086500:t> (19:55 ET) iRacing Pro Series \\| Sprint Car",
+          "slot": "DIRT C 01",
+          "slot_norm": "DIRT C 1",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796086500:t> (19:55 ET) iRacing Pro Series \\| Sprint Car"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 644630622,
-      "message_timestamp": 1796014849,
+      "message_id": 644872943,
+      "message_timestamp": 1796072461,
       "timezone": "America/New_York",
-      "updated_at": "2026-11-30T11:56:00.314549+00:00"
+      "updated_at": "2026-12-01T02:44:24.369890+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,6 +128,86 @@
       "channel": "paramount",
       "events": [
         {
+          "display_title": "6:00 AM <t:1796047200:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
+          "slot": "PARAMOUNT 001",
+          "slot_norm": "PARAMOUNT 1",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796047200:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+        },
+        {
+          "display_title": "6:00 AM <t:1796054400:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
+          "slot": "PARAMOUNT 002",
+          "slot_norm": "PARAMOUNT 2",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796054400:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+        },
+        {
+          "display_title": "6:00 AM <t:1796058000:t> (12:00 ET) CBS Sports HQ: Just Football",
+          "slot": "PARAMOUNT 003",
+          "slot_norm": "PARAMOUNT 3",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796058000:t> (12:00 ET) CBS Sports HQ: Just Football"
+        },
+        {
+          "display_title": "6:00 AM <t:1796059200:t> (12:20 ET) Serie A: Lecce vs Atalanta",
+          "slot": "PARAMOUNT 004",
+          "slot_norm": "PARAMOUNT 4",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796059200:t> (12:20 ET) Serie A: Lecce vs Atalanta"
+        },
+        {
+          "display_title": "6:00 AM <t:1796065200:t> (14:00 ET) CBS Sports HQ: College Football Insiders",
+          "slot": "PARAMOUNT 005",
+          "slot_norm": "PARAMOUNT 5",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796065200:t> (14:00 ET) CBS Sports HQ: College Football Insiders"
+        },
+        {
+          "display_title": "6:00 AM <t:1796067300:t> (14:35 ET) Serie A: Cagliari vs Milan",
+          "slot": "PARAMOUNT 006",
+          "slot_norm": "PARAMOUNT 6",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796067300:t> (14:35 ET) Serie A: Cagliari vs Milan"
+        },
+        {
+          "display_title": "6:00 AM <t:1796068800:t> (15:00 ET) CBS Sports HQ: This Just In",
+          "slot": "PARAMOUNT 007",
+          "slot_norm": "PARAMOUNT 7",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796068800:t> (15:00 ET) CBS Sports HQ: This Just In"
+        },
+        {
+          "display_title": "6:00 AM <t:1796072400:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
+          "slot": "PARAMOUNT 008",
+          "slot_norm": "PARAMOUNT 8",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796072400:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
+        },
+        {
+          "display_title": "6:00 AM <t:1796079600:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
+          "slot": "PARAMOUNT 009",
+          "slot_norm": "PARAMOUNT 9",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796079600:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
+        },
+        {
+          "display_title": "6:00 AM <t:1796086800:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
+          "slot": "PARAMOUNT 010",
+          "slot_norm": "PARAMOUNT 10",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796086800:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+        },
+        {
           "display_title": "6:00 AM <t:1796059200:t> (12:20 ET) Lecce vs Atalanta",
           "slot": "PARAMOUNT B 001",
           "slot_norm": "PARAMOUNT B 1",
@@ -126,13 +222,29 @@
           "start": "2026-11-30T12:00:00-05:00",
           "stop": "2026-12-01T00:00:00-05:00",
           "title": "<t:1796067300:t> (14:35 ET) Cagliari vs Milan"
+        },
+        {
+          "display_title": "6:00 AM <t:1796059200:t> (12:20 ET) Serie A: Lecce vs Atalanta",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796059200:t> (12:20 ET) Serie A: Lecce vs Atalanta"
+        },
+        {
+          "display_title": "6:00 AM <t:1796067300:t> (14:35 ET) Serie A: Cagliari vs Milan",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796067300:t> (14:35 ET) Serie A: Cagliari vs Milan"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 644680166,
-      "message_timestamp": 1796031050,
+      "message_id": 644724615,
+      "message_timestamp": 1796041833,
       "timezone": "America/New_York",
-      "updated_at": "2026-11-30T11:56:00.788465+00:00"
+      "updated_at": "2026-12-01T02:44:24.546020+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -168,13 +280,21 @@
           "start": "2026-11-30T12:00:00-05:00",
           "stop": "2026-12-01T00:00:00-05:00",
           "title": "<t:1796061600:t> (13:00 ET) Day Four \\| TV Table \\| Full Session \\| Mosconi Cup"
+        },
+        {
+          "display_title": "6:00 AM <t:1796086800:t> (20:00 ET) WWE Monday Night RAW",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-11-30T12:00:00-05:00",
+          "stop": "2026-12-01T00:00:00-05:00",
+          "title": "<t:1796086800:t> (20:00 ET) WWE Monday Night RAW"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 644703192,
-      "message_timestamp": 1796036462,
+      "message_id": 644732631,
+      "message_timestamp": 1796043661,
       "timezone": "America/New_York",
-      "updated_at": "2026-11-30T11:56:01.289373+00:00"
+      "updated_at": "2026-12-01T02:44:24.714816+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
