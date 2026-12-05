@@ -4,19 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796432400:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1796407200:t> (13:00 ET) Millbridge Speedway",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
           "start": "2026-12-04T12:00:00-05:00",
           "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796432400:t> (20:00 ET) iRacing"
+          "title": "<t:1796407200:t> (13:00 ET) Millbridge Speedway"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 646014142,
-      "message_timestamp": 1796360442,
+      "message_id": 646888509,
+      "message_timestamp": 1796434237,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-04T11:07:11.323197+00:00"
+      "updated_at": "2026-12-05T03:41:49.413008+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -290,212 +290,12 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796382000:t> (06:00 ET) ACA 210 Esengulov vs Shamilov",
-          "slot": "PPV 02",
-          "slot_norm": "PPV 2",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796382000:t> (06:00 ET) ACA 210 Esengulov vs Shamilov"
-        },
-        {
-          "display_title": "6:00 AM <t:1796403600:t> (12:00 ET) Prelims Azim vs Valenzuela",
-          "slot": "PPV 03",
-          "slot_norm": "PPV 3",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796403600:t> (12:00 ET) Prelims Azim vs Valenzuela"
-        },
-        {
-          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Azim vs Valenzuela",
-          "slot": "PPV 04",
-          "slot_norm": "PPV 4",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796410800:t> (14:00 ET) Azim vs Valenzuela"
-        },
-        {
-          "display_title": "6:00 AM <t:1796428800:t> (19:00 ET) Shooto Brazil 142",
-          "slot": "PPV 05",
-          "slot_norm": "PPV 5",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796428800:t> (19:00 ET) Shooto Brazil 142"
-        },
-        {
-          "display_title": "6:00 AM <t:1796432400:t> (20:00 ET) BKFC Fight Night Pague vs Richman",
-          "slot": "PPV 06",
-          "slot_norm": "PPV 6",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796432400:t> (20:00 ET) BKFC Fight Night Pague vs Richman"
-        },
-        {
-          "display_title": "6:00 AM <t:1796432400:t> (20:00 ET) Budo Sento Championship 38",
-          "slot": "PPV 07",
-          "slot_norm": "PPV 7",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796432400:t> (20:00 ET) Budo Sento Championship 38"
-        },
-        {
-          "display_title": "6:00 AM <t:1796434200:t> (20:30 ET) Cage Fury FC 162",
-          "slot": "PPV 08",
-          "slot_norm": "PPV 8",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796434200:t> (20:30 ET) Cage Fury FC 162"
-        },
-        {
-          "display_title": "6:00 AM <t:1796439600:t> (22:00 ET) Tuff N Uff 159",
-          "slot": "PPV 09",
-          "slot_norm": "PPV 9",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796439600:t> (22:00 ET) Tuff N Uff 159"
-        },
-        {
-          "display_title": "6:00 AM <t:1796396400:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton",
-          "slot": "PPV 10",
-          "slot_norm": "PPV 10",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796396400:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton"
-        },
-        {
-          "display_title": "6:00 AM <t:1796425200:t> (18:00 ET) Snowball Derby Five Flags",
-          "slot": "PPV 11",
-          "slot_norm": "PPV 11",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796425200:t> (18:00 ET) Snowball Derby Five Flags"
-        },
-        {
-          "display_title": "6:00 AM <t:1796414400:t> (15:00 ET) Eibach Gateway Dirt Nationals",
-          "slot": "PPV 12",
-          "slot_norm": "PPV 12",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796414400:t> (15:00 ET) Eibach Gateway Dirt Nationals"
-        },
-        {
-          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Russ vs Kirky",
-          "slot": "PPV 13",
-          "slot_norm": "PPV 13",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796410800:t> (14:00 ET) Russ vs Kirky"
-        },
-        {
-          "display_title": "6:00 AM <t:1796382000:t> (06:00 ET) ACA 210 Esengulov vs Shamilov",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796382000:t> (06:00 ET) ACA 210 Esengulov vs Shamilov"
-        },
-        {
-          "display_title": "6:00 AM <t:1796403600:t> (12:00 ET) Prelims Azim vs Valenzuela",
-          "slot": "PPV B 03",
-          "slot_norm": "PPV B 3",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796403600:t> (12:00 ET) Prelims Azim vs Valenzuela"
-        },
-        {
-          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Azim vs Valenzuela",
-          "slot": "PPV B 04",
-          "slot_norm": "PPV B 4",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796410800:t> (14:00 ET) Azim vs Valenzuela"
-        },
-        {
-          "display_title": "6:00 AM <t:1796428800:t> (19:00 ET) Shooto Brazil 142",
-          "slot": "PPV B 05",
-          "slot_norm": "PPV B 5",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796428800:t> (19:00 ET) Shooto Brazil 142"
-        },
-        {
-          "display_title": "6:00 AM <t:1796432400:t> (20:00 ET) BKFC Fight Night Pague vs Richman",
-          "slot": "PPV B 06",
-          "slot_norm": "PPV B 6",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796432400:t> (20:00 ET) BKFC Fight Night Pague vs Richman"
-        },
-        {
-          "display_title": "6:00 AM <t:1796432400:t> (20:00 ET) Budo Sento Championship 38",
-          "slot": "PPV B 07",
-          "slot_norm": "PPV B 7",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796432400:t> (20:00 ET) Budo Sento Championship 38"
-        },
-        {
-          "display_title": "6:00 AM <t:1796434200:t> (20:30 ET) Cage Fury FC 162",
-          "slot": "PPV B 08",
-          "slot_norm": "PPV B 8",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796434200:t> (20:30 ET) Cage Fury FC 162"
-        },
-        {
-          "display_title": "6:00 AM <t:1796439600:t> (22:00 ET) Tuff N Uff 159",
-          "slot": "PPV B 09",
-          "slot_norm": "PPV B 9",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796439600:t> (22:00 ET) Tuff N Uff 159"
-        },
-        {
-          "display_title": "6:00 AM <t:1796396400:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton",
-          "slot": "PPV B 10",
-          "slot_norm": "PPV B 10",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796396400:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton"
-        },
-        {
-          "display_title": "6:00 AM <t:1796425200:t> (18:00 ET) Snowball Derby Five Flags",
-          "slot": "PPV B 11",
-          "slot_norm": "PPV B 11",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796425200:t> (18:00 ET) Snowball Derby Five Flags"
-        },
-        {
-          "display_title": "6:00 AM <t:1796414400:t> (15:00 ET) Eibach Gateway Dirt Nationals",
-          "slot": "PPV B 12",
-          "slot_norm": "PPV B 12",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796414400:t> (15:00 ET) Eibach Gateway Dirt Nationals"
-        },
-        {
-          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Russ vs Kirky",
-          "slot": "PPV B 13",
-          "slot_norm": "PPV B 13",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796410800:t> (14:00 ET) Russ vs Kirky"
-        },
-        {
-          "display_title": "6:00 AM <t:1796391000:t> (08:30 ET) ONE Friday Fights 181 & The Inner Circle 41",
-          "slot": "PPV C 001",
-          "slot_norm": "PPV C 1",
-          "start": "2026-12-04T12:00:00-05:00",
-          "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796391000:t> (08:30 ET) ONE Friday Fights 181 & The Inner Circle 41"
-        },
-        {
-          "display_title": "6:00 AM <t:1796401800:t> (11:30 ET) Azim vs Valenzuela: Prelims",
+          "display_title": "6:00 AM <t:1796400000:t> (11:00 ET) UFC Fight Night: Adesanya vs Magomedov (Prelims UFC Section)",
           "slot": "PPV C 002",
           "slot_norm": "PPV C 2",
           "start": "2026-12-04T12:00:00-05:00",
           "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796401800:t> (11:30 ET) Azim vs Valenzuela: Prelims"
+          "title": "<t:1796400000:t> (11:00 ET) UFC Fight Night: Adesanya vs Magomedov (Prelims UFC Section)"
         },
         {
           "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Azim vs Valenzuela",
@@ -522,19 +322,131 @@
           "title": "<t:1796432400:t> (20:00 ET) BKFC Fight Night Hershey: Pague vs Richman"
         },
         {
-          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Russ vs Kirky",
+          "display_title": "6:00 AM <t:1796403600:t> (12:00 ET) Walker vs Rocha: Prelims",
           "slot": "PPV C 006",
           "slot_norm": "PPV C 6",
           "start": "2026-12-04T12:00:00-05:00",
           "stop": "2026-12-05T00:00:00-05:00",
-          "title": "<t:1796410800:t> (14:00 ET) Russ vs Kirky"
+          "title": "<t:1796403600:t> (12:00 ET) Walker vs Rocha: Prelims"
+        },
+        {
+          "display_title": "6:00 AM <t:1796403600:t> (12:00 ET) SENSHI 34",
+          "slot": "PPV C 007",
+          "slot_norm": "PPV C 7",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796403600:t> (12:00 ET) SENSHI 34"
+        },
+        {
+          "display_title": "6:00 AM <t:1796407200:t> (13:00 ET) MMA Bushido 106: Frankfurt, Germany",
+          "slot": "PPV C 008",
+          "slot_norm": "PPV C 8",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796407200:t> (13:00 ET) MMA Bushido 106: Frankfurt, Germany"
+        },
+        {
+          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Walker vs Rocha",
+          "slot": "PPV C 009",
+          "slot_norm": "PPV C 9",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796410800:t> (14:00 ET) Walker vs Rocha"
+        },
+        {
+          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Walker vs Rocha",
+          "slot": "PPV C 010",
+          "slot_norm": "PPV C 10",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796410800:t> (14:00 ET) Walker vs Rocha"
+        },
+        {
+          "display_title": "6:00 AM <t:1796413800:t> (14:50 ET) Oktagon Roma: 30 Years",
+          "slot": "PPV C 011",
+          "slot_norm": "PPV C 11",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796413800:t> (14:50 ET) Oktagon Roma: 30 Years"
+        },
+        {
+          "display_title": "6:00 AM <t:1796413800:t> (14:50 ET) Oktagon Roma: 30 Years",
+          "slot": "PPV C 012",
+          "slot_norm": "PPV C 12",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796413800:t> (14:50 ET) Oktagon Roma: 30 Years"
+        },
+        {
+          "display_title": "6:00 AM <t:1796425200:t> (18:00 ET) Benavidez vs Cieslak Prelim",
+          "slot": "PPV C 013",
+          "slot_norm": "PPV C 13",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796425200:t> (18:00 ET) Benavidez vs Cieslak Prelim"
+        },
+        {
+          "display_title": "6:00 AM <t:1796432400:t> (20:00 ET) Benavidez vs Cieslak",
+          "slot": "PPV C 014",
+          "slot_norm": "PPV C 14",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796432400:t> (20:00 ET) Benavidez vs Cieslak"
+        },
+        {
+          "display_title": "6:00 AM <t:1796428800:t> (19:00 ET) Shooto Brazil 142",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796428800:t> (19:00 ET) Shooto Brazil 142"
+        },
+        {
+          "display_title": "6:00 AM <t:1796434200:t> (20:30 ET) Cage Fury FC 162",
+          "slot": "PPV D 03",
+          "slot_norm": "PPV D 3",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796434200:t> (20:30 ET) Cage Fury FC 162"
+        },
+        {
+          "display_title": "6:00 AM <t:1796439600:t> (22:00 ET) Tuff N Uff 159",
+          "slot": "PPV D 04",
+          "slot_norm": "PPV D 4",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796439600:t> (22:00 ET) Tuff N Uff 159"
+        },
+        {
+          "display_title": "6:00 AM <t:1796432400:t> (20:00 ET) BKFC FN Pague vs Richman",
+          "slot": "PPV D 05",
+          "slot_norm": "PPV D 5",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796432400:t> (20:00 ET) BKFC FN Pague vs Richman"
+        },
+        {
+          "display_title": "6:00 AM <t:1796403600:t> (12:00 ET) PRELIMS Azim vs Valenzuela",
+          "slot": "PPV D 06",
+          "slot_norm": "PPV D 6",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796403600:t> (12:00 ET) PRELIMS Azim vs Valenzuela"
+        },
+        {
+          "display_title": "6:00 AM <t:1796410800:t> (14:00 ET) Azim vs Valenzuela",
+          "slot": "PPV D 07",
+          "slot_norm": "PPV D 7",
+          "start": "2026-12-04T12:00:00-05:00",
+          "stop": "2026-12-05T00:00:00-05:00",
+          "title": "<t:1796410800:t> (14:00 ET) Azim vs Valenzuela"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 646791976,
-      "message_timestamp": 1796407330,
+      "message_id": 646904345,
+      "message_timestamp": 1796441438,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-04T21:01:31.846734+00:00"
+      "updated_at": "2026-12-05T03:41:49.699984+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -688,27 +600,43 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1796376300:t> (20:25 AEDT) FC Tokyo vs Kawasaki Frontale J.League 2026",
-          "slot": "AU STAN 001",
-          "slot_norm": "AU STAN 1",
-          "start": "2026-12-04T12:00:00+11:00",
-          "stop": "2026-12-05T00:00:00+11:00",
-          "title": "<t:1796376300:t> (20:25 AEDT) FC Tokyo vs Kawasaki Frontale J.League 2026"
+          "display_title": "2:00 PM <t:1796490300:t> (04:05 AEDT) Dover Athletic vs Leicester City FA Cup 2026/2027",
+          "slot": "AU STAN B 018",
+          "slot_norm": "AU STAN B 18",
+          "start": "2026-12-06T12:00:00+11:00",
+          "stop": "2026-12-07T00:00:00+11:00",
+          "title": "<t:1796490300:t> (04:05 AEDT) Dover Athletic vs Leicester City FA Cup 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1796376300:t> (20:25 AEDT) FC Tokyo vs Kawasaki Frontale J.League 2026",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-04T12:00:00+11:00",
-          "stop": "2026-12-05T00:00:00+11:00",
-          "title": "<t:1796376300:t> (20:25 AEDT) FC Tokyo vs Kawasaki Frontale J.League 2026"
+          "display_title": "2:00 PM <t:1796490300:t> (04:05 AEDT) Cape Town • Day 1 (Session 3) World Rugby Sevens Series 2026/27",
+          "slot": "AU STAN B 019",
+          "slot_norm": "AU STAN B 19",
+          "start": "2026-12-06T12:00:00+11:00",
+          "stop": "2026-12-07T00:00:00+11:00",
+          "title": "<t:1796490300:t> (04:05 AEDT) Cape Town • Day 1 (Session 3) World Rugby Sevens Series 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1796491200:t> (04:20 AEDT) Nottingham Forest vs Brighton & Hove Albion Premier League Matchweek 14 2026/2027",
+          "slot": "AU STAN B 020",
+          "slot_norm": "AU STAN B 20",
+          "start": "2026-12-06T12:00:00+11:00",
+          "stop": "2026-12-07T00:00:00+11:00",
+          "title": "<t:1796491200:t> (04:20 AEDT) Nottingham Forest vs Brighton & Hove Albion Premier League Matchweek 14 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796491500:t> (04:25 AEDT) Saracens vs Northampton PREM Rugby Round 6 2026/27",
+          "slot": "AU STAN B 021",
+          "slot_norm": "AU STAN B 21",
+          "start": "2026-12-06T12:00:00+11:00",
+          "stop": "2026-12-07T00:00:00+11:00",
+          "title": "<t:1796491500:t> (04:25 AEDT) Saracens vs Northampton PREM Rugby Round 6 2026/27"
         }
       ],
       "group": "AU STAN",
-      "message_id": 646093159,
-      "message_timestamp": 1796383853,
+      "message_id": 646873186,
+      "message_timestamp": 1796428925,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-04T21:01:33.028242+00:00"
+      "updated_at": "2026-12-05T03:41:50.140929+00:00"
     }
   },
   "version": 1
