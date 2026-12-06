@@ -322,251 +322,75 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796482800:t> (10:00 ET) UFC Fight Night Adesanya vs Kopylov",
-          "slot": "PPV 01",
-          "slot_norm": "PPV 1",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796482800:t> (10:00 ET) UFC Fight Night Adesanya vs Kopylov"
-        },
-        {
           "display_title": "6:00 AM <t:1796511600:t> (18:00 ET) Benavidez vs Cieslak",
-          "slot": "PPV 02",
-          "slot_norm": "PPV 2",
+          "slot": "PPV D 09",
+          "slot_norm": "PPV D 9",
           "start": "2026-12-05T12:00:00-05:00",
           "stop": "2026-12-06T00:00:00-05:00",
           "title": "<t:1796511600:t> (18:00 ET) Benavidez vs Cieslak"
         },
         {
-          "display_title": "6:00 AM <t:1796497200:t> (14:00 ET) Walker vs Rocha",
-          "slot": "PPV 04",
-          "slot_norm": "PPV 4",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796497200:t> (14:00 ET) Walker vs Rocha"
-        },
-        {
-          "display_title": "6:00 AM <t:1796489100:t> (11:45 ET) Oktagon 99 Aras vs Flores",
-          "slot": "PPV 05",
-          "slot_norm": "PPV 5",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796489100:t> (11:45 ET) Oktagon 99 Aras vs Flores"
-        },
-        {
-          "display_title": "6:00 AM <t:1796490000:t> (12:00 ET) Senshi 34",
-          "slot": "PPV 06",
-          "slot_norm": "PPV 6",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796490000:t> (12:00 ET) Senshi 34"
-        },
-        {
-          "display_title": "6:00 AM <t:1796490000:t> (12:00 ET) Fight Club Rush 32",
-          "slot": "PPV 07",
-          "slot_norm": "PPV 7",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796490000:t> (12:00 ET) Fight Club Rush 32"
-        },
-        {
-          "display_title": "6:00 AM <t:1796493600:t> (13:00 ET) Bushido 106",
-          "slot": "PPV 08",
-          "slot_norm": "PPV 8",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796493600:t> (13:00 ET) Bushido 106"
-        },
-        {
-          "display_title": "6:00 AM <t:1796502600:t> (15:30 ET) Cage Warriors 216",
-          "slot": "PPV 09",
-          "slot_norm": "PPV 9",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796502600:t> (15:30 ET) Cage Warriors 216"
-        },
-        {
-          "display_title": "6:00 AM <t:1796500200:t> (14:50 ET) Oktagon Roma 30 Years",
-          "slot": "PPV 10",
-          "slot_norm": "PPV 10",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796500200:t> (14:50 ET) Oktagon Roma 30 Years"
-        },
-        {
-          "display_title": "6:00 AM <t:1796522400:t> (21:00 ET) BKB 62 Ortiz vs Duran Jr",
-          "slot": "PPV 11",
-          "slot_norm": "PPV 11",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796522400:t> (21:00 ET) BKB 62 Ortiz vs Duran Jr"
-        },
-        {
-          "display_title": "6:00 AM <t:1796482800:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton",
-          "slot": "PPV 12",
-          "slot_norm": "PPV 12",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796482800:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton"
-        },
-        {
-          "display_title": "6:00 AM <t:1796485500:t> (10:45 ET) Snowball Derby Five Flags",
-          "slot": "PPV 13",
-          "slot_norm": "PPV 13",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796485500:t> (10:45 ET) Snowball Derby Five Flags"
-        },
-        {
-          "display_title": "6:00 AM <t:1796493600:t> (13:00 ET) Millbridge Sprints",
-          "slot": "PPV 14",
-          "slot_norm": "PPV 14",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796493600:t> (13:00 ET) Millbridge Sprints"
-        },
-        {
-          "display_title": "6:00 AM <t:1796500800:t> (15:00 ET) Eibach Gateway Dirt Nationals",
-          "slot": "PPV 15",
-          "slot_norm": "PPV 15",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796500800:t> (15:00 ET) Eibach Gateway Dirt Nationals"
-        },
-        {
-          "display_title": "6:00 AM <t:1796482800:t> (10:00 ET) UFC Fight Night Adesanya vs Kopylov",
-          "slot": "PPV B 01",
-          "slot_norm": "PPV B 1",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796482800:t> (10:00 ET) UFC Fight Night Adesanya vs Kopylov"
-        },
-        {
           "display_title": "6:00 AM <t:1796511600:t> (18:00 ET) Benavidez vs Cieslak",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
+          "slot": "PPV D 10",
+          "slot_norm": "PPV D 10",
           "start": "2026-12-05T12:00:00-05:00",
           "stop": "2026-12-06T00:00:00-05:00",
           "title": "<t:1796511600:t> (18:00 ET) Benavidez vs Cieslak"
         },
         {
+          "display_title": "6:00 AM <t:1796490000:t> (12:00 ET) PRELIMS Walker vs Rocha",
+          "slot": "PPV D 11",
+          "slot_norm": "PPV D 11",
+          "start": "2026-12-05T12:00:00-05:00",
+          "stop": "2026-12-06T00:00:00-05:00",
+          "title": "<t:1796490000:t> (12:00 ET) PRELIMS Walker vs Rocha"
+        },
+        {
           "display_title": "6:00 AM <t:1796497200:t> (14:00 ET) Walker vs Rocha",
-          "slot": "PPV B 04",
-          "slot_norm": "PPV B 4",
+          "slot": "PPV D 12",
+          "slot_norm": "PPV D 12",
           "start": "2026-12-05T12:00:00-05:00",
           "stop": "2026-12-06T00:00:00-05:00",
           "title": "<t:1796497200:t> (14:00 ET) Walker vs Rocha"
         },
         {
-          "display_title": "6:00 AM <t:1796489100:t> (11:45 ET) Oktagon 99 Aras vs Flores",
-          "slot": "PPV B 05",
-          "slot_norm": "PPV B 5",
+          "display_title": "6:00 AM <t:1796489100:t> (11:45 ET) OKTAGON 99 Aras vs Flores",
+          "slot": "PPV D 13",
+          "slot_norm": "PPV D 13",
           "start": "2026-12-05T12:00:00-05:00",
           "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796489100:t> (11:45 ET) Oktagon 99 Aras vs Flores"
-        },
-        {
-          "display_title": "6:00 AM <t:1796490000:t> (12:00 ET) Senshi 34",
-          "slot": "PPV B 06",
-          "slot_norm": "PPV B 6",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796490000:t> (12:00 ET) Senshi 34"
-        },
-        {
-          "display_title": "6:00 AM <t:1796490000:t> (12:00 ET) Fight Club Rush 32",
-          "slot": "PPV B 07",
-          "slot_norm": "PPV B 7",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796490000:t> (12:00 ET) Fight Club Rush 32"
+          "title": "<t:1796489100:t> (11:45 ET) OKTAGON 99 Aras vs Flores"
         },
         {
           "display_title": "6:00 AM <t:1796493600:t> (13:00 ET) Bushido 106",
-          "slot": "PPV B 08",
-          "slot_norm": "PPV B 8",
+          "slot": "PPV D 15",
+          "slot_norm": "PPV D 15",
           "start": "2026-12-05T12:00:00-05:00",
           "stop": "2026-12-06T00:00:00-05:00",
           "title": "<t:1796493600:t> (13:00 ET) Bushido 106"
         },
         {
-          "display_title": "6:00 AM <t:1796502600:t> (15:30 ET) Cage Warriors 216",
-          "slot": "PPV B 09",
-          "slot_norm": "PPV B 9",
+          "display_title": "6:00 AM <t:1796500200:t> (14:50 ET) Years",
+          "slot": "PPV D 16",
+          "slot_norm": "PPV D 16",
           "start": "2026-12-05T12:00:00-05:00",
           "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796502600:t> (15:30 ET) Cage Warriors 216"
+          "title": "<t:1796500200:t> (14:50 ET) Years"
         },
         {
-          "display_title": "6:00 AM <t:1796500200:t> (14:50 ET) Oktagon Roma 30 Years",
-          "slot": "PPV B 10",
-          "slot_norm": "PPV B 10",
+          "display_title": "6:00 AM <t:1796493600:t> (13:00 ET) Millbridge Speedway",
+          "slot": "PPV D 17",
+          "slot_norm": "PPV D 17",
           "start": "2026-12-05T12:00:00-05:00",
           "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796500200:t> (14:50 ET) Oktagon Roma 30 Years"
-        },
-        {
-          "display_title": "6:00 AM <t:1796522400:t> (21:00 ET) BKB 62 Ortiz vs Duran Jr",
-          "slot": "PPV B 11",
-          "slot_norm": "PPV B 11",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796522400:t> (21:00 ET) BKB 62 Ortiz vs Duran Jr"
-        },
-        {
-          "display_title": "6:00 AM <t:1796482800:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton",
-          "slot": "PPV B 12",
-          "slot_norm": "PPV B 12",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796482800:t> (10:00 ET) Snowbird Outlaw Nationals Brandenton"
-        },
-        {
-          "display_title": "6:00 AM <t:1796485500:t> (10:45 ET) Snowball Derby Five Flags",
-          "slot": "PPV B 13",
-          "slot_norm": "PPV B 13",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796485500:t> (10:45 ET) Snowball Derby Five Flags"
-        },
-        {
-          "display_title": "6:00 AM <t:1796493600:t> (13:00 ET) Millbridge Sprints",
-          "slot": "PPV B 14",
-          "slot_norm": "PPV B 14",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796493600:t> (13:00 ET) Millbridge Sprints"
-        },
-        {
-          "display_title": "6:00 AM <t:1796500800:t> (15:00 ET) Eibach Gateway Dirt Nationals",
-          "slot": "PPV B 15",
-          "slot_norm": "PPV B 15",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796500800:t> (15:00 ET) Eibach Gateway Dirt Nationals"
-        },
-        {
-          "display_title": "6:00 AM <t:1796486400:t> (11:00 ET) UFC Fight Night: Adesanya vs Magomedov (Prelims UFC Section)",
-          "slot": "PPV C 002",
-          "slot_norm": "PPV C 2",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796486400:t> (11:00 ET) UFC Fight Night: Adesanya vs Magomedov (Prelims UFC Section)"
-        },
-        {
-          "display_title": "6:00 AM <t:1796486400:t> (11:00 ET) UFC Fight Night: Adesanya vs Magomedov",
-          "slot": "PPV C 003",
-          "slot_norm": "PPV C 3",
-          "start": "2026-12-05T12:00:00-05:00",
-          "stop": "2026-12-06T00:00:00-05:00",
-          "title": "<t:1796486400:t> (11:00 ET) UFC Fight Night: Adesanya vs Magomedov"
+          "title": "<t:1796493600:t> (13:00 ET) Millbridge Speedway"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 647380254,
-      "message_timestamp": 1796491878,
+      "message_id": 647435685,
+      "message_timestamp": 1796524247,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-05T21:57:11.366276+00:00"
+      "updated_at": "2026-12-06T03:20:24.613042+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
