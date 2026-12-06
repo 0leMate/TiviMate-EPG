@@ -376,13 +376,53 @@
           "start": "2026-12-06T12:00:00-05:00",
           "stop": "2026-12-07T00:00:00-05:00",
           "title": "<t:1796608800:t> (21:00 ET) 559 Fights 129"
+        },
+        {
+          "display_title": "6:00 AM <t:1796574600:t> (11:30 ET) Redstall vs Brankaer",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-12-06T12:00:00-05:00",
+          "stop": "2026-12-07T00:00:00-05:00",
+          "title": "<t:1796574600:t> (11:30 ET) Redstall vs Brankaer"
+        },
+        {
+          "display_title": "6:00 AM <t:1796596200:t> (17:30 ET) Fury FC 126",
+          "slot": "PPV D 02",
+          "slot_norm": "PPV D 2",
+          "start": "2026-12-06T12:00:00-05:00",
+          "stop": "2026-12-07T00:00:00-05:00",
+          "title": "<t:1796596200:t> (17:30 ET) Fury FC 126"
+        },
+        {
+          "display_title": "6:00 AM <t:1796608800:t> (21:00 ET) 559 Fights 129",
+          "slot": "PPV D 03",
+          "slot_norm": "PPV D 3",
+          "start": "2026-12-06T12:00:00-05:00",
+          "stop": "2026-12-07T00:00:00-05:00",
+          "title": "<t:1796608800:t> (21:00 ET) 559 Fights 129"
+        },
+        {
+          "display_title": "6:00 AM <t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton",
+          "slot": "PPV D 04",
+          "slot_norm": "PPV D 4",
+          "start": "2026-12-06T12:00:00-05:00",
+          "stop": "2026-12-07T00:00:00-05:00",
+          "title": "<t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton"
+        },
+        {
+          "display_title": "6:00 AM <t:1796576400:t> (12:00 ET) Snowball Derby Five Flags",
+          "slot": "PPV D 05",
+          "slot_norm": "PPV D 5",
+          "start": "2026-12-06T12:00:00-05:00",
+          "stop": "2026-12-07T00:00:00-05:00",
+          "title": "<t:1796576400:t> (12:00 ET) Snowball Derby Five Flags"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 647498181,
-      "message_timestamp": 1796562044,
+      "message_id": 647509538,
+      "message_timestamp": 1796569295,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-06T13:45:30.680786+00:00"
+      "updated_at": "2026-12-06T21:58:33.616922+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
