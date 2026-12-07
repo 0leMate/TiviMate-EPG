@@ -298,28 +298,12 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton",
+          "display_title": "6:00 AM <t:1796605200:t> (20:00 ET) WWE Monday Night RAW",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
           "start": "2026-12-06T12:00:00-05:00",
           "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton"
-        },
-        {
-          "display_title": "6:00 AM <t:1796576400:t> (12:00 ET) Snowball Derby Five Flags",
-          "slot": "PPV 02",
-          "slot_norm": "PPV 2",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796576400:t> (12:00 ET) Snowball Derby Five Flags"
-        },
-        {
-          "display_title": "6:00 AM <t:1796576400:t> (12:00 ET) Redstall vs Brankaer",
-          "slot": "PPV 03",
-          "slot_norm": "PPV 3",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796576400:t> (12:00 ET) Redstall vs Brankaer"
+          "title": "<t:1796605200:t> (20:00 ET) WWE Monday Night RAW"
         },
         {
           "display_title": "6:00 AM <t:1796596200:t> (17:30 ET) Fury FC",
@@ -338,28 +322,12 @@
           "title": "<t:1796608800:t> (21:00 ET) 559 Fights 129"
         },
         {
-          "display_title": "6:00 AM <t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton",
+          "display_title": "6:00 AM <t:1796605200:t> (20:00 ET) WWE Monday Night RAW",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
           "start": "2026-12-06T12:00:00-05:00",
           "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton"
-        },
-        {
-          "display_title": "6:00 AM <t:1796576400:t> (12:00 ET) Snowball Derby Five Flags",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796576400:t> (12:00 ET) Snowball Derby Five Flags"
-        },
-        {
-          "display_title": "6:00 AM <t:1796576400:t> (12:00 ET) Redstall vs Brankaer",
-          "slot": "PPV B 03",
-          "slot_norm": "PPV B 3",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796576400:t> (12:00 ET) Redstall vs Brankaer"
+          "title": "<t:1796605200:t> (20:00 ET) WWE Monday Night RAW"
         },
         {
           "display_title": "6:00 AM <t:1796596200:t> (17:30 ET) Fury FC",
@@ -419,10 +387,10 @@
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 647509538,
-      "message_timestamp": 1796569295,
+      "message_id": 647581797,
+      "message_timestamp": 1796608844,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-06T21:58:33.616922+00:00"
+      "updated_at": "2026-12-07T03:39:09.290896+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",

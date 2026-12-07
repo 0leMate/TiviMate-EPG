@@ -9252,17 +9252,17 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.01">
     <display-name>PPV 01</display-name>
-    <display-name>PPV 01: 09:00 Snowbird Outlaw Nationals Brandenton</display-name>
+    <display-name>PPV 01: 20:00 WWE Monday Night RAW</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.02">
     <display-name>PPV 02</display-name>
-    <display-name>PPV 02: 12:00 Snowball Derby Five Flags</display-name>
+    <display-name>PPV 02:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.03">
     <display-name>PPV 03</display-name>
-    <display-name>PPV 03: 12:00 Redstall vs Brankaer</display-name>
+    <display-name>PPV 03:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.04">
@@ -9452,17 +9452,17 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.01">
     <display-name>PPV B 01</display-name>
-    <display-name>PPV B 01: 09:00 Snowbird Outlaw Nationals Brandenton</display-name>
+    <display-name>PPV B 01: 20:00 WWE Monday Night RAW</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.02">
     <display-name>PPV B 02</display-name>
-    <display-name>PPV B 02: 12:00 Snowball Derby Five Flags</display-name>
+    <display-name>PPV B 02:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.03">
     <display-name>PPV B 03</display-name>
-    <display-name>PPV B 03: 12:00 Redstall vs Brankaer</display-name>
+    <display-name>PPV B 03:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.04">
@@ -16572,17 +16572,7 @@
     <desc>Zulip #pay-per-view2 • PAY PER VIEW 2</desc>
   </programme>
   <programme start="20261206120000 -0500" stop="20261207000000 -0500" channel="custom.PAY.PER.VIEW.PPV.01">
-    <title>6:00 AM &lt;t:1796565600:t&gt; (09:00 ET) Snowbird Outlaw Nationals Brandenton</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261206120000 -0500" stop="20261207000000 -0500" channel="custom.PAY.PER.VIEW.PPV.02">
-    <title>6:00 AM &lt;t:1796576400:t&gt; (12:00 ET) Snowball Derby Five Flags</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261206120000 -0500" stop="20261207000000 -0500" channel="custom.PAY.PER.VIEW.PPV.03">
-    <title>6:00 AM &lt;t:1796576400:t&gt; (12:00 ET) Redstall vs Brankaer</title>
+    <title>6:00 AM &lt;t:1796605200:t&gt; (20:00 ET) WWE Monday Night RAW</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
@@ -16597,17 +16587,7 @@
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
   <programme start="20261206120000 -0500" stop="20261207000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.01">
-    <title>6:00 AM &lt;t:1796565600:t&gt; (09:00 ET) Snowbird Outlaw Nationals Brandenton</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261206120000 -0500" stop="20261207000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.02">
-    <title>6:00 AM &lt;t:1796576400:t&gt; (12:00 ET) Snowball Derby Five Flags</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261206120000 -0500" stop="20261207000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.03">
-    <title>6:00 AM &lt;t:1796576400:t&gt; (12:00 ET) Redstall vs Brankaer</title>
+    <title>6:00 AM &lt;t:1796605200:t&gt; (20:00 ET) WWE Monday Night RAW</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
