@@ -4,19 +4,35 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796580000:t> (13:00 ET) Millbridge Speedway",
+          "display_title": "6:00 AM <t:1796691300:t> (19:55 ET) iRacing Pro Series \\| Sprint Cars",
+          "slot": "DIRT 01",
+          "slot_norm": "DIRT 1",
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796691300:t> (19:55 ET) iRacing Pro Series \\| Sprint Cars"
+        },
+        {
+          "display_title": "6:00 AM <t:1796666400:t> (13:00 ET) Millbridge Speedway",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796580000:t> (13:00 ET) Millbridge Speedway"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796666400:t> (13:00 ET) Millbridge Speedway"
+        },
+        {
+          "display_title": "6:00 AM <t:1796691300:t> (19:55 ET) iRacing Pro Series \\| Sprint Cars",
+          "slot": "DIRT C 01",
+          "slot_norm": "DIRT C 1",
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796691300:t> (19:55 ET) iRacing Pro Series \\| Sprint Cars"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 647452217,
-      "message_timestamp": 1796533244,
+      "message_id": 647742423,
+      "message_timestamp": 1796650239,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-06T13:45:30.046790+00:00"
+      "updated_at": "2026-12-07T15:51:04.529279+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,285 +128,173 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796545140:t> (03:19 ET) World Rugby: Cape Town - Day 2",
+          "display_title": "6:00 AM <t:1796652000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
           "slot": "PARAMOUNT 001",
           "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796545140:t> (03:19 ET) World Rugby: Cape Town - Day 2"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796652000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
         },
         {
-          "display_title": "6:00 AM <t:1796556000:t> (06:20 ET) Serie A: Genoa vs Torino",
+          "display_title": "6:00 AM <t:1796659200:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
           "slot": "PARAMOUNT 002",
           "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796556000:t> (06:20 ET) Serie A: Genoa vs Torino"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796659200:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
         },
         {
-          "display_title": "6:00 AM <t:1796557800:t> (06:50 ET) English Football League: Burnley vs Preston North End",
+          "display_title": "6:00 AM <t:1796662800:t> (12:00 ET) CBS Sports HQ: Just Football",
           "slot": "PARAMOUNT 003",
           "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796557800:t> (06:50 ET) English Football League: Burnley vs Preston North End"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796662800:t> (12:00 ET) CBS Sports HQ: Just Football"
         },
         {
-          "display_title": "6:00 AM <t:1796565000:t> (08:50 ET) Serie A: Lazio vs Atalanta",
+          "display_title": "6:00 AM <t:1796664000:t> (12:20 ET) Serie A: Venezia vs Sassuolo",
           "slot": "PARAMOUNT 004",
           "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796565000:t> (08:50 ET) Serie A: Lazio vs Atalanta"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796664000:t> (12:20 ET) Serie A: Venezia vs Sassuolo"
         },
         {
-          "display_title": "6:00 AM <t:1796569200:t> (10:00 ET) CBS Sports HQ: The NFL Today +",
+          "display_title": "6:00 AM <t:1796670000:t> (14:00 ET) CBS Sports HQ: College Football Insiders",
           "slot": "PARAMOUNT 005",
           "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796569200:t> (10:00 ET) CBS Sports HQ: The NFL Today +"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796670000:t> (14:00 ET) CBS Sports HQ: College Football Insiders"
         },
         {
-          "display_title": "6:00 AM <t:1796575800:t> (11:50 ET) Serie A: Juventus vs Udinese",
+          "display_title": "6:00 AM <t:1796672100:t> (14:35 ET) Serie A: Fiorentina vs Cagliari",
           "slot": "PARAMOUNT 006",
           "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796575800:t> (11:50 ET) Serie A: Juventus vs Udinese"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796672100:t> (14:35 ET) Serie A: Fiorentina vs Cagliari"
         },
         {
-          "display_title": "6:00 AM <t:1796576400:t> (12:00 ET) CBS Sports HQ: College Football Playoff Breakdown",
+          "display_title": "6:00 AM <t:1796673300:t> (14:55 ET) Scottish Professional Football League: Hibernian vs Rangers",
           "slot": "PARAMOUNT 007",
           "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796576400:t> (12:00 ET) CBS Sports HQ: College Football Playoff Breakdown"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796673300:t> (14:55 ET) Scottish Professional Football League: Hibernian vs Rangers"
         },
         {
-          "display_title": "6:00 AM <t:1796583600:t> (14:00 ET) CBS Sports HQ: HQ Gameday Scoreboard",
+          "display_title": "6:00 AM <t:1796673600:t> (15:00 ET) CBS Sports HQ: This Just In",
           "slot": "PARAMOUNT 008",
           "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796583600:t> (14:00 ET) CBS Sports HQ: HQ Gameday Scoreboard"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796673600:t> (15:00 ET) CBS Sports HQ: This Just In"
         },
         {
-          "display_title": "6:00 AM <t:1796583600:t> (14:00 ET) Serie A: Milan vs Parma",
+          "display_title": "6:00 AM <t:1796677200:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
           "slot": "PARAMOUNT 009",
           "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796583600:t> (14:00 ET) Serie A: Milan vs Parma"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796677200:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
         },
         {
-          "display_title": "6:00 AM <t:1796601000:t> (18:50 ET) Concacaf Champions Cup: LD Alajuelense vs CS Cartaginés",
+          "display_title": "6:00 AM <t:1796684400:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
           "slot": "PARAMOUNT 010",
           "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796601000:t> (18:50 ET) Concacaf Champions Cup: LD Alajuelense vs CS Cartaginés"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796684400:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
         },
         {
-          "display_title": "6:00 AM <t:1796601600:t> (19:00 ET) CBS Sports HQ: The Postgame",
+          "display_title": "6:00 AM <t:1796691600:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
           "slot": "PARAMOUNT 011",
           "slot_norm": "PARAMOUNT 11",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796601600:t> (19:00 ET) CBS Sports HQ: The Postgame"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796691600:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
         },
         {
-          "display_title": "6:00 AM <t:1796556000:t> (06:20 ET) Genoa vs Torino",
+          "display_title": "6:00 AM <t:1796664000:t> (12:20 ET) Venezia vs Sassuolo",
           "slot": "PARAMOUNT B 001",
           "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796556000:t> (06:20 ET) Genoa vs Torino"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796664000:t> (12:20 ET) Venezia vs Sassuolo"
         },
         {
-          "display_title": "6:00 AM <t:1796565000:t> (08:50 ET) Lazio vs Atalanta",
+          "display_title": "6:00 AM <t:1796672100:t> (14:35 ET) Fiorentina vs Cagliari",
           "slot": "PARAMOUNT B 002",
           "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796565000:t> (08:50 ET) Lazio vs Atalanta"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796672100:t> (14:35 ET) Fiorentina vs Cagliari"
         },
         {
-          "display_title": "6:00 AM <t:1796575800:t> (11:50 ET) Juventus vs Udinese",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796575800:t> (11:50 ET) Juventus vs Udinese"
-        },
-        {
-          "display_title": "6:00 AM <t:1796583600:t> (14:00 ET) Milan vs Parma",
-          "slot": "PARAMOUNT B 004",
-          "slot_norm": "PARAMOUNT B 4",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796583600:t> (14:00 ET) Milan vs Parma"
-        },
-        {
-          "display_title": "6:00 AM <t:1796544900:t> (03:15 ET) World Rugby: Cape Town Day 2",
+          "display_title": "6:00 AM <t:1796664000:t> (12:20 ET) Serie A: Venezia vs Sassuolo",
           "slot": "PARAMOUNT C 01",
           "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796544900:t> (03:15 ET) World Rugby: Cape Town Day 2"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796664000:t> (12:20 ET) Serie A: Venezia vs Sassuolo"
         },
         {
-          "display_title": "6:00 AM <t:1796556000:t> (06:20 ET) Serie A: Genoa vs Torino",
+          "display_title": "6:00 AM <t:1796672100:t> (14:35 ET) Serie A: Fiorentina vs Cagliari",
           "slot": "PARAMOUNT C 02",
           "slot_norm": "PARAMOUNT C 2",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796556000:t> (06:20 ET) Serie A: Genoa vs Torino"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796672100:t> (14:35 ET) Serie A: Fiorentina vs Cagliari"
         },
         {
-          "display_title": "6:00 AM <t:1796557800:t> (06:50 ET) English Football League: Burnley vs Preston North End",
+          "display_title": "6:00 AM <t:1796673300:t> (14:55 ET) Scottish Professional Football League: Hibernian vs Rangers",
           "slot": "PARAMOUNT C 03",
           "slot_norm": "PARAMOUNT C 3",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796557800:t> (06:50 ET) English Football League: Burnley vs Preston North End"
-        },
-        {
-          "display_title": "6:00 AM <t:1796565000:t> (08:50 ET) Serie A: Lazio vs Atalanta",
-          "slot": "PARAMOUNT C 04",
-          "slot_norm": "PARAMOUNT C 4",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796565000:t> (08:50 ET) Serie A: Lazio vs Atalanta"
-        },
-        {
-          "display_title": "6:00 AM <t:1796575800:t> (11:50 ET) Serie A: Juventus vs Udinese",
-          "slot": "PARAMOUNT C 05",
-          "slot_norm": "PARAMOUNT C 5",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796575800:t> (11:50 ET) Serie A: Juventus vs Udinese"
-        },
-        {
-          "display_title": "6:00 AM <t:1796583600:t> (14:00 ET) Serie A: Milan vs Parma",
-          "slot": "PARAMOUNT C 06",
-          "slot_norm": "PARAMOUNT C 6",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796583600:t> (14:00 ET) Serie A: Milan vs Parma"
-        },
-        {
-          "display_title": "6:00 AM <t:1796601000:t> (18:50 ET) Concacaf Champions Cup: LD Alajuelense vs CS Cartaginés",
-          "slot": "PARAMOUNT C 07",
-          "slot_norm": "PARAMOUNT C 7",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796601000:t> (18:50 ET) Concacaf Champions Cup: LD Alajuelense vs CS Cartaginés"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796673300:t> (14:55 ET) Scottish Professional Football League: Hibernian vs Rangers"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 647495297,
-      "message_timestamp": 1796560255,
+      "message_id": 647714100,
+      "message_timestamp": 1796644864,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-06T13:45:30.360942+00:00"
+      "updated_at": "2026-12-07T15:51:05.199568+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796605200:t> (20:00 ET) WWE Monday Night RAW",
+          "display_title": "6:00 AM <t:1796691600:t> (20:00 ET) WWE Monday Night RAW",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796605200:t> (20:00 ET) WWE Monday Night RAW"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796691600:t> (20:00 ET) WWE Monday Night RAW"
         },
         {
-          "display_title": "6:00 AM <t:1796596200:t> (17:30 ET) Fury FC",
-          "slot": "PPV 04",
-          "slot_norm": "PPV 4",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796596200:t> (17:30 ET) Fury FC"
-        },
-        {
-          "display_title": "6:00 AM <t:1796608800:t> (21:00 ET) 559 Fights 129",
-          "slot": "PPV 05",
-          "slot_norm": "PPV 5",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796608800:t> (21:00 ET) 559 Fights 129"
-        },
-        {
-          "display_title": "6:00 AM <t:1796605200:t> (20:00 ET) WWE Monday Night RAW",
+          "display_title": "6:00 AM <t:1796691600:t> (20:00 ET) WWE Monday Night RAW",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796605200:t> (20:00 ET) WWE Monday Night RAW"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796691600:t> (20:00 ET) WWE Monday Night RAW"
         },
         {
-          "display_title": "6:00 AM <t:1796596200:t> (17:30 ET) Fury FC",
-          "slot": "PPV B 04",
-          "slot_norm": "PPV B 4",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796596200:t> (17:30 ET) Fury FC"
-        },
-        {
-          "display_title": "6:00 AM <t:1796608800:t> (21:00 ET) 559 Fights 129",
-          "slot": "PPV B 05",
-          "slot_norm": "PPV B 5",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796608800:t> (21:00 ET) 559 Fights 129"
-        },
-        {
-          "display_title": "6:00 AM <t:1796574600:t> (11:30 ET) Redstall vs Brankaer",
+          "display_title": "6:00 AM <t:1796691600:t> (20:00 ET) WWE Monday Night Raw",
           "slot": "PPV D 01",
           "slot_norm": "PPV D 1",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796574600:t> (11:30 ET) Redstall vs Brankaer"
-        },
-        {
-          "display_title": "6:00 AM <t:1796596200:t> (17:30 ET) Fury FC 126",
-          "slot": "PPV D 02",
-          "slot_norm": "PPV D 2",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796596200:t> (17:30 ET) Fury FC 126"
-        },
-        {
-          "display_title": "6:00 AM <t:1796608800:t> (21:00 ET) 559 Fights 129",
-          "slot": "PPV D 03",
-          "slot_norm": "PPV D 3",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796608800:t> (21:00 ET) 559 Fights 129"
-        },
-        {
-          "display_title": "6:00 AM <t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton",
-          "slot": "PPV D 04",
-          "slot_norm": "PPV D 4",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796565600:t> (09:00 ET) Snowbird Outlaw Nationals Brandenton"
-        },
-        {
-          "display_title": "6:00 AM <t:1796576400:t> (12:00 ET) Snowball Derby Five Flags",
-          "slot": "PPV D 05",
-          "slot_norm": "PPV D 5",
-          "start": "2026-12-06T12:00:00-05:00",
-          "stop": "2026-12-07T00:00:00-05:00",
-          "title": "<t:1796576400:t> (12:00 ET) Snowball Derby Five Flags"
+          "start": "2026-12-07T12:00:00-05:00",
+          "stop": "2026-12-08T00:00:00-05:00",
+          "title": "<t:1796691600:t> (20:00 ET) WWE Monday Night Raw"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 647581797,
-      "message_timestamp": 1796608844,
+      "message_id": 647714214,
+      "message_timestamp": 1796644885,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-07T03:39:09.290896+00:00"
+      "updated_at": "2026-12-07T15:51:05.674441+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -526,205 +430,93 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1796556600:t> (11:30 UTC) F1 More From The Pit Wall Multiscreen",
-          "slot": "SKY SPORTS+ 24",
-          "slot_norm": "SKY SPORTS+ 24",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796556600:t> (11:30 UTC) F1 More From The Pit Wall Multiscreen"
-        },
-        {
-          "display_title": "1:00 AM <t:1796556600:t> (11:30 UTC) F1 More From The Pit Wall Onboard Mix",
-          "slot": "SKY SPORTS+ 25",
-          "slot_norm": "SKY SPORTS+ 25",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796556600:t> (11:30 UTC) F1 More From The Pit Wall Onboard Mix"
-        },
-        {
-          "display_title": "1:00 AM <t:1796556600:t> (11:30 UTC) F1 More From The Pit Wall Timings",
-          "slot": "SKY SPORTS+ 26",
-          "slot_norm": "SKY SPORTS+ 26",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796556600:t> (11:30 UTC) F1 More From The Pit Wall Timings"
-        },
-        {
-          "display_title": "1:00 AM <t:1796558100:t> (11:55 UTC) PGA Tour World Champions Cup, Day 3 Session 1",
-          "slot": "SKY SPORTS+ 27",
-          "slot_norm": "SKY SPORTS+ 27",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796558100:t> (11:55 UTC) PGA Tour World Champions Cup, Day 3 Session 1"
-        },
-        {
-          "display_title": "1:00 AM <t:1796561700:t> (12:55 UTC) Premier League Everton vs Fulham",
-          "slot": "SKY SPORTS+ 28",
-          "slot_norm": "SKY SPORTS+ 28",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796561700:t> (12:55 UTC) Premier League Everton vs Fulham"
-        },
-        {
-          "display_title": "1:00 AM <t:1796561700:t> (12:55 UTC) Premier League Newcastle vs Sunderland",
-          "slot": "SKY SPORTS+ 29",
-          "slot_norm": "SKY SPORTS+ 29",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796561700:t> (12:55 UTC) Premier League Newcastle vs Sunderland"
-        },
-        {
-          "display_title": "1:00 AM <t:1796572500:t> (15:55 UTC) Premier League Spurs vs Arsenal",
-          "slot": "SKY SPORTS+ 30",
-          "slot_norm": "SKY SPORTS+ 30",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796572500:t> (15:55 UTC) Premier League Spurs vs Arsenal"
-        },
-        {
-          "display_title": "1:00 AM <t:1796576100:t> (16:55 UTC) PGA Tour World Champions Cup, Day 3 Session 2",
-          "slot": "SKY SPORTS+ 31",
-          "slot_norm": "SKY SPORTS+ 31",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796576100:t> (16:55 UTC) PGA Tour World Champions Cup, Day 3 Session 2"
-        },
-        {
-          "display_title": "1:00 AM <t:1796577900:t> (17:25 UTC) NFL Cincinnati Bengals vs Cleveland Browns",
-          "slot": "SKY SPORTS+ 32",
-          "slot_norm": "SKY SPORTS+ 32",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796577900:t> (17:25 UTC) NFL Cincinnati Bengals vs Cleveland Browns"
-        },
-        {
-          "display_title": "1:00 AM <t:1796579700:t> (17:55 UTC) NFL Los Angeles Chargers vs Tampa Bay Buccaneers",
-          "slot": "SKY SPORTS+ 33",
-          "slot_norm": "SKY SPORTS+ 33",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796579700:t> (17:55 UTC) NFL Los Angeles Chargers vs Tampa Bay Buccaneers"
-        },
-        {
-          "display_title": "1:00 AM <t:1796579700:t> (17:55 UTC) NFL Washington Commanders vs Tennessee Titans",
-          "slot": "SKY SPORTS+ 34",
-          "slot_norm": "SKY SPORTS+ 34",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796579700:t> (17:55 UTC) NFL Washington Commanders vs Tennessee Titans"
-        },
-        {
-          "display_title": "1:00 AM <t:1796590800:t> (21:00 UTC) NFL Miami Dolphins vs Denver Broncos",
-          "slot": "SKY SPORTS+ 35",
-          "slot_norm": "SKY SPORTS+ 35",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796590800:t> (21:00 UTC) NFL Miami Dolphins vs Denver Broncos"
-        },
-        {
-          "display_title": "1:00 AM <t:1796590800:t> (21:00 UTC) NFL Philadelphia Eagles vs Arizona Cardinals",
-          "slot": "SKY SPORTS+ 36",
-          "slot_norm": "SKY SPORTS+ 36",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796590800:t> (21:00 UTC) NFL Philadelphia Eagles vs Arizona Cardinals"
-        },
-        {
-          "display_title": "1:00 AM <t:1796591400:t> (21:10 UTC) NFL Buffalo Bills vs New England Patriots",
-          "slot": "SKY SPORTS+ 37",
-          "slot_norm": "SKY SPORTS+ 37",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796591400:t> (21:10 UTC) NFL Buffalo Bills vs New England Patriots"
-        },
-        {
-          "display_title": "1:00 AM <t:1796592000:t> (21:20 UTC) NFL Carolina Panthers vs Minnesota Vikings",
-          "slot": "SKY SPORTS+ 38",
-          "slot_norm": "SKY SPORTS+ 38",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796592000:t> (21:20 UTC) NFL Carolina Panthers vs Minnesota Vikings"
-        },
-        {
-          "display_title": "1:00 AM <t:1796561700:t> (12:55 UTC) Newcastle vs Sunderland",
-          "slot": "SKY SPORTS+ B 01",
-          "slot_norm": "SKY SPORTS+ B 1",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796561700:t> (12:55 UTC) Newcastle vs Sunderland"
-        },
-        {
-          "display_title": "1:00 AM <t:1796561700:t> (12:55 UTC) Everton vs Fulham",
-          "slot": "SKY SPORTS+ B 08",
-          "slot_norm": "SKY SPORTS+ B 8",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796561700:t> (12:55 UTC) Everton vs Fulham"
-        },
-        {
-          "display_title": "1:00 AM <t:1796572500:t> (15:55 UTC) Spurs vs Arsenal",
-          "slot": "SKY SPORTS+ B 09",
-          "slot_norm": "SKY SPORTS+ B 9",
-          "start": "2026-12-06T12:00:00+00:00",
-          "stop": "2026-12-07T00:00:00+00:00",
-          "title": "<t:1796572500:t> (15:55 UTC) Spurs vs Arsenal"
+          "display_title": "1:00 AM <t:1796685900:t> (23:25 UTC) NBA Heat vs Pacers",
+          "slot": "SKY SPORTS+ 01",
+          "slot_norm": "SKY SPORTS+ 1",
+          "start": "2026-12-07T12:00:00+00:00",
+          "stop": "2026-12-08T00:00:00+00:00",
+          "title": "<t:1796685900:t> (23:25 UTC) NBA Heat vs Pacers"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 647495337,
-      "message_timestamp": 1796560272,
+      "message_id": 647733115,
+      "message_timestamp": 1796648523,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-06T13:45:31.307541+00:00"
+      "updated_at": "2026-12-07T15:51:06.607640+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1796574000:t> (03:20 AEDT) Tottenham Hotspur vs Arsenal Premier League Matchweek 14 2026/2027",
-          "slot": "AU STAN B 011",
-          "slot_norm": "AU STAN B 11",
-          "start": "2026-12-07T12:00:00+11:00",
-          "stop": "2026-12-08T00:00:00+11:00",
-          "title": "<t:1796574000:t> (03:20 AEDT) Tottenham Hotspur vs Arsenal Premier League Matchweek 14 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1796574000:t> (03:20 AEDT) • Tottenham Hotspur vs Arsenal Premier League Matchweek 13 2026/2027",
-          "slot": "AU STAN B 012",
-          "slot_norm": "AU STAN B 12",
-          "start": "2026-12-07T12:00:00+11:00",
-          "stop": "2026-12-08T00:00:00+11:00",
-          "title": "<t:1796574000:t> (03:20 AEDT) • Tottenham Hotspur vs Arsenal Premier League Matchweek 13 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1796577600:t> (04:20 AEDT) Plymouth Parkway vs Barnet FA Cup 2026/2027",
-          "slot": "AU STAN B 013",
-          "slot_norm": "AU STAN B 13",
-          "start": "2026-12-07T12:00:00+11:00",
-          "stop": "2026-12-08T00:00:00+11:00",
-          "title": "<t:1796577600:t> (04:20 AEDT) Plymouth Parkway vs Barnet FA Cup 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1796583600:t> (06:00 AEDT) PL Weekend Wrap: Matchweek 14 Dec 7",
-          "slot": "AU STAN B 014",
-          "slot_norm": "AU STAN B 14",
-          "start": "2026-12-07T12:00:00+11:00",
-          "stop": "2026-12-08T00:00:00+11:00",
-          "title": "<t:1796583600:t> (06:00 AEDT) PL Weekend Wrap: Matchweek 14 Dec 7"
-        },
-        {
           "display_title": "2:00 PM <t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27",
-          "slot": "AU STAN B 015",
-          "slot_norm": "AU STAN B 15",
+          "slot": "AU STAN 001",
+          "slot_norm": "AU STAN 1",
           "start": "2026-12-08T12:00:00+11:00",
           "stop": "2026-12-09T00:00:00+11:00",
           "title": "<t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027",
+          "slot": "AU STAN 002",
+          "slot_norm": "AU STAN 2",
+          "start": "2026-12-08T12:00:00+11:00",
+          "stop": "2026-12-09T00:00:00+11:00",
+          "title": "<t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 003",
+          "slot_norm": "AU STAN 3",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 004",
+          "slot_norm": "AU STAN 4",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27",
+          "slot": "AU STAN B 001",
+          "slot_norm": "AU STAN B 1",
+          "start": "2026-12-08T12:00:00+11:00",
+          "stop": "2026-12-09T00:00:00+11:00",
+          "title": "<t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027",
+          "slot": "AU STAN B 002",
+          "slot_norm": "AU STAN B 2",
+          "start": "2026-12-08T12:00:00+11:00",
+          "stop": "2026-12-09T00:00:00+11:00",
+          "title": "<t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN B 003",
+          "slot_norm": "AU STAN B 3",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN B 004",
+          "slot_norm": "AU STAN B 4",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 647498185,
-      "message_timestamp": 1796562046,
+      "message_id": 647732972,
+      "message_timestamp": 1796648503,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-06T13:45:31.619259+00:00"
+      "updated_at": "2026-12-07T15:51:07.064117+00:00"
     }
   },
   "version": 1
