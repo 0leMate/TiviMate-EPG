@@ -112,91 +112,171 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796749200:t> (12:00 ET) Viking vs Feyenoord",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2026-12-08T12:00:00-05:00",
-          "stop": "2026-12-09T00:00:00-05:00",
-          "title": "<t:1796749200:t> (12:00 ET) Viking vs Feyenoord"
-        },
-        {
-          "display_title": "6:00 AM <t:1796749200:t> (12:00 ET) Villarreal vs Sabah",
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) Man. United vs RB Leipzig",
           "slot": "PARAMOUNT B 004",
           "slot_norm": "PARAMOUNT B 4",
-          "start": "2026-12-08T12:00:00-05:00",
-          "stop": "2026-12-09T00:00:00-05:00",
-          "title": "<t:1796749200:t> (12:00 ET) Villarreal vs Sabah"
-        },
-        {
-          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) Barcelona vs Man. City",
-          "slot": "PARAMOUNT B 005",
-          "slot_norm": "PARAMOUNT B 5",
-          "start": "2026-12-08T12:00:00-05:00",
-          "stop": "2026-12-09T00:00:00-05:00",
-          "title": "<t:1796756400:t> (14:00 ET) Barcelona vs Man. City"
-        },
-        {
-          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) Man. United vs RB Leipzig",
-          "slot": "PARAMOUNT B 006",
-          "slot_norm": "PARAMOUNT B 6",
           "start": "2026-12-08T12:00:00-05:00",
           "stop": "2026-12-09T00:00:00-05:00",
           "title": "<t:1796756400:t> (14:00 ET) Man. United vs RB Leipzig"
         },
         {
           "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) The Golazo Show",
-          "slot": "PARAMOUNT B 007",
-          "slot_norm": "PARAMOUNT B 7",
+          "slot": "PARAMOUNT B 005",
+          "slot_norm": "PARAMOUNT B 5",
           "start": "2026-12-08T12:00:00-05:00",
           "stop": "2026-12-09T00:00:00-05:00",
           "title": "<t:1796756400:t> (14:00 ET) The Golazo Show"
         },
         {
           "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) Aston Villa vs PSG",
-          "slot": "PARAMOUNT B 008",
-          "slot_norm": "PARAMOUNT B 8",
+          "slot": "PARAMOUNT B 006",
+          "slot_norm": "PARAMOUNT B 6",
           "start": "2026-12-08T12:00:00-05:00",
           "stop": "2026-12-09T00:00:00-05:00",
           "title": "<t:1796756400:t> (14:00 ET) Aston Villa vs PSG"
         },
         {
           "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) Bayern vs Slavia Praha",
-          "slot": "PARAMOUNT B 009",
-          "slot_norm": "PARAMOUNT B 9",
+          "slot": "PARAMOUNT B 007",
+          "slot_norm": "PARAMOUNT B 7",
           "start": "2026-12-08T12:00:00-05:00",
           "stop": "2026-12-09T00:00:00-05:00",
           "title": "<t:1796756400:t> (14:00 ET) Bayern vs Slavia Praha"
         },
         {
           "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) Napoli vs Club Brugge",
-          "slot": "PARAMOUNT B 010",
-          "slot_norm": "PARAMOUNT B 10",
+          "slot": "PARAMOUNT B 008",
+          "slot_norm": "PARAMOUNT B 8",
           "start": "2026-12-08T12:00:00-05:00",
           "stop": "2026-12-09T00:00:00-05:00",
           "title": "<t:1796756400:t> (14:00 ET) Napoli vs Club Brugge"
         },
         {
           "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) Roma vs Sporting CP",
-          "slot": "PARAMOUNT B 011",
-          "slot_norm": "PARAMOUNT B 11",
+          "slot": "PARAMOUNT B 009",
+          "slot_norm": "PARAMOUNT B 9",
           "start": "2026-12-08T12:00:00-05:00",
           "stop": "2026-12-09T00:00:00-05:00",
           "title": "<t:1796756400:t> (14:00 ET) Roma vs Sporting CP"
         },
         {
           "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) AEK Athens vs Galatasaray",
-          "slot": "PARAMOUNT B 012",
-          "slot_norm": "PARAMOUNT B 12",
+          "slot": "PARAMOUNT B 010",
+          "slot_norm": "PARAMOUNT B 10",
           "start": "2026-12-08T12:00:00-05:00",
           "stop": "2026-12-09T00:00:00-05:00",
           "title": "<t:1796756400:t> (14:00 ET) AEK Athens vs Galatasaray"
+        },
+        {
+          "display_title": "6:00 AM <t:1796749200:t> (12:00 ET) UEFA Champions League: Viking vs Feyenoord",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796749200:t> (12:00 ET) UEFA Champions League: Viking vs Feyenoord"
+        },
+        {
+          "display_title": "6:00 AM <t:1796749200:t> (12:00 ET) UEFA Champions League: Villarreal vs Sabah",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796749200:t> (12:00 ET) UEFA Champions League: Villarreal vs Sabah"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: Barcelona vs Man City",
+          "slot": "PARAMOUNT C 03",
+          "slot_norm": "PARAMOUNT C 3",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: Barcelona vs Man City"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: Man United vs RB Leipzig",
+          "slot": "PARAMOUNT C 04",
+          "slot_norm": "PARAMOUNT C 4",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: Man United vs RB Leipzig"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: The Golazo Show",
+          "slot": "PARAMOUNT C 05",
+          "slot_norm": "PARAMOUNT C 5",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: The Golazo Show"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: Aston Villa vs PSG",
+          "slot": "PARAMOUNT C 06",
+          "slot_norm": "PARAMOUNT C 6",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: Aston Villa vs PSG"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: Bayern vs Slavia Praha",
+          "slot": "PARAMOUNT C 07",
+          "slot_norm": "PARAMOUNT C 7",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: Bayern vs Slavia Praha"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: Napoli vs Club Brugge",
+          "slot": "PARAMOUNT C 08",
+          "slot_norm": "PARAMOUNT C 8",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: Napoli vs Club Brugge"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: Roma vs Sporting CP",
+          "slot": "PARAMOUNT C 09",
+          "slot_norm": "PARAMOUNT C 9",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: Roma vs Sporting CP"
+        },
+        {
+          "display_title": "6:00 AM <t:1796756400:t> (14:00 ET) UEFA Champions League: AEK Athens vs Galatasaray",
+          "slot": "PARAMOUNT C 10",
+          "slot_norm": "PARAMOUNT C 10",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796756400:t> (14:00 ET) UEFA Champions League: AEK Athens vs Galatasaray"
+        },
+        {
+          "display_title": "6:00 AM <t:1796758500:t> (14:35 ET) English Football League: Wrexham vs Charlton Athletic",
+          "slot": "PARAMOUNT C 11",
+          "slot_norm": "PARAMOUNT C 11",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796758500:t> (14:35 ET) English Football League: Wrexham vs Charlton Athletic"
+        },
+        {
+          "display_title": "6:00 AM <t:1796758500:t> (14:35 ET) English Football League: Queens Park Rangers vs Wolves",
+          "slot": "PARAMOUNT C 12",
+          "slot_norm": "PARAMOUNT C 12",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796758500:t> (14:35 ET) English Football League: Queens Park Rangers vs Wolves"
+        },
+        {
+          "display_title": "6:00 AM <t:1796759400:t> (14:50 ET) English Football League: West Ham United vs Middlesbrough",
+          "slot": "PARAMOUNT C 13",
+          "slot_norm": "PARAMOUNT C 13",
+          "start": "2026-12-08T12:00:00-05:00",
+          "stop": "2026-12-09T00:00:00-05:00",
+          "title": "<t:1796759400:t> (14:50 ET) English Football League: West Ham United vs Middlesbrough"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 648012021,
-      "message_timestamp": 1796706075,
+      "message_id": 648177567,
+      "message_timestamp": 1796742100,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-08T05:14:11.943526+00:00"
+      "updated_at": "2026-12-08T18:51:10.559772+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -350,93 +430,285 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1796685900:t> (23:25 UTC) NBA Heat vs Pacers",
-          "slot": "SKY SPORTS+ 01",
-          "slot_norm": "SKY SPORTS+ 1",
-          "start": "2026-12-07T12:00:00+00:00",
-          "stop": "2026-12-08T00:00:00+00:00",
-          "title": "<t:1796685900:t> (23:25 UTC) NBA Heat vs Pacers"
+          "display_title": "1:00 AM <t:1796758200:t> (19:30 UTC) West Brom vs Cardiff",
+          "slot": "SKY SPORTS+ B 04",
+          "slot_norm": "SKY SPORTS+ B 4",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796758200:t> (19:30 UTC) West Brom vs Cardiff"
+        },
+        {
+          "display_title": "1:00 AM <t:1796758200:t> (19:30 UTC) Blackburn vs Norwich",
+          "slot": "SKY SPORTS+ B 05",
+          "slot_norm": "SKY SPORTS+ B 5",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796758200:t> (19:30 UTC) Blackburn vs Norwich"
+        },
+        {
+          "display_title": "1:00 AM <t:1796758200:t> (19:30 UTC) Millwall vs Sheff Utd",
+          "slot": "SKY SPORTS+ B 06",
+          "slot_norm": "SKY SPORTS+ B 6",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796758200:t> (19:30 UTC) Millwall vs Sheff Utd"
+        },
+        {
+          "display_title": "1:00 AM <t:1796758200:t> (19:30 UTC) Qpr vs Wolves",
+          "slot": "SKY SPORTS+ B 07",
+          "slot_norm": "SKY SPORTS+ B 7",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796758200:t> (19:30 UTC) Qpr vs Wolves"
+        },
+        {
+          "display_title": "1:00 AM <t:1796758200:t> (19:30 UTC) Swansea vs Bolton",
+          "slot": "SKY SPORTS+ B 08",
+          "slot_norm": "SKY SPORTS+ B 8",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796758200:t> (19:30 UTC) Swansea vs Bolton"
+        },
+        {
+          "display_title": "1:00 AM <t:1796758200:t> (19:30 UTC) Wrexham vs Charlton",
+          "slot": "SKY SPORTS+ B 09",
+          "slot_norm": "SKY SPORTS+ B 9",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796758200:t> (19:30 UTC) Wrexham vs Charlton"
+        },
+        {
+          "display_title": "1:00 AM <t:1796759100:t> (19:45 UTC) Birmingham vs Watford",
+          "slot": "SKY SPORTS+ B 10",
+          "slot_norm": "SKY SPORTS+ B 10",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796759100:t> (19:45 UTC) Birmingham vs Watford"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Accrington vs Tranmere",
+          "slot": "SKY SPORTS+ B 11",
+          "slot_norm": "SKY SPORTS+ B 11",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Accrington vs Tranmere"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Cambridge U vs Exeter",
+          "slot": "SKY SPORTS+ B 12",
+          "slot_norm": "SKY SPORTS+ B 12",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Cambridge U vs Exeter"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Chesterfield vs Oldham",
+          "slot": "SKY SPORTS+ B 13",
+          "slot_norm": "SKY SPORTS+ B 13",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Chesterfield vs Oldham"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Huddersfield vs Newcastle U21",
+          "slot": "SKY SPORTS+ B 14",
+          "slot_norm": "SKY SPORTS+ B 14",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Huddersfield vs Newcastle U21"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Mk Dons vs Chelsea U21",
+          "slot": "SKY SPORTS+ B 15",
+          "slot_norm": "SKY SPORTS+ B 15",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Mk Dons vs Chelsea U21"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Oxford Utd vs Brentford U21",
+          "slot": "SKY SPORTS+ B 16",
+          "slot_norm": "SKY SPORTS+ B 16",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Oxford Utd vs Brentford U21"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Stevenage vs Gillingham",
+          "slot": "SKY SPORTS+ B 17",
+          "slot_norm": "SKY SPORTS+ B 17",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Stevenage vs Gillingham"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Stockport vs Port Vale",
+          "slot": "SKY SPORTS+ B 18",
+          "slot_norm": "SKY SPORTS+ B 18",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Stockport vs Port Vale"
+        },
+        {
+          "display_title": "1:00 AM <t:1796755500:t> (18:45 UTC) Wigan vs Doncaster",
+          "slot": "SKY SPORTS+ B 19",
+          "slot_norm": "SKY SPORTS+ B 19",
+          "start": "2026-12-08T12:00:00+00:00",
+          "stop": "2026-12-09T00:00:00+00:00",
+          "title": "<t:1796755500:t> (18:45 UTC) Wigan vs Doncaster"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 647733115,
-      "message_timestamp": 1796648523,
+      "message_id": 648095196,
+      "message_timestamp": 1796725835,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-07T15:51:06.607640+00:00"
+      "updated_at": "2026-12-08T18:51:10.772704+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27",
+          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027",
           "slot": "AU STAN 001",
           "slot_norm": "AU STAN 1",
-          "start": "2026-12-08T12:00:00+11:00",
-          "stop": "2026-12-09T00:00:00+11:00",
-          "title": "<t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27"
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027",
+          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027",
           "slot": "AU STAN 002",
           "slot_norm": "AU STAN 2",
-          "start": "2026-12-08T12:00:00+11:00",
-          "stop": "2026-12-09T00:00:00+11:00",
-          "title": "<t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027"
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027",
+          "display_title": "2:00 PM <t:1796758800:t> (06:40 AEDT) Football Zone: MD6 Wednesday UEFA Champions League 2026/27",
           "slot": "AU STAN 003",
           "slot_norm": "AU STAN 3",
           "start": "2026-12-09T12:00:00+11:00",
           "stop": "2026-12-10T00:00:00+11:00",
-          "title": "<t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027"
+          "title": "<t:1796758800:t> (06:40 AEDT) Football Zone: MD6 Wednesday UEFA Champions League 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027",
+          "display_title": "2:00 PM <t:1796759700:t> (06:55 AEDT) Barcelona vs Manchester City UEFA Champions League Matchday 6 2026/2027",
           "slot": "AU STAN 004",
           "slot_norm": "AU STAN 4",
           "start": "2026-12-09T12:00:00+11:00",
           "stop": "2026-12-10T00:00:00+11:00",
-          "title": "<t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027"
+          "title": "<t:1796759700:t> (06:55 AEDT) Barcelona vs Manchester City UEFA Champions League Matchday 6 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-08T12:00:00+11:00",
-          "stop": "2026-12-09T00:00:00+11:00",
-          "title": "<t:1796668500:t> (05:35 AEDT) Third Round Draw FA Cup 2026/27"
+          "display_title": "2:00 PM <t:1796759700:t> (06:55 AEDT) Aston Villa vs Paris SaintGermain UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 005",
+          "slot_norm": "AU STAN 5",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796759700:t> (06:55 AEDT) Aston Villa vs Paris SaintGermain UEFA Champions League Matchday 6 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027",
-          "slot": "AU STAN B 002",
-          "slot_norm": "AU STAN B 2",
-          "start": "2026-12-08T12:00:00+11:00",
-          "stop": "2026-12-09T00:00:00+11:00",
-          "title": "<t:1796671200:t> (06:20 AEDT) Guiseley vs Notts County FA Cup 2026/2027"
+          "display_title": "2:00 PM <t:1796759700:t> (06:55 AEDT) Manchester United vs RB Leipzig UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 006",
+          "slot_norm": "AU STAN 6",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796759700:t> (06:55 AEDT) Manchester United vs RB Leipzig UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796759700:t> (06:55 AEDT) Bayern München vs Slavia Praha UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 007",
+          "slot_norm": "AU STAN 7",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796759700:t> (06:55 AEDT) Bayern München vs Slavia Praha UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796759700:t> (06:55 AEDT) Napoli vs Club Brugge UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 008",
+          "slot_norm": "AU STAN 8",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796759700:t> (06:55 AEDT) Napoli vs Club Brugge UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796759700:t> (06:55 AEDT) Roma vs Sporting CP UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 009",
+          "slot_norm": "AU STAN 9",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796759700:t> (06:55 AEDT) Roma vs Sporting CP UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796759700:t> (06:55 AEDT) AEK Athens vs Galatasaray UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 010",
+          "slot_norm": "AU STAN 10",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796759700:t> (06:55 AEDT) AEK Athens vs Galatasaray UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796810100:t> (20:55 AEDT) Seoul vs Gwangju K League Playoff 2026",
+          "slot": "AU STAN 011",
+          "slot_norm": "AU STAN 11",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796810100:t> (20:55 AEDT) Seoul vs Gwangju K League Playoff 2026"
+        },
+        {
+          "display_title": "2:00 PM <t:1796820900:t> (23:55 AEDT) Arsenal U19 vs Real Madrid U19 UEFA Youth League 2026/2027",
+          "slot": "AU STAN 012",
+          "slot_norm": "AU STAN 12",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796820900:t> (23:55 AEDT) Arsenal U19 vs Real Madrid U19 UEFA Youth League 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796838000:t> (04:40 AEDT) Slovan Bratislava vs Shakhtar Donetsk UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 013",
+          "slot_norm": "AU STAN 13",
+          "start": "2026-12-10T12:00:00+11:00",
+          "stop": "2026-12-11T00:00:00+11:00",
+          "title": "<t:1796838000:t> (04:40 AEDT) Slovan Bratislava vs Shakhtar Donetsk UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796838000:t> (04:40 AEDT) Real Betis vs Como UEFA Champions League Matchday 6 2026/2027",
+          "slot": "AU STAN 014",
+          "slot_norm": "AU STAN 14",
+          "start": "2026-12-10T12:00:00+11:00",
+          "stop": "2026-12-11T00:00:00+11:00",
+          "title": "<t:1796838000:t> (04:40 AEDT) Real Betis vs Como UEFA Champions League Matchday 6 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027",
-          "slot": "AU STAN B 003",
-          "slot_norm": "AU STAN B 3",
+          "slot": "AU STAN B 001",
+          "slot_norm": "AU STAN B 1",
           "start": "2026-12-09T12:00:00+11:00",
           "stop": "2026-12-10T00:00:00+11:00",
           "title": "<t:1796751600:t> (04:40 AEDT) Villarreal vs Sabah UEFA Champions League Matchday 6 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027",
-          "slot": "AU STAN B 004",
-          "slot_norm": "AU STAN B 4",
+          "slot": "AU STAN B 002",
+          "slot_norm": "AU STAN B 2",
           "start": "2026-12-09T12:00:00+11:00",
           "stop": "2026-12-10T00:00:00+11:00",
           "title": "<t:1796751600:t> (04:40 AEDT) Viking vs Feyenoord UEFA Champions League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1796758800:t> (06:40 AEDT) Football Zone: MD6 Wednesday UEFA Champions League 2026/27",
+          "slot": "AU STAN B 003",
+          "slot_norm": "AU STAN B 3",
+          "start": "2026-12-09T12:00:00+11:00",
+          "stop": "2026-12-10T00:00:00+11:00",
+          "title": "<t:1796758800:t> (06:40 AEDT) Football Zone: MD6 Wednesday UEFA Champions League 2026/27"
         }
       ],
       "group": "AU STAN",
-      "message_id": 647732972,
-      "message_timestamp": 1796648503,
+      "message_id": 648137340,
+      "message_timestamp": 1796734874,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-07T15:51:07.064117+00:00"
+      "updated_at": "2026-12-08T18:51:10.847926+00:00"
     }
   },
   "version": 1
