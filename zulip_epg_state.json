@@ -4,19 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797037200:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797037200:t> (20:00 ET) iRacing"
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797123600:t> (20:00 ET) iRacing"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 649128550,
-      "message_timestamp": 1796965249,
+      "message_id": 649501710,
+      "message_timestamp": 1797051659,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-11T05:59:39.577269+00:00"
+      "updated_at": "2026-12-12T14:56:28.519942+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,229 +112,341 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1796997600:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1796997600:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: Charlton Athletic vs Swansea City",
+          "slot": "PARAMOUNT C 07",
+          "slot_norm": "PARAMOUNT C 7",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797087000:t> (09:50 ET) English Football League: Charlton Athletic vs Swansea City"
         },
         {
-          "display_title": "6:00 AM <t:1797004800:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797004800:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: West Ham United vs Bristol City",
+          "slot": "PARAMOUNT C 08",
+          "slot_norm": "PARAMOUNT C 8",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797087000:t> (09:50 ET) English Football League: West Ham United vs Bristol City"
         },
         {
-          "display_title": "6:00 AM <t:1797007800:t> (11:50 ET) UFC: UFC 335: Weigh-In Desk Show",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797007800:t> (11:50 ET) UFC: UFC 335: Weigh-In Desk Show"
+          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: Sheffield United vs Burnley",
+          "slot": "PARAMOUNT C 09",
+          "slot_norm": "PARAMOUNT C 9",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797087000:t> (09:50 ET) English Football League: Sheffield United vs Burnley"
         },
         {
-          "display_title": "6:00 AM <t:1797008400:t> (12:00 ET) CBS Sports HQ: Just Football",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797008400:t> (12:00 ET) CBS Sports HQ: Just Football"
+          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: Cardiff City vs Southampton",
+          "slot": "PARAMOUNT C 10",
+          "slot_norm": "PARAMOUNT C 10",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797087000:t> (09:50 ET) English Football League: Cardiff City vs Southampton"
         },
         {
-          "display_title": "6:00 AM <t:1797015000:t> (13:50 ET) Barclays Women's Super League: Everton vs Arsenal",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797015000:t> (13:50 ET) Barclays Women's Super League: Everton vs Arsenal"
+          "display_title": "6:00 AM <t:1797094200:t> (11:50 ET) Serie A: Lecce vs Sassuolo",
+          "slot": "PARAMOUNT C 11",
+          "slot_norm": "PARAMOUNT C 11",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797094200:t> (11:50 ET) Serie A: Lecce vs Sassuolo"
         },
         {
-          "display_title": "6:00 AM <t:1797015000:t> (13:50 ET) Barclays Women's Super League: Tottenham vs Charlton Athletic",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797015000:t> (13:50 ET) Barclays Women's Super League: Tottenham vs Charlton Athletic"
+          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) Serie A: Como vs Bologna",
+          "slot": "PARAMOUNT C 12",
+          "slot_norm": "PARAMOUNT C 12",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797102000:t> (14:00 ET) Serie A: Como vs Bologna"
         },
         {
-          "display_title": "6:00 AM <t:1797015600:t> (14:00 ET) CBS Sports HQ: The Early Edge",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797015600:t> (14:00 ET) CBS Sports HQ: The Early Edge"
+          "display_title": "6:00 AM <t:1797109200:t> (16:00 ET) UFC: UFC 335 English",
+          "slot": "PARAMOUNT C 13",
+          "slot_norm": "PARAMOUNT C 13",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797109200:t> (16:00 ET) UFC: UFC 335 English"
         },
         {
-          "display_title": "6:00 AM <t:1797017700:t> (14:35 ET) Serie A: Udinese vs Frosinone",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797017700:t> (14:35 ET) Serie A: Udinese vs Frosinone"
+          "display_title": "6:00 AM <t:1797109200:t> (16:00 ET) UFC: UFC 335 em Português",
+          "slot": "PARAMOUNT C 14",
+          "slot_norm": "PARAMOUNT C 14",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797109200:t> (16:00 ET) UFC: UFC 335 em Português"
         },
         {
-          "display_title": "6:00 AM <t:1797018600:t> (14:50 ET) English Football League: Bolton Wanderers vs Wrexham",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797018600:t> (14:50 ET) English Football League: Bolton Wanderers vs Wrexham"
+          "display_title": "6:00 AM <t:1797109200:t> (16:00 ET) UFC: UFC 335 en Español",
+          "slot": "PARAMOUNT C 15",
+          "slot_norm": "PARAMOUNT C 15",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797109200:t> (16:00 ET) UFC: UFC 335 en Español"
         },
         {
-          "display_title": "6:00 AM <t:1797019200:t> (15:00 ET) CBS Sports HQ: This Just In",
-          "slot": "PARAMOUNT 010",
-          "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797019200:t> (15:00 ET) CBS Sports HQ: This Just In"
+          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) PBR: Unleash The Beast: PBR Manchester Day 2",
+          "slot": "PARAMOUNT C 16",
+          "slot_norm": "PARAMOUNT C 16",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797123600:t> (20:00 ET) PBR: Unleash The Beast: PBR Manchester Day 2"
         },
         {
-          "display_title": "6:00 AM <t:1797022800:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
-          "slot": "PARAMOUNT 011",
-          "slot_norm": "PARAMOUNT 11",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797022800:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
-        },
-        {
-          "display_title": "6:00 AM <t:1797030000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
-          "slot": "PARAMOUNT 012",
-          "slot_norm": "PARAMOUNT 12",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797030000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
-        },
-        {
-          "display_title": "6:00 AM <t:1797033600:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 013",
-          "slot_norm": "PARAMOUNT 13",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797033600:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights"
-        },
-        {
-          "display_title": "6:00 AM <t:1797036300:t> (19:45 ET) PBR: Unleash The Beast: PBR Manchester Day 1",
-          "slot": "PARAMOUNT 014",
-          "slot_norm": "PARAMOUNT 14",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797036300:t> (19:45 ET) PBR: Unleash The Beast: PBR Manchester Day 1"
-        },
-        {
-          "display_title": "6:00 AM <t:1797037200:t> (20:00 ET) UFC: UFC 335: Ceremonial Weigh-In",
-          "slot": "PARAMOUNT 015",
-          "slot_norm": "PARAMOUNT 15",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797037200:t> (20:00 ET) UFC: UFC 335: Ceremonial Weigh-In"
-        },
-        {
-          "display_title": "6:00 AM <t:1797007800:t> (11:50 ET) UFC 335: Weigh In Desk Show",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797007800:t> (11:50 ET) UFC 335: Weigh In Desk Show"
-        },
-        {
-          "display_title": "6:00 AM <t:1797015000:t> (13:50 ET) Everton vs Arsenal",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797015000:t> (13:50 ET) Everton vs Arsenal"
-        },
-        {
-          "display_title": "6:00 AM <t:1797015000:t> (13:50 ET) Tottenham vs Charlton Athletic",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797015000:t> (13:50 ET) Tottenham vs Charlton Athletic"
-        },
-        {
-          "display_title": "6:00 AM <t:1797017700:t> (14:35 ET) Udinese vs Frosinone",
-          "slot": "PARAMOUNT B 004",
-          "slot_norm": "PARAMOUNT B 4",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797017700:t> (14:35 ET) Udinese vs Frosinone"
-        },
-        {
-          "display_title": "6:00 AM <t:1797018600:t> (14:50 ET) Bolton Wanderers vs Wrexham",
-          "slot": "PARAMOUNT B 005",
-          "slot_norm": "PARAMOUNT B 5",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797018600:t> (14:50 ET) Bolton Wanderers vs Wrexham"
-        },
-        {
-          "display_title": "6:00 AM <t:1797036300:t> (19:45 ET) PBR Manchester Day 1",
-          "slot": "PARAMOUNT B 006",
-          "slot_norm": "PARAMOUNT B 6",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797036300:t> (19:45 ET) PBR Manchester Day 1"
-        },
-        {
-          "display_title": "6:00 AM <t:1797037200:t> (20:00 ET) UFC 335: Ceremonial Weigh In",
-          "slot": "PARAMOUNT B 007",
-          "slot_norm": "PARAMOUNT B 7",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797037200:t> (20:00 ET) UFC 335: Ceremonial Weigh In"
-        },
-        {
-          "display_title": "6:00 AM <t:1797007800:t> (11:50 ET) UFC: UFC 335 Weigh In Desk Show",
-          "slot": "PARAMOUNT C 01",
-          "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797007800:t> (11:50 ET) UFC: UFC 335 Weigh In Desk Show"
-        },
-        {
-          "display_title": "6:00 AM <t:1797015000:t> (13:50 ET) Barclays Women's Super League: Everton vs Arsenal",
-          "slot": "PARAMOUNT C 02",
-          "slot_norm": "PARAMOUNT C 2",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797015000:t> (13:50 ET) Barclays Women's Super League: Everton vs Arsenal"
+          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) UFC: UFC 335 Multiview",
+          "slot": "PARAMOUNT C 17",
+          "slot_norm": "PARAMOUNT C 17",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797127200:t> (21:00 ET) UFC: UFC 335 Multiview"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 649264785,
-      "message_timestamp": 1796997657,
+      "message_id": 649542459,
+      "message_timestamp": 1797073275,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-11T23:46:12.076268+00:00"
+      "updated_at": "2026-12-12T14:56:28.695412+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797040800:t> (21:00 ET) Gamebred FC",
-          "slot": "PPV D 08",
-          "slot_norm": "PPV D 8",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797040800:t> (21:00 ET) Gamebred FC"
+          "display_title": "6:00 AM <t:1797112800:t> (17:00 ET) UFC 335 UFC 335 Oliveira vs Lopes",
+          "slot": "PPV 01",
+          "slot_norm": "PPV 1",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797112800:t> (17:00 ET) UFC 335 UFC 335 Oliveira vs Lopes"
         },
         {
-          "display_title": "6:00 AM <t:1797037200:t> (20:00 ET) Goosemas",
-          "slot": "PPV D 09",
-          "slot_norm": "PPV D 9",
-          "start": "2026-12-11T12:00:00-05:00",
-          "stop": "2026-12-12T00:00:00-05:00",
-          "title": "<t:1797037200:t> (20:00 ET) Goosemas"
+          "display_title": "6:00 AM <t:1797076800:t> (07:00 ET) WWE Wrestlepalooza",
+          "slot": "PPV 03",
+          "slot_norm": "PPV 3",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797076800:t> (07:00 ET) WWE Wrestlepalooza"
+        },
+        {
+          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Soro vs Liddard",
+          "slot": "PPV 04",
+          "slot_norm": "PPV 4",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797092100:t> (11:15 ET) Soro vs Liddard"
+        },
+        {
+          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) 12/ Glory Collision 10",
+          "slot": "PPV 05",
+          "slot_norm": "PPV 5",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797102000:t> (14:00 ET) 12/ Glory Collision 10"
+        },
+        {
+          "display_title": "6:00 AM <t:1797105600:t> (15:00 ET) WOW 35",
+          "slot": "PPV 06",
+          "slot_norm": "PPV 6",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797105600:t> (15:00 ET) WOW 35"
+        },
+        {
+          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes",
+          "slot": "PPV 07",
+          "slot_norm": "PPV 7",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes"
+        },
+        {
+          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu",
+          "slot": "PPV 08",
+          "slot_norm": "PPV 8",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu"
+        },
+        {
+          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu",
+          "slot": "PPV 09",
+          "slot_norm": "PPV 9",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu"
+        },
+        {
+          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) Championship Enduro Series",
+          "slot": "PPV 10",
+          "slot_norm": "PPV 10",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797123600:t> (20:00 ET) Championship Enduro Series"
+        },
+        {
+          "display_title": "6:00 AM <t:1797112800:t> (17:00 ET) UFC 335 Oliveira vs Lopes",
+          "slot": "PPV B 01",
+          "slot_norm": "PPV B 1",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797112800:t> (17:00 ET) UFC 335 Oliveira vs Lopes"
+        },
+        {
+          "display_title": "6:00 AM <t:1797076800:t> (07:00 ET) WWE Wrestlepalooza",
+          "slot": "PPV B 03",
+          "slot_norm": "PPV B 3",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797076800:t> (07:00 ET) WWE Wrestlepalooza"
+        },
+        {
+          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Soro vs Liddard",
+          "slot": "PPV B 04",
+          "slot_norm": "PPV B 4",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797092100:t> (11:15 ET) Soro vs Liddard"
+        },
+        {
+          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) 12/ Glory Collision 10",
+          "slot": "PPV B 05",
+          "slot_norm": "PPV B 5",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797102000:t> (14:00 ET) 12/ Glory Collision 10"
+        },
+        {
+          "display_title": "6:00 AM <t:1797105600:t> (15:00 ET) WOW 35",
+          "slot": "PPV B 06",
+          "slot_norm": "PPV B 6",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797105600:t> (15:00 ET) WOW 35"
+        },
+        {
+          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes",
+          "slot": "PPV B 07",
+          "slot_norm": "PPV B 7",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes"
+        },
+        {
+          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu",
+          "slot": "PPV B 08",
+          "slot_norm": "PPV B 8",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu"
+        },
+        {
+          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu",
+          "slot": "PPV B 09",
+          "slot_norm": "PPV B 9",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu"
+        },
+        {
+          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) Championship Enduro Series",
+          "slot": "PPV B 10",
+          "slot_norm": "PPV B 10",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797123600:t> (20:00 ET) Championship Enduro Series"
+        },
+        {
+          "display_title": "6:00 AM <t:1797077400:t> (07:10 ET) RWS Superfight: Mungkornlek vs Petchsila",
+          "slot": "PPV C 002",
+          "slot_norm": "PPV C 2",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797077400:t> (07:10 ET) RWS Superfight: Mungkornlek vs Petchsila"
+        },
+        {
+          "display_title": "6:00 AM <t:1797094800:t> (12:00 ET) GLORY Collision 10: Prelims",
+          "slot": "PPV C 003",
+          "slot_norm": "PPV C 3",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797094800:t> (12:00 ET) GLORY Collision 10: Prelims"
+        },
+        {
+          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard",
+          "slot": "PPV C 004",
+          "slot_norm": "PPV C 4",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard"
+        },
+        {
+          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard BU",
+          "slot": "PPV C 005",
+          "slot_norm": "PPV C 5",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard BU"
+        },
+        {
+          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) GLORY Collision 10",
+          "slot": "PPV C 006",
+          "slot_norm": "PPV C 6",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797102000:t> (14:00 ET) GLORY Collision 10"
+        },
+        {
+          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes (Prelims in UFC Section)",
+          "slot": "PPV C 007",
+          "slot_norm": "PPV C 7",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes (Prelims in UFC Section)"
+        },
+        {
+          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes",
+          "slot": "PPV C 008",
+          "slot_norm": "PPV C 8",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes"
+        },
+        {
+          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) Lara vs Tszyu: Prelims",
+          "slot": "PPV C 009",
+          "slot_norm": "PPV C 9",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797120000:t> (19:00 ET) Lara vs Tszyu: Prelims"
+        },
+        {
+          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu",
+          "slot": "PPV C 010",
+          "slot_norm": "PPV C 10",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu"
+        },
+        {
+          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu BU",
+          "slot": "PPV C 011",
+          "slot_norm": "PPV C 11",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu BU"
+        },
+        {
+          "display_title": "6:00 AM <t:1797112800:t> (17:00 ET) EARLY PRELIMS UFC 335",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-12-12T12:00:00-05:00",
+          "stop": "2026-12-13T00:00:00-05:00",
+          "title": "<t:1797112800:t> (17:00 ET) EARLY PRELIMS UFC 335"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 649439985,
-      "message_timestamp": 1797030058,
+      "message_id": 649566856,
+      "message_timestamp": 1797084035,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-11T23:46:12.338947+00:00"
+      "updated_at": "2026-12-12T14:56:28.914745+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -470,189 +582,157 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1796916300:t> (15:25 UTC) International T20 Series South Africa vs Bangladesh",
+          "display_title": "1:00 AM <t:1797074700:t> (11:25 UTC) Sky Bet Championship Preston vs Middlesbrough",
           "slot": "SKY SPORTS+ 01",
           "slot_norm": "SKY SPORTS+ 1",
-          "start": "2026-12-10T12:00:00+00:00",
-          "stop": "2026-12-11T00:00:00+00:00",
-          "title": "<t:1796916300:t> (15:25 UTC) International T20 Series South Africa vs Bangladesh"
+          "start": "2026-12-12T12:00:00+00:00",
+          "stop": "2026-12-13T00:00:00+00:00",
+          "title": "<t:1797074700:t> (11:25 UTC) Sky Bet Championship Preston vs Middlesbrough"
+        },
+        {
+          "display_title": "1:00 AM <t:1797077700:t> (12:15 UTC) Sky Bet Championship QPR vs Watford",
+          "slot": "SKY SPORTS+ 02",
+          "slot_norm": "SKY SPORTS+ 2",
+          "start": "2026-12-12T12:00:00+00:00",
+          "stop": "2026-12-13T00:00:00+00:00",
+          "title": "<t:1797077700:t> (12:15 UTC) Sky Bet Championship QPR vs Watford"
+        },
+        {
+          "display_title": "1:00 AM <t:1797077700:t> (12:15 UTC) Sky Bet League One Burton vs Reading",
+          "slot": "SKY SPORTS+ 03",
+          "slot_norm": "SKY SPORTS+ 3",
+          "start": "2026-12-12T12:00:00+00:00",
+          "stop": "2026-12-13T00:00:00+00:00",
+          "title": "<t:1797077700:t> (12:15 UTC) Sky Bet League One Burton vs Reading"
+        },
+        {
+          "display_title": "1:00 AM <t:1797077700:t> (12:15 UTC) Sky Bet League One Stevenage vs Stockport",
+          "slot": "SKY SPORTS+ 04",
+          "slot_norm": "SKY SPORTS+ 4",
+          "start": "2026-12-12T12:00:00+00:00",
+          "stop": "2026-12-13T00:00:00+00:00",
+          "title": "<t:1797077700:t> (12:15 UTC) Sky Bet League One Stevenage vs Stockport"
+        },
+        {
+          "display_title": "1:00 AM <t:1797077700:t> (12:15 UTC) Sky Bet League Two Chesterfield vs Grimsby",
+          "slot": "SKY SPORTS+ 05",
+          "slot_norm": "SKY SPORTS+ 5",
+          "start": "2026-12-12T12:00:00+00:00",
+          "stop": "2026-12-13T00:00:00+00:00",
+          "title": "<t:1797077700:t> (12:15 UTC) Sky Bet League Two Chesterfield vs Grimsby"
+        },
+        {
+          "display_title": "1:00 AM <t:1797077700:t> (12:15 UTC) Sky Bet League Two Tranmere vs York",
+          "slot": "SKY SPORTS+ 06",
+          "slot_norm": "SKY SPORTS+ 6",
+          "start": "2026-12-12T12:00:00+00:00",
+          "stop": "2026-12-13T00:00:00+00:00",
+          "title": "<t:1797077700:t> (12:15 UTC) Sky Bet League Two Tranmere vs York"
+        },
+        {
+          "display_title": "1:00 AM <t:1797094500:t> (16:55 UTC) Premier League Man City vs Chelsea",
+          "slot": "SKY SPORTS+ 07",
+          "slot_norm": "SKY SPORTS+ 7",
+          "start": "2026-12-12T12:00:00+00:00",
+          "stop": "2026-12-13T00:00:00+00:00",
+          "title": "<t:1797094500:t> (16:55 UTC) Premier League Man City vs Chelsea"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 648901653,
-      "message_timestamp": 1796911265,
+      "message_id": 649545463,
+      "message_timestamp": 1797075049,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-11T05:59:41.311619+00:00"
+      "updated_at": "2026-12-12T14:56:29.266584+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797015000:t> (05:50 AEDT) Everton vs Arsenal WSL 2026/27",
-          "slot": "AU STAN 001",
-          "slot_norm": "AU STAN 1",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797015000:t> (05:50 AEDT) Everton vs Arsenal WSL 2026/27"
+          "display_title": "2:00 PM <t:1797166800:t> (00:00 AEDT) Goal Rush: Arsenal vs Bournemouth • 14 Dec Premier League 2026/2027",
+          "slot": "AU STAN B 016",
+          "slot_norm": "AU STAN B 16",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797166800:t> (00:00 AEDT) Goal Rush: Arsenal vs Bournemouth • 14 Dec Premier League 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797015000:t> (05:50 AEDT) Tottenham Hotspur vs Charlton Athletic WSL 2026/27",
-          "slot": "AU STAN 002",
-          "slot_norm": "AU STAN 2",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797015000:t> (05:50 AEDT) Tottenham Hotspur vs Charlton Athletic WSL 2026/27"
+          "display_title": "2:00 PM <t:1797169800:t> (00:50 AEDT) Arsenal vs Bournemouth Premier League Matchweek 15 2026/2027",
+          "slot": "AU STAN B 017",
+          "slot_norm": "AU STAN B 17",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797169800:t> (00:50 AEDT) Arsenal vs Bournemouth Premier League Matchweek 15 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797029700:t> (09:55 AEDT) Day 1 • Sunshine Coast Global Youth Sevens 2026",
-          "slot": "AU STAN 003",
-          "slot_norm": "AU STAN 3",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797029700:t> (09:55 AEDT) Day 1 • Sunshine Coast Global Youth Sevens 2026"
+          "display_title": "2:00 PM <t:1797169800:t> (00:50 AEDT) Sunderland vs Nottingham Forest Premier League Matchweek 15 2026/2027",
+          "slot": "AU STAN B 018",
+          "slot_norm": "AU STAN B 18",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797169800:t> (00:50 AEDT) Sunderland vs Nottingham Forest Premier League Matchweek 15 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797051300:t> (15:55 AEDT) Gwangju vs Seoul ELand K League Playoff 2026",
-          "slot": "AU STAN 004",
-          "slot_norm": "AU STAN 4",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797051300:t> (15:55 AEDT) Gwangju vs Seoul ELand K League Playoff 2026"
+          "display_title": "2:00 PM <t:1797169800:t> (00:50 AEDT) Brighton & Hove Albion vs Everton Premier League Matchweek 15 2026/2027",
+          "slot": "AU STAN B 019",
+          "slot_norm": "AU STAN B 19",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797169800:t> (00:50 AEDT) Brighton & Hove Albion vs Everton Premier League Matchweek 15 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797051300:t> (15:55 AEDT) Cerezo Osaka vs Machida Zelvia J.League 2026",
-          "slot": "AU STAN 005",
-          "slot_norm": "AU STAN 5",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797051300:t> (15:55 AEDT) Cerezo Osaka vs Machida Zelvia J.League 2026"
+          "display_title": "2:00 PM <t:1797169800:t> (00:50 AEDT) West Ham United vs Aston Villa WSL 2026/27",
+          "slot": "AU STAN B 020",
+          "slot_norm": "AU STAN B 20",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797169800:t> (00:50 AEDT) West Ham United vs Aston Villa WSL 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1797058500:t> (17:55 AEDT) Gamba Osaka vs Tokyo Verdy J.League 2026",
-          "slot": "AU STAN 006",
-          "slot_norm": "AU STAN 6",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797058500:t> (17:55 AEDT) Gamba Osaka vs Tokyo Verdy J.League 2026"
+          "display_title": "2:00 PM <t:1797169800:t> (00:50 AEDT) Birmingham City vs Liverpool WSL 2026/27",
+          "slot": "AU STAN B 021",
+          "slot_norm": "AU STAN B 21",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797169800:t> (00:50 AEDT) Birmingham City vs Liverpool WSL 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1797078900:t> (23:35 AEDT) Chelsea vs London City Lionesses WSL 2026/27",
-          "slot": "AU STAN 007",
-          "slot_norm": "AU STAN 7",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797078900:t> (23:35 AEDT) Chelsea vs London City Lionesses WSL 2026/27"
+          "display_title": "2:00 PM <t:1797170400:t> (01:00 AEDT) Men\\`s Elite: Glasgow UCI Cyclocross World Cup 2026/27",
+          "slot": "AU STAN B 022",
+          "slot_norm": "AU STAN B 22",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797170400:t> (01:00 AEDT) Men\\`s Elite: Glasgow UCI Cyclocross World Cup 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1797084000:t> (01:00 AEDT) Goal Rush: Liverpool vs Leeds United • 13 Dec Premier League 2026/2027",
-          "slot": "AU STAN 008",
-          "slot_norm": "AU STAN 8",
-          "start": "2026-12-13T12:00:00+11:00",
-          "stop": "2026-12-14T00:00:00+11:00",
-          "title": "<t:1797084000:t> (01:00 AEDT) Goal Rush: Liverpool vs Leeds United • 13 Dec Premier League 2026/2027"
+          "display_title": "2:00 PM <t:1797178800:t> (03:20 AEDT) Coventry City vs Aston Villa Premier League Matchweek 15 2026/2027",
+          "slot": "AU STAN B 023",
+          "slot_norm": "AU STAN B 23",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797178800:t> (03:20 AEDT) Coventry City vs Aston Villa Premier League Matchweek 15 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797087000:t> (01:50 AEDT) Liverpool vs Leeds United Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN 009",
-          "slot_norm": "AU STAN 9",
-          "start": "2026-12-13T12:00:00+11:00",
-          "stop": "2026-12-14T00:00:00+11:00",
-          "title": "<t:1797087000:t> (01:50 AEDT) Liverpool vs Leeds United Premier League Matchweek 15 2026/2027"
+          "display_title": "2:00 PM <t:1797187800:t> (05:50 AEDT) Crystal Palace vs Manchester United Premier League Matchweek 15 2026/2027",
+          "slot": "AU STAN B 024",
+          "slot_norm": "AU STAN B 24",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797187800:t> (05:50 AEDT) Crystal Palace vs Manchester United Premier League Matchweek 15 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797087000:t> (01:50 AEDT) Ipswich Town vs Newcastle United Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN 010",
-          "slot_norm": "AU STAN 10",
-          "start": "2026-12-13T12:00:00+11:00",
-          "stop": "2026-12-14T00:00:00+11:00",
-          "title": "<t:1797087000:t> (01:50 AEDT) Ipswich Town vs Newcastle United Premier League Matchweek 15 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797087000:t> (01:50 AEDT) Fulham vs Brentford Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN 011",
-          "slot_norm": "AU STAN 11",
-          "start": "2026-12-13T12:00:00+11:00",
-          "stop": "2026-12-14T00:00:00+11:00",
-          "title": "<t:1797087000:t> (01:50 AEDT) Fulham vs Brentford Premier League Matchweek 15 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797091200:t> (03:00 AEDT) Final: PFL Africa 2026",
-          "slot": "AU STAN 012",
-          "slot_norm": "AU STAN 12",
-          "start": "2026-12-13T12:00:00+11:00",
-          "stop": "2026-12-14T00:00:00+11:00",
-          "title": "<t:1797091200:t> (03:00 AEDT) Final: PFL Africa 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1797096000:t> (04:20 AEDT) Manchester City vs Chelsea Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN 013",
-          "slot_norm": "AU STAN 13",
-          "start": "2026-12-13T12:00:00+11:00",
-          "stop": "2026-12-14T00:00:00+11:00",
-          "title": "<t:1797096000:t> (04:20 AEDT) Manchester City vs Chelsea Premier League Matchweek 15 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797096000:t> (04:20 AEDT) • Manchester City vs Chelsea Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN 014",
-          "slot_norm": "AU STAN 14",
-          "start": "2026-12-13T12:00:00+11:00",
-          "stop": "2026-12-14T00:00:00+11:00",
-          "title": "<t:1797096000:t> (04:20 AEDT) • Manchester City vs Chelsea Premier League Matchweek 15 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797015000:t> (05:50 AEDT) Everton vs Arsenal WSL 2026/27",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797015000:t> (05:50 AEDT) Everton vs Arsenal WSL 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1797015000:t> (05:50 AEDT) Tottenham Hotspur vs Charlton Athletic WSL 2026/27",
-          "slot": "AU STAN B 002",
-          "slot_norm": "AU STAN B 2",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797015000:t> (05:50 AEDT) Tottenham Hotspur vs Charlton Athletic WSL 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1797029700:t> (09:55 AEDT) Day 1 • Sunshine Coast Global Youth Sevens 2026",
-          "slot": "AU STAN B 003",
-          "slot_norm": "AU STAN B 3",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797029700:t> (09:55 AEDT) Day 1 • Sunshine Coast Global Youth Sevens 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1797051300:t> (15:55 AEDT) Gwangju vs Seoul ELand K League Playoff 2026",
-          "slot": "AU STAN B 004",
-          "slot_norm": "AU STAN B 4",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797051300:t> (15:55 AEDT) Gwangju vs Seoul ELand K League Playoff 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1797051300:t> (15:55 AEDT) Cerezo Osaka vs Machida Zelvia J.League 2026",
-          "slot": "AU STAN B 005",
-          "slot_norm": "AU STAN B 5",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797051300:t> (15:55 AEDT) Cerezo Osaka vs Machida Zelvia J.League 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1797058500:t> (17:55 AEDT) Gamba Osaka vs Tokyo Verdy J.League 2026",
-          "slot": "AU STAN B 006",
-          "slot_norm": "AU STAN B 6",
-          "start": "2026-12-12T12:00:00+11:00",
-          "stop": "2026-12-13T00:00:00+11:00",
-          "title": "<t:1797058500:t> (17:55 AEDT) Gamba Osaka vs Tokyo Verdy J.League 2026"
+          "display_title": "2:00 PM <t:1797187800:t> (05:50 AEDT) • Crystal Palace vs Manchester United Premier League Matchweek 15 2026/2027",
+          "slot": "AU STAN B 025",
+          "slot_norm": "AU STAN B 25",
+          "start": "2026-12-14T12:00:00+11:00",
+          "stop": "2026-12-15T00:00:00+11:00",
+          "title": "<t:1797187800:t> (05:50 AEDT) • Crystal Palace vs Manchester United Premier League Matchweek 15 2026/2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 649245540,
-      "message_timestamp": 1796994095,
+      "message_id": 649557789,
+      "message_timestamp": 1797080481,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-11T23:46:13.107664+00:00"
+      "updated_at": "2026-12-12T14:56:29.489222+00:00"
     }
   },
   "version": 1
