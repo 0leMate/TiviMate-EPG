@@ -4,19 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1797210000:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797123600:t> (20:00 ET) iRacing"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797210000:t> (20:00 ET) iRacing"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 649501710,
-      "message_timestamp": 1797051659,
+      "message_id": 649666703,
+      "message_timestamp": 1797138042,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-12T14:56:28.519942+00:00"
+      "updated_at": "2026-12-13T06:30:53.035187+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,341 +112,149 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: Charlton Athletic vs Swansea City",
-          "slot": "PARAMOUNT C 07",
-          "slot_norm": "PARAMOUNT C 7",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797087000:t> (09:50 ET) English Football League: Charlton Athletic vs Swansea City"
+          "display_title": "6:00 AM <t:1797160800:t> (06:20 ET) Lazio vs Roma",
+          "slot": "PARAMOUNT B 018",
+          "slot_norm": "PARAMOUNT B 18",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797160800:t> (06:20 ET) Lazio vs Roma"
         },
         {
-          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: West Ham United vs Bristol City",
-          "slot": "PARAMOUNT C 08",
-          "slot_norm": "PARAMOUNT C 8",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797087000:t> (09:50 ET) English Football League: West Ham United vs Bristol City"
+          "display_title": "6:00 AM <t:1797162600:t> (06:50 ET) Man. United vs Brighton",
+          "slot": "PARAMOUNT B 019",
+          "slot_norm": "PARAMOUNT B 19",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797162600:t> (06:50 ET) Man. United vs Brighton"
         },
         {
-          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: Sheffield United vs Burnley",
-          "slot": "PARAMOUNT C 09",
-          "slot_norm": "PARAMOUNT C 9",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797087000:t> (09:50 ET) English Football League: Sheffield United vs Burnley"
+          "display_title": "6:00 AM <t:1797162600:t> (06:50 ET) West Ham United vs Aston Villa",
+          "slot": "PARAMOUNT B 020",
+          "slot_norm": "PARAMOUNT B 20",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797162600:t> (06:50 ET) West Ham United vs Aston Villa"
         },
         {
-          "display_title": "6:00 AM <t:1797087000:t> (09:50 ET) English Football League: Cardiff City vs Southampton",
-          "slot": "PARAMOUNT C 10",
-          "slot_norm": "PARAMOUNT C 10",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797087000:t> (09:50 ET) English Football League: Cardiff City vs Southampton"
+          "display_title": "6:00 AM <t:1797169800:t> (08:50 ET) Inter vs Torino",
+          "slot": "PARAMOUNT B 021",
+          "slot_norm": "PARAMOUNT B 21",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797169800:t> (08:50 ET) Inter vs Torino"
         },
         {
-          "display_title": "6:00 AM <t:1797094200:t> (11:50 ET) Serie A: Lecce vs Sassuolo",
-          "slot": "PARAMOUNT C 11",
-          "slot_norm": "PARAMOUNT C 11",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797094200:t> (11:50 ET) Serie A: Lecce vs Sassuolo"
+          "display_title": "6:00 AM <t:1797180600:t> (11:50 ET) Parma vs Fiorentina",
+          "slot": "PARAMOUNT B 022",
+          "slot_norm": "PARAMOUNT B 22",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797180600:t> (11:50 ET) Parma vs Fiorentina"
         },
         {
-          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) Serie A: Como vs Bologna",
-          "slot": "PARAMOUNT C 12",
-          "slot_norm": "PARAMOUNT C 12",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797102000:t> (14:00 ET) Serie A: Como vs Bologna"
-        },
-        {
-          "display_title": "6:00 AM <t:1797109200:t> (16:00 ET) UFC: UFC 335 English",
-          "slot": "PARAMOUNT C 13",
-          "slot_norm": "PARAMOUNT C 13",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797109200:t> (16:00 ET) UFC: UFC 335 English"
-        },
-        {
-          "display_title": "6:00 AM <t:1797109200:t> (16:00 ET) UFC: UFC 335 em Português",
-          "slot": "PARAMOUNT C 14",
-          "slot_norm": "PARAMOUNT C 14",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797109200:t> (16:00 ET) UFC: UFC 335 em Português"
-        },
-        {
-          "display_title": "6:00 AM <t:1797109200:t> (16:00 ET) UFC: UFC 335 en Español",
-          "slot": "PARAMOUNT C 15",
-          "slot_norm": "PARAMOUNT C 15",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797109200:t> (16:00 ET) UFC: UFC 335 en Español"
-        },
-        {
-          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) PBR: Unleash The Beast: PBR Manchester Day 2",
-          "slot": "PARAMOUNT C 16",
-          "slot_norm": "PARAMOUNT C 16",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797123600:t> (20:00 ET) PBR: Unleash The Beast: PBR Manchester Day 2"
-        },
-        {
-          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) UFC: UFC 335 Multiview",
-          "slot": "PARAMOUNT C 17",
-          "slot_norm": "PARAMOUNT C 17",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797127200:t> (21:00 ET) UFC: UFC 335 Multiview"
+          "display_title": "6:00 AM <t:1797188400:t> (14:00 ET) Napoli vs Milan",
+          "slot": "PARAMOUNT B 023",
+          "slot_norm": "PARAMOUNT B 23",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797188400:t> (14:00 ET) Napoli vs Milan"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 649542459,
-      "message_timestamp": 1797073275,
+      "message_id": 649666777,
+      "message_timestamp": 1797138075,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-12T14:56:28.695412+00:00"
+      "updated_at": "2026-12-13T06:30:53.106234+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797112800:t> (17:00 ET) UFC 335 UFC 335 Oliveira vs Lopes",
+          "display_title": "6:00 AM <t:1797210000:t> (20:00 ET) Anthony Pettis FC 27",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797112800:t> (17:00 ET) UFC 335 UFC 335 Oliveira vs Lopes"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797210000:t> (20:00 ET) Anthony Pettis FC 27"
         },
         {
-          "display_title": "6:00 AM <t:1797076800:t> (07:00 ET) WWE Wrestlepalooza",
-          "slot": "PPV 03",
-          "slot_norm": "PPV 3",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797076800:t> (07:00 ET) WWE Wrestlepalooza"
-        },
-        {
-          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Soro vs Liddard",
-          "slot": "PPV 04",
-          "slot_norm": "PPV 4",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797092100:t> (11:15 ET) Soro vs Liddard"
-        },
-        {
-          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) 12/ Glory Collision 10",
-          "slot": "PPV 05",
-          "slot_norm": "PPV 5",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797102000:t> (14:00 ET) 12/ Glory Collision 10"
-        },
-        {
-          "display_title": "6:00 AM <t:1797105600:t> (15:00 ET) WOW 35",
-          "slot": "PPV 06",
-          "slot_norm": "PPV 6",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797105600:t> (15:00 ET) WOW 35"
-        },
-        {
-          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes",
-          "slot": "PPV 07",
-          "slot_norm": "PPV 7",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes"
-        },
-        {
-          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu",
-          "slot": "PPV 08",
-          "slot_norm": "PPV 8",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu"
-        },
-        {
-          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu",
-          "slot": "PPV 09",
-          "slot_norm": "PPV 9",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu"
-        },
-        {
-          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) Championship Enduro Series",
-          "slot": "PPV 10",
-          "slot_norm": "PPV 10",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797123600:t> (20:00 ET) Championship Enduro Series"
-        },
-        {
-          "display_title": "6:00 AM <t:1797112800:t> (17:00 ET) UFC 335 Oliveira vs Lopes",
+          "display_title": "6:00 AM <t:1797210000:t> (20:00 ET) Anthony Pettis FC 27",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797112800:t> (17:00 ET) UFC 335 Oliveira vs Lopes"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797210000:t> (20:00 ET) Anthony Pettis FC 27"
         },
         {
-          "display_title": "6:00 AM <t:1797076800:t> (07:00 ET) WWE Wrestlepalooza",
-          "slot": "PPV B 03",
-          "slot_norm": "PPV B 3",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797076800:t> (07:00 ET) WWE Wrestlepalooza"
-        },
-        {
-          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Soro vs Liddard",
-          "slot": "PPV B 04",
-          "slot_norm": "PPV B 4",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797092100:t> (11:15 ET) Soro vs Liddard"
-        },
-        {
-          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) 12/ Glory Collision 10",
-          "slot": "PPV B 05",
-          "slot_norm": "PPV B 5",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797102000:t> (14:00 ET) 12/ Glory Collision 10"
-        },
-        {
-          "display_title": "6:00 AM <t:1797105600:t> (15:00 ET) WOW 35",
-          "slot": "PPV B 06",
-          "slot_norm": "PPV B 6",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797105600:t> (15:00 ET) WOW 35"
-        },
-        {
-          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes",
-          "slot": "PPV B 07",
-          "slot_norm": "PPV B 7",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797120000:t> (19:00 ET) GCW Deck the Halls with Light Tubes"
-        },
-        {
-          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu",
-          "slot": "PPV B 08",
-          "slot_norm": "PPV B 8",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797120000:t> (19:00 ET) Prelims Lara vs Tszyu"
-        },
-        {
-          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu",
-          "slot": "PPV B 09",
-          "slot_norm": "PPV B 9",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu"
-        },
-        {
-          "display_title": "6:00 AM <t:1797123600:t> (20:00 ET) Championship Enduro Series",
-          "slot": "PPV B 10",
-          "slot_norm": "PPV B 10",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797123600:t> (20:00 ET) Championship Enduro Series"
-        },
-        {
-          "display_title": "6:00 AM <t:1797077400:t> (07:10 ET) RWS Superfight: Mungkornlek vs Petchsila",
-          "slot": "PPV C 002",
-          "slot_norm": "PPV C 2",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797077400:t> (07:10 ET) RWS Superfight: Mungkornlek vs Petchsila"
-        },
-        {
-          "display_title": "6:00 AM <t:1797094800:t> (12:00 ET) GLORY Collision 10: Prelims",
-          "slot": "PPV C 003",
-          "slot_norm": "PPV C 3",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797094800:t> (12:00 ET) GLORY Collision 10: Prelims"
-        },
-        {
-          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard",
-          "slot": "PPV C 004",
-          "slot_norm": "PPV C 4",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard"
-        },
-        {
-          "display_title": "6:00 AM <t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard BU",
-          "slot": "PPV C 005",
-          "slot_norm": "PPV C 5",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797092100:t> (11:15 ET) Bivol vs Smith & Soro vs Liddard BU"
-        },
-        {
-          "display_title": "6:00 AM <t:1797102000:t> (14:00 ET) GLORY Collision 10",
-          "slot": "PPV C 006",
-          "slot_norm": "PPV C 6",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797102000:t> (14:00 ET) GLORY Collision 10"
-        },
-        {
-          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes (Prelims in UFC Section)",
+          "display_title": "6:00 AM <t:1797206400:t> (19:00 ET) UFC 335: Oliveira vs Lopes (Prelims in UFC Section)",
           "slot": "PPV C 007",
           "slot_norm": "PPV C 7",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes (Prelims in UFC Section)"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797206400:t> (19:00 ET) UFC 335: Oliveira vs Lopes (Prelims in UFC Section)"
         },
         {
-          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes",
+          "display_title": "6:00 AM <t:1797206400:t> (19:00 ET) UFC 335: Oliveira vs Lopes",
           "slot": "PPV C 008",
           "slot_norm": "PPV C 8",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797120000:t> (19:00 ET) UFC 335: Oliveira vs Lopes"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797206400:t> (19:00 ET) UFC 335: Oliveira vs Lopes"
         },
         {
-          "display_title": "6:00 AM <t:1797120000:t> (19:00 ET) Lara vs Tszyu: Prelims",
+          "display_title": "6:00 AM <t:1797206400:t> (19:00 ET) Lara vs Tszyu: Prelims",
           "slot": "PPV C 009",
           "slot_norm": "PPV C 9",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797120000:t> (19:00 ET) Lara vs Tszyu: Prelims"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797206400:t> (19:00 ET) Lara vs Tszyu: Prelims"
         },
         {
-          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu",
+          "display_title": "6:00 AM <t:1797213600:t> (21:00 ET) Lara vs Tszyu",
           "slot": "PPV C 010",
           "slot_norm": "PPV C 10",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797213600:t> (21:00 ET) Lara vs Tszyu"
         },
         {
-          "display_title": "6:00 AM <t:1797127200:t> (21:00 ET) Lara vs Tszyu BU",
+          "display_title": "6:00 AM <t:1797213600:t> (21:00 ET) Lara vs Tszyu BU",
           "slot": "PPV C 011",
           "slot_norm": "PPV C 11",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797127200:t> (21:00 ET) Lara vs Tszyu BU"
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797213600:t> (21:00 ET) Lara vs Tszyu BU"
         },
         {
-          "display_title": "6:00 AM <t:1797112800:t> (17:00 ET) EARLY PRELIMS UFC 335",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-12T12:00:00-05:00",
-          "stop": "2026-12-13T00:00:00-05:00",
-          "title": "<t:1797112800:t> (17:00 ET) EARLY PRELIMS UFC 335"
+          "display_title": "6:00 AM <t:1797213600:t> (21:00 ET) Lara vs Tszyu",
+          "slot": "PPV C 012",
+          "slot_norm": "PPV C 12",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797213600:t> (21:00 ET) Lara vs Tszyu"
+        },
+        {
+          "display_title": "6:00 AM <t:1797213600:t> (21:00 ET) Lara vs Tszyu",
+          "slot": "PPV C 013",
+          "slot_norm": "PPV C 13",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797213600:t> (21:00 ET) Lara vs Tszyu"
+        },
+        {
+          "display_title": "6:00 AM <t:1797138900:t> (00:15 ET) Post Fight Conference UFC 335",
+          "slot": "PPV D 09",
+          "slot_norm": "PPV D 9",
+          "start": "2026-12-13T12:00:00-05:00",
+          "stop": "2026-12-14T00:00:00-05:00",
+          "title": "<t:1797138900:t> (00:15 ET) Post Fight Conference UFC 335"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 649566856,
-      "message_timestamp": 1797084035,
+      "message_id": 649674660,
+      "message_timestamp": 1797143436,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-12T14:56:28.914745+00:00"
+      "updated_at": "2026-12-13T06:30:53.179091+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
