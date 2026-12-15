@@ -4,35 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797292800:t> (19:00 ET) iRacing Pro Series \\| Sprint Cars",
-          "slot": "DIRT 01",
-          "slot_norm": "DIRT 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797292800:t> (19:00 ET) iRacing Pro Series \\| Sprint Cars"
-        },
-        {
-          "display_title": "6:00 AM <t:1797296400:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1797382800:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797296400:t> (20:00 ET) iRacing"
-        },
-        {
-          "display_title": "6:00 AM <t:1797292800:t> (19:00 ET) iRacing Pro Series \\| Sprint Cars",
-          "slot": "DIRT C 01",
-          "slot_norm": "DIRT C 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797292800:t> (19:00 ET) iRacing Pro Series \\| Sprint Cars"
+          "start": "2026-12-15T12:00:00-05:00",
+          "stop": "2026-12-16T00:00:00-05:00",
+          "title": "<t:1797382800:t> (20:00 ET) iRacing"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 649966468,
-      "message_timestamp": 1797255039,
+      "message_id": 650204074,
+      "message_timestamp": 1797310875,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-14T14:35:17.230890+00:00"
+      "updated_at": "2026-12-15T12:51:47.720851+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -128,159 +112,63 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797256800:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797256800:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
-        },
-        {
-          "display_title": "6:00 AM <t:1797264000:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797264000:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
-        },
-        {
-          "display_title": "6:00 AM <t:1797267600:t> (12:00 ET) CBS Sports HQ: Just Football",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797267600:t> (12:00 ET) CBS Sports HQ: Just Football"
-        },
-        {
-          "display_title": "6:00 AM <t:1797268800:t> (12:20 ET) Serie A: Atalanta vs Genoa",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797268800:t> (12:20 ET) Serie A: Atalanta vs Genoa"
-        },
-        {
-          "display_title": "6:00 AM <t:1797274800:t> (14:00 ET) CBS Sports HQ: College Football Insiders",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797274800:t> (14:00 ET) CBS Sports HQ: College Football Insiders"
-        },
-        {
-          "display_title": "6:00 AM <t:1797276900:t> (14:35 ET) Serie A: Juventus vs Monza",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797276900:t> (14:35 ET) Serie A: Juventus vs Monza"
-        },
-        {
-          "display_title": "6:00 AM <t:1797278400:t> (15:00 ET) CBS Sports HQ: This Just In",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797278400:t> (15:00 ET) CBS Sports HQ: This Just In"
-        },
-        {
-          "display_title": "6:00 AM <t:1797282000:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797282000:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
-        },
-        {
-          "display_title": "6:00 AM <t:1797289200:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797289200:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
-        },
-        {
-          "display_title": "6:00 AM <t:1797296400:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 010",
-          "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797296400:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
-        },
-        {
-          "display_title": "6:00 AM <t:1797268800:t> (12:20 ET) Atalanta vs Genoa",
+          "display_title": "6:00 AM <t:1797363000:t> (14:30 ET) Man. City vs Bradford City",
           "slot": "PARAMOUNT B 001",
           "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797268800:t> (12:20 ET) Atalanta vs Genoa"
+          "start": "2026-12-15T12:00:00-05:00",
+          "stop": "2026-12-16T00:00:00-05:00",
+          "title": "<t:1797363000:t> (14:30 ET) Man. City vs Bradford City"
         },
         {
-          "display_title": "6:00 AM <t:1797276900:t> (14:35 ET) Juventus vs Monza",
+          "display_title": "6:00 AM <t:1797363300:t> (14:35 ET) Doncaster Rovers vs Oxford United",
           "slot": "PARAMOUNT B 002",
           "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797276900:t> (14:35 ET) Juventus vs Monza"
+          "start": "2026-12-15T12:00:00-05:00",
+          "stop": "2026-12-16T00:00:00-05:00",
+          "title": "<t:1797363300:t> (14:35 ET) Doncaster Rovers vs Oxford United"
         },
         {
-          "display_title": "6:00 AM <t:1797268800:t> (12:20 ET) Serie A: Atalanta vs Genoa",
+          "display_title": "6:00 AM <t:1797364200:t> (14:50 ET) Bologna vs Palermo",
+          "slot": "PARAMOUNT B 003",
+          "slot_norm": "PARAMOUNT B 3",
+          "start": "2026-12-15T12:00:00-05:00",
+          "stop": "2026-12-16T00:00:00-05:00",
+          "title": "<t:1797364200:t> (14:50 ET) Bologna vs Palermo"
+        },
+        {
+          "display_title": "6:00 AM <t:1797363000:t> (14:30 ET) Carabao Cup: Man City vs Bradford City",
           "slot": "PARAMOUNT C 01",
           "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797268800:t> (12:20 ET) Serie A: Atalanta vs Genoa"
+          "start": "2026-12-15T12:00:00-05:00",
+          "stop": "2026-12-16T00:00:00-05:00",
+          "title": "<t:1797363000:t> (14:30 ET) Carabao Cup: Man City vs Bradford City"
         },
         {
-          "display_title": "6:00 AM <t:1797276900:t> (14:35 ET) Serie A: Juventus vs Monza",
+          "display_title": "6:00 AM <t:1797363300:t> (14:35 ET) English Football League: Doncaster Rovers vs Oxford United",
           "slot": "PARAMOUNT C 02",
           "slot_norm": "PARAMOUNT C 2",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797276900:t> (14:35 ET) Serie A: Juventus vs Monza"
+          "start": "2026-12-15T12:00:00-05:00",
+          "stop": "2026-12-16T00:00:00-05:00",
+          "title": "<t:1797363300:t> (14:35 ET) English Football League: Doncaster Rovers vs Oxford United"
+        },
+        {
+          "display_title": "6:00 AM <t:1797364200:t> (14:50 ET) Serie A: Bologna vs Palermo",
+          "slot": "PARAMOUNT C 03",
+          "slot_norm": "PARAMOUNT C 3",
+          "start": "2026-12-15T12:00:00-05:00",
+          "stop": "2026-12-16T00:00:00-05:00",
+          "title": "<t:1797364200:t> (14:50 ET) Serie A: Bologna vs Palermo"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 649957357,
-      "message_timestamp": 1797253279,
+      "message_id": 650298196,
+      "message_timestamp": 1797337858,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-14T14:35:17.321532+00:00"
+      "updated_at": "2026-12-15T12:51:48.219113+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
-        {
-          "display_title": "6:00 AM <t:1797296400:t> (20:00 ET) WWE Monday Night RAW John Cena Classic",
-          "slot": "PPV 02",
-          "slot_norm": "PPV 2",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797296400:t> (20:00 ET) WWE Monday Night RAW John Cena Classic"
-        },
-        {
-          "display_title": "6:00 AM <t:1797296400:t> (20:00 ET) WWE Monday Night RAW John Cena Classic",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797296400:t> (20:00 ET) WWE Monday Night RAW John Cena Classic"
-        },
-        {
-          "display_title": "6:00 AM <t:1797262200:t> (10:30 ET) HYPE Dubai: Tsarukyan vs Bykov",
-          "slot": "PPV C 001",
-          "slot_norm": "PPV C 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797262200:t> (10:30 ET) HYPE Dubai: Tsarukyan vs Bykov"
-        },
-        {
-          "display_title": "6:00 AM <t:1797262200:t> (10:30 ET) HYPE Dubai: Tsarukyan vs Bykov",
-          "slot": "PPV C 002",
-          "slot_norm": "PPV C 2",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797262200:t> (10:30 ET) HYPE Dubai: Tsarukyan vs Bykov"
-        },
         {
           "display_title": "6:00 AM <t:1797246000:t> (06:00 ET) WWE Monday Night RAW Live from Perth",
           "slot": "PPV D 01",
@@ -299,10 +187,10 @@
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 649976836,
-      "message_timestamp": 1797256888,
+      "message_id": 650197933,
+      "message_timestamp": 1797309039,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-14T14:35:17.412126+00:00"
+      "updated_at": "2026-12-15T12:51:48.659085+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -473,22 +361,6 @@
       "events": [
         {
           "display_title": "2:00 PM <t:1797276600:t> (06:30 AEDT) Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN 001",
-          "slot_norm": "AU STAN 1",
-          "start": "2026-12-15T12:00:00+11:00",
-          "stop": "2026-12-16T00:00:00+11:00",
-          "title": "<t:1797276600:t> (06:30 AEDT) Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797277800:t> (06:50 AEDT) • Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN 002",
-          "slot_norm": "AU STAN 2",
-          "start": "2026-12-15T12:00:00+11:00",
-          "stop": "2026-12-16T00:00:00+11:00",
-          "title": "<t:1797277800:t> (06:50 AEDT) • Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797276600:t> (06:30 AEDT) Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027",
           "slot": "AU STAN B 001",
           "slot_norm": "AU STAN B 1",
           "start": "2026-12-15T12:00:00+11:00",
@@ -505,10 +377,10 @@
         }
       ],
       "group": "AU STAN",
-      "message_id": 649957365,
-      "message_timestamp": 1797253281,
+      "message_id": 650268749,
+      "message_timestamp": 1797330639,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-14T14:35:17.704738+00:00"
+      "updated_at": "2026-12-15T12:51:49.921355+00:00"
     }
   },
   "version": 1
