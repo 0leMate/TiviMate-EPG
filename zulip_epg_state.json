@@ -112,115 +112,203 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Liverpool vs AFC Bournemouth",
-          "slot": "PARAMOUNT B 004",
-          "slot_norm": "PARAMOUNT B 4",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Liverpool vs AFC Bournemouth"
-        },
-        {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Crystal Palace vs Sunderland",
-          "slot": "PARAMOUNT B 005",
-          "slot_norm": "PARAMOUNT B 5",
+          "slot": "PARAMOUNT B 002",
+          "slot_norm": "PARAMOUNT B 2",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) Crystal Palace vs Sunderland"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Bayern vs Barcelona",
-          "slot": "PARAMOUNT B 006",
-          "slot_norm": "PARAMOUNT B 6",
+          "slot": "PARAMOUNT B 003",
+          "slot_norm": "PARAMOUNT B 3",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) Bayern vs Barcelona"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) The Golazo Show",
-          "slot": "PARAMOUNT B 007",
-          "slot_norm": "PARAMOUNT B 7",
+          "slot": "PARAMOUNT B 004",
+          "slot_norm": "PARAMOUNT B 4",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) The Golazo Show"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Inter vs Arsenal",
-          "slot": "PARAMOUNT B 008",
-          "slot_norm": "PARAMOUNT B 8",
+          "slot": "PARAMOUNT B 005",
+          "slot_norm": "PARAMOUNT B 5",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) Inter vs Arsenal"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Roma vs Real Madrid",
-          "slot": "PARAMOUNT B 009",
-          "slot_norm": "PARAMOUNT B 9",
+          "slot": "PARAMOUNT B 006",
+          "slot_norm": "PARAMOUNT B 6",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) Roma vs Real Madrid"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) OH Leuven vs Chelsea",
-          "slot": "PARAMOUNT B 010",
-          "slot_norm": "PARAMOUNT B 10",
+          "slot": "PARAMOUNT B 007",
+          "slot_norm": "PARAMOUNT B 7",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) OH Leuven vs Chelsea"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Man. City vs Austria Wien",
-          "slot": "PARAMOUNT B 011",
-          "slot_norm": "PARAMOUNT B 11",
+          "slot": "PARAMOUNT B 008",
+          "slot_norm": "PARAMOUNT B 8",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) Man. City vs Austria Wien"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Lyonnes vs BK Häcken",
-          "slot": "PARAMOUNT B 012",
-          "slot_norm": "PARAMOUNT B 12",
+          "slot": "PARAMOUNT B 009",
+          "slot_norm": "PARAMOUNT B 9",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) Lyonnes vs BK Häcken"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) PSG vs Juventus",
-          "slot": "PARAMOUNT B 013",
-          "slot_norm": "PARAMOUNT B 13",
+          "slot": "PARAMOUNT B 010",
+          "slot_norm": "PARAMOUNT B 10",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) PSG vs Juventus"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) HB Køge vs Benfica",
-          "slot": "PARAMOUNT B 014",
-          "slot_norm": "PARAMOUNT B 14",
+          "slot": "PARAMOUNT B 011",
+          "slot_norm": "PARAMOUNT B 11",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) HB Køge vs Benfica"
         },
         {
           "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Servette vs Paris FC",
-          "slot": "PARAMOUNT B 015",
-          "slot_norm": "PARAMOUNT B 15",
+          "slot": "PARAMOUNT B 012",
+          "slot_norm": "PARAMOUNT B 12",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797447600:t> (14:00 ET) Servette vs Paris FC"
         },
         {
           "display_title": "6:00 AM <t:1797450600:t> (14:50 ET) Napoli vs Fiorentina",
-          "slot": "PARAMOUNT B 016",
-          "slot_norm": "PARAMOUNT B 16",
+          "slot": "PARAMOUNT B 013",
+          "slot_norm": "PARAMOUNT B 13",
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797450600:t> (14:50 ET) Napoli vs Fiorentina"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Carabao Cup: Liverpool vs AFC Bournemouth",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Carabao Cup: Liverpool vs AFC Bournemouth"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Carabao Cup: Crystal Palace vs Sunderland",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Carabao Cup: Crystal Palace vs Sunderland"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Bayern vs Barcelona",
+          "slot": "PARAMOUNT C 03",
+          "slot_norm": "PARAMOUNT C 3",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Bayern vs Barcelona"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: The Golazo Show",
+          "slot": "PARAMOUNT C 04",
+          "slot_norm": "PARAMOUNT C 4",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: The Golazo Show"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Inter vs Arsenal",
+          "slot": "PARAMOUNT C 05",
+          "slot_norm": "PARAMOUNT C 5",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Inter vs Arsenal"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Roma vs Real Madrid",
+          "slot": "PARAMOUNT C 06",
+          "slot_norm": "PARAMOUNT C 6",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Roma vs Real Madrid"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: OH Leuven vs Chelsea",
+          "slot": "PARAMOUNT C 07",
+          "slot_norm": "PARAMOUNT C 7",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: OH Leuven vs Chelsea"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Man City vs Austria Wien",
+          "slot": "PARAMOUNT C 08",
+          "slot_norm": "PARAMOUNT C 8",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Man City vs Austria Wien"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Lyonnes vs BK Häcken",
+          "slot": "PARAMOUNT C 09",
+          "slot_norm": "PARAMOUNT C 9",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Lyonnes vs BK Häcken"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: PSG vs Juventus",
+          "slot": "PARAMOUNT C 10",
+          "slot_norm": "PARAMOUNT C 10",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: PSG vs Juventus"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: HB Køge vs Benfica",
+          "slot": "PARAMOUNT C 11",
+          "slot_norm": "PARAMOUNT C 11",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: HB Køge vs Benfica"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Servette vs Paris FC",
+          "slot": "PARAMOUNT C 12",
+          "slot_norm": "PARAMOUNT C 12",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Servette vs Paris FC"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 650606084,
-      "message_timestamp": 1797397298,
+      "message_id": 650658629,
+      "message_timestamp": 1797413470,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-16T07:03:06.865194+00:00"
+      "updated_at": "2026-12-16T19:00:56.691077+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -240,13 +328,21 @@
           "start": "2026-12-16T12:00:00-05:00",
           "stop": "2026-12-17T00:00:00-05:00",
           "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
+        },
+        {
+          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide Doomsday",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide Doomsday"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 650606060,
-      "message_timestamp": 1797397290,
+      "message_id": 650701841,
+      "message_timestamp": 1797422450,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-16T07:03:07.125554+00:00"
+      "updated_at": "2026-12-16T19:00:57.130463+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -408,27 +504,27 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
+          "display_title": "2:00 PM <t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
           "slot": "AU STAN 001",
           "slot_norm": "AU STAN 1",
           "start": "2026-12-16T12:00:00+11:00",
           "stop": "2026-12-17T00:00:00+11:00",
-          "title": "<t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
+          "title": "<t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
         },
         {
-          "display_title": "2:00 PM <t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
+          "display_title": "2:00 PM <t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
           "slot": "AU STAN B 001",
           "slot_norm": "AU STAN B 1",
           "start": "2026-12-16T12:00:00+11:00",
           "stop": "2026-12-17T00:00:00+11:00",
-          "title": "<t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
+          "title": "<t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
         }
       ],
       "group": "AU STAN",
-      "message_id": 650305334,
-      "message_timestamp": 1797339639,
+      "message_id": 650693796,
+      "message_timestamp": 1797420650,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-16T07:03:07.801875+00:00"
+      "updated_at": "2026-12-16T19:00:58.347899+00:00"
     }
   },
   "version": 1
