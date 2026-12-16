@@ -4,19 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797382800:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-15T12:00:00-05:00",
-          "stop": "2026-12-16T00:00:00-05:00",
-          "title": "<t:1797382800:t> (20:00 ET) iRacing"
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797469200:t> (20:00 ET) iRacing"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 650204074,
-      "message_timestamp": 1797310875,
+      "message_id": 650605960,
+      "message_timestamp": 1797397264,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-15T12:51:47.720851+00:00"
+      "updated_at": "2026-12-16T07:03:06.584788+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,85 +112,141 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797363000:t> (14:30 ET) Man. City vs Bradford City",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-15T12:00:00-05:00",
-          "stop": "2026-12-16T00:00:00-05:00",
-          "title": "<t:1797363000:t> (14:30 ET) Man. City vs Bradford City"
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Liverpool vs AFC Bournemouth",
+          "slot": "PARAMOUNT B 004",
+          "slot_norm": "PARAMOUNT B 4",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Liverpool vs AFC Bournemouth"
         },
         {
-          "display_title": "6:00 AM <t:1797363300:t> (14:35 ET) Doncaster Rovers vs Oxford United",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-15T12:00:00-05:00",
-          "stop": "2026-12-16T00:00:00-05:00",
-          "title": "<t:1797363300:t> (14:35 ET) Doncaster Rovers vs Oxford United"
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Crystal Palace vs Sunderland",
+          "slot": "PARAMOUNT B 005",
+          "slot_norm": "PARAMOUNT B 5",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Crystal Palace vs Sunderland"
         },
         {
-          "display_title": "6:00 AM <t:1797364200:t> (14:50 ET) Bologna vs Palermo",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2026-12-15T12:00:00-05:00",
-          "stop": "2026-12-16T00:00:00-05:00",
-          "title": "<t:1797364200:t> (14:50 ET) Bologna vs Palermo"
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Bayern vs Barcelona",
+          "slot": "PARAMOUNT B 006",
+          "slot_norm": "PARAMOUNT B 6",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Bayern vs Barcelona"
         },
         {
-          "display_title": "6:00 AM <t:1797363000:t> (14:30 ET) Carabao Cup: Man City vs Bradford City",
-          "slot": "PARAMOUNT C 01",
-          "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-15T12:00:00-05:00",
-          "stop": "2026-12-16T00:00:00-05:00",
-          "title": "<t:1797363000:t> (14:30 ET) Carabao Cup: Man City vs Bradford City"
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) The Golazo Show",
+          "slot": "PARAMOUNT B 007",
+          "slot_norm": "PARAMOUNT B 7",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) The Golazo Show"
         },
         {
-          "display_title": "6:00 AM <t:1797363300:t> (14:35 ET) English Football League: Doncaster Rovers vs Oxford United",
-          "slot": "PARAMOUNT C 02",
-          "slot_norm": "PARAMOUNT C 2",
-          "start": "2026-12-15T12:00:00-05:00",
-          "stop": "2026-12-16T00:00:00-05:00",
-          "title": "<t:1797363300:t> (14:35 ET) English Football League: Doncaster Rovers vs Oxford United"
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Inter vs Arsenal",
+          "slot": "PARAMOUNT B 008",
+          "slot_norm": "PARAMOUNT B 8",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Inter vs Arsenal"
         },
         {
-          "display_title": "6:00 AM <t:1797364200:t> (14:50 ET) Serie A: Bologna vs Palermo",
-          "slot": "PARAMOUNT C 03",
-          "slot_norm": "PARAMOUNT C 3",
-          "start": "2026-12-15T12:00:00-05:00",
-          "stop": "2026-12-16T00:00:00-05:00",
-          "title": "<t:1797364200:t> (14:50 ET) Serie A: Bologna vs Palermo"
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Roma vs Real Madrid",
+          "slot": "PARAMOUNT B 009",
+          "slot_norm": "PARAMOUNT B 9",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Roma vs Real Madrid"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) OH Leuven vs Chelsea",
+          "slot": "PARAMOUNT B 010",
+          "slot_norm": "PARAMOUNT B 10",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) OH Leuven vs Chelsea"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Man. City vs Austria Wien",
+          "slot": "PARAMOUNT B 011",
+          "slot_norm": "PARAMOUNT B 11",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Man. City vs Austria Wien"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Lyonnes vs BK Häcken",
+          "slot": "PARAMOUNT B 012",
+          "slot_norm": "PARAMOUNT B 12",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Lyonnes vs BK Häcken"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) PSG vs Juventus",
+          "slot": "PARAMOUNT B 013",
+          "slot_norm": "PARAMOUNT B 13",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) PSG vs Juventus"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) HB Køge vs Benfica",
+          "slot": "PARAMOUNT B 014",
+          "slot_norm": "PARAMOUNT B 14",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) HB Køge vs Benfica"
+        },
+        {
+          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Servette vs Paris FC",
+          "slot": "PARAMOUNT B 015",
+          "slot_norm": "PARAMOUNT B 15",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797447600:t> (14:00 ET) Servette vs Paris FC"
+        },
+        {
+          "display_title": "6:00 AM <t:1797450600:t> (14:50 ET) Napoli vs Fiorentina",
+          "slot": "PARAMOUNT B 016",
+          "slot_norm": "PARAMOUNT B 16",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797450600:t> (14:50 ET) Napoli vs Fiorentina"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 650298196,
-      "message_timestamp": 1797337858,
+      "message_id": 650606084,
+      "message_timestamp": 1797397298,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-15T12:51:48.219113+00:00"
+      "updated_at": "2026-12-16T07:03:06.865194+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797246000:t> (06:00 ET) WWE Monday Night RAW Live from Perth",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797246000:t> (06:00 ET) WWE Monday Night RAW Live from Perth"
+          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "slot": "PPV 01",
+          "slot_norm": "PPV 1",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
         },
         {
-          "display_title": "6:00 AM <t:1797296400:t> (20:00 ET) WWE Monday Night RAW John Cena Classic",
-          "slot": "PPV D 02",
-          "slot_norm": "PPV D 2",
-          "start": "2026-12-14T12:00:00-05:00",
-          "stop": "2026-12-15T00:00:00-05:00",
-          "title": "<t:1797296400:t> (20:00 ET) WWE Monday Night RAW John Cena Classic"
+          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "slot": "PPV B 01",
+          "slot_norm": "PPV B 1",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 650197933,
-      "message_timestamp": 1797309039,
+      "message_id": 650606060,
+      "message_timestamp": 1797397290,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-15T12:51:48.659085+00:00"
+      "updated_at": "2026-12-16T07:03:07.125554+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -326,61 +382,53 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1797272700:t> (18:25 UTC) Premier League Hull vs Spurs",
-          "slot": "SKY SPORTS+ 01",
-          "slot_norm": "SKY SPORTS+ 1",
-          "start": "2026-12-14T12:00:00+00:00",
-          "stop": "2026-12-15T00:00:00+00:00",
-          "title": "<t:1797272700:t> (18:25 UTC) Premier League Hull vs Spurs"
+          "display_title": "1:00 AM <t:1797393300:t> (03:55 UTC) NBA Nuggets vs Trail Blazers",
+          "slot": "SKY SPORTS+ 06",
+          "slot_norm": "SKY SPORTS+ 6",
+          "start": "2026-12-16T12:00:00+00:00",
+          "stop": "2026-12-17T00:00:00+00:00",
+          "title": "<t:1797393300:t> (03:55 UTC) NBA Nuggets vs Trail Blazers"
         },
         {
-          "display_title": "1:00 AM <t:1797276600:t> (19:30 UTC) Hull vs Tottenham: Performance View",
-          "slot": "SKY SPORTS+ 02",
-          "slot_norm": "SKY SPORTS+ 2",
-          "start": "2026-12-14T12:00:00+00:00",
-          "stop": "2026-12-15T00:00:00+00:00",
-          "title": "<t:1797276600:t> (19:30 UTC) Hull vs Tottenham: Performance View"
-        },
-        {
-          "display_title": "1:00 AM <t:1797290700:t> (23:25 UTC) NBA 76ers vs Magic",
-          "slot": "SKY SPORTS+ 03",
-          "slot_norm": "SKY SPORTS+ 3",
-          "start": "2026-12-14T12:00:00+00:00",
-          "stop": "2026-12-15T00:00:00+00:00",
-          "title": "<t:1797290700:t> (23:25 UTC) NBA 76ers vs Magic"
+          "display_title": "1:00 AM <t:1797408300:t> (08:05 UTC) Big Bash League Sydney Thunder vs Adelaide Strikers",
+          "slot": "SKY SPORTS+ 07",
+          "slot_norm": "SKY SPORTS+ 7",
+          "start": "2026-12-16T12:00:00+00:00",
+          "stop": "2026-12-17T00:00:00+00:00",
+          "title": "<t:1797408300:t> (08:05 UTC) Big Bash League Sydney Thunder vs Adelaide Strikers"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 649966852,
-      "message_timestamp": 1797255101,
+      "message_id": 650556141,
+      "message_timestamp": 1797379312,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-14T14:35:17.597173+00:00"
+      "updated_at": "2026-12-16T07:03:07.544496+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797276600:t> (06:30 AEDT) Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-15T12:00:00+11:00",
-          "stop": "2026-12-16T00:00:00+11:00",
-          "title": "<t:1797276600:t> (06:30 AEDT) Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027"
+          "display_title": "2:00 PM <t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
+          "slot": "AU STAN 001",
+          "slot_norm": "AU STAN 1",
+          "start": "2026-12-16T12:00:00+11:00",
+          "stop": "2026-12-17T00:00:00+11:00",
+          "title": "<t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
         },
         {
-          "display_title": "2:00 PM <t:1797277800:t> (06:50 AEDT) • Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027",
-          "slot": "AU STAN B 002",
-          "slot_norm": "AU STAN B 2",
-          "start": "2026-12-15T12:00:00+11:00",
-          "stop": "2026-12-16T00:00:00+11:00",
-          "title": "<t:1797277800:t> (06:50 AEDT) • Hull City vs Tottenham Hotspur Premier League Matchweek 15 2026/2027"
+          "display_title": "2:00 PM <t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
+          "slot": "AU STAN B 001",
+          "slot_norm": "AU STAN B 1",
+          "start": "2026-12-16T12:00:00+11:00",
+          "stop": "2026-12-17T00:00:00+11:00",
+          "title": "<t:1797414900:t> (20:55 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
         }
       ],
       "group": "AU STAN",
-      "message_id": 650268749,
-      "message_timestamp": 1797330639,
+      "message_id": 650305334,
+      "message_timestamp": 1797339639,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-15T12:51:49.921355+00:00"
+      "updated_at": "2026-12-16T07:03:07.801875+00:00"
     }
   },
   "version": 1
