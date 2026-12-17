@@ -4,19 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797469200:t> (20:00 ET) iRacing"
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797555600:t> (20:00 ET) iRacing"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 650605960,
-      "message_timestamp": 1797397264,
+      "message_id": 650964543,
+      "message_timestamp": 1797483637,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-16T07:03:06.584788+00:00"
+      "updated_at": "2026-12-17T08:38:37.696858+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,253 +112,205 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Crystal Palace vs Sunderland",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Crystal Palace vs Sunderland"
+          "display_title": "6:00 AM <t:1797534000:t> (14:00 ET) Fleetwood Town vs Everton",
+          "slot": "PARAMOUNT B 014",
+          "slot_norm": "PARAMOUNT B 14",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797534000:t> (14:00 ET) Fleetwood Town vs Everton"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Bayern vs Barcelona",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Bayern vs Barcelona"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Panathinaikos vs Brighton",
+          "slot": "PARAMOUNT B 015",
+          "slot_norm": "PARAMOUNT B 15",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Panathinaikos vs Brighton"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) The Golazo Show",
-          "slot": "PARAMOUNT B 004",
-          "slot_norm": "PARAMOUNT B 4",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) The Golazo Show"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Ajax vs Getafe",
+          "slot": "PARAMOUNT B 016",
+          "slot_norm": "PARAMOUNT B 16",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Ajax vs Getafe"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Inter vs Arsenal",
-          "slot": "PARAMOUNT B 005",
-          "slot_norm": "PARAMOUNT B 5",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Inter vs Arsenal"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Crvena Zvezda vs Trabzonspor",
+          "slot": "PARAMOUNT B 017",
+          "slot_norm": "PARAMOUNT B 17",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Crvena Zvezda vs Trabzonspor"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Roma vs Real Madrid",
-          "slot": "PARAMOUNT B 006",
-          "slot_norm": "PARAMOUNT B 6",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Roma vs Real Madrid"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Atalanta vs Mjällby",
+          "slot": "PARAMOUNT B 018",
+          "slot_norm": "PARAMOUNT B 18",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Atalanta vs Mjällby"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) OH Leuven vs Chelsea",
-          "slot": "PARAMOUNT B 007",
-          "slot_norm": "PARAMOUNT B 7",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) OH Leuven vs Chelsea"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Monaco vs L. Red Imps",
+          "slot": "PARAMOUNT B 019",
+          "slot_norm": "PARAMOUNT B 19",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Monaco vs L. Red Imps"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Man. City vs Austria Wien",
-          "slot": "PARAMOUNT B 008",
-          "slot_norm": "PARAMOUNT B 8",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Man. City vs Austria Wien"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Braga vs Egnatia",
+          "slot": "PARAMOUNT B 020",
+          "slot_norm": "PARAMOUNT B 20",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Braga vs Egnatia"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Lyonnes vs BK Häcken",
-          "slot": "PARAMOUNT B 009",
-          "slot_norm": "PARAMOUNT B 9",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Lyonnes vs BK Häcken"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Craiova vs Copenhagen",
+          "slot": "PARAMOUNT B 021",
+          "slot_norm": "PARAMOUNT B 21",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Craiova vs Copenhagen"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) PSG vs Juventus",
-          "slot": "PARAMOUNT B 010",
-          "slot_norm": "PARAMOUNT B 10",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) PSG vs Juventus"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Kauno Žalgiris vs Freiburg",
+          "slot": "PARAMOUNT B 022",
+          "slot_norm": "PARAMOUNT B 22",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) Kauno Žalgiris vs Freiburg"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) HB Køge vs Benfica",
-          "slot": "PARAMOUNT B 011",
-          "slot_norm": "PARAMOUNT B 11",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) HB Køge vs Benfica"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Lugano vs K. Sint Truidense",
+          "slot": "PARAMOUNT B 023",
+          "slot_norm": "PARAMOUNT B 23",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) FC Lugano vs K. Sint Truidense"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Servette vs Paris FC",
-          "slot": "PARAMOUNT B 012",
-          "slot_norm": "PARAMOUNT B 12",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Servette vs Paris FC"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Midtjylland vs Hajduk Split",
+          "slot": "PARAMOUNT B 024",
+          "slot_norm": "PARAMOUNT B 24",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) FC Midtjylland vs Hajduk Split"
         },
         {
-          "display_title": "6:00 AM <t:1797450600:t> (14:50 ET) Napoli vs Fiorentina",
-          "slot": "PARAMOUNT B 013",
-          "slot_norm": "PARAMOUNT B 13",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797450600:t> (14:50 ET) Napoli vs Fiorentina"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Nordsjælland vs KuPS Kuopio",
+          "slot": "PARAMOUNT B 025",
+          "slot_norm": "PARAMOUNT B 25",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) FC Nordsjælland vs KuPS Kuopio"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Carabao Cup: Liverpool vs AFC Bournemouth",
-          "slot": "PARAMOUNT C 01",
-          "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Carabao Cup: Liverpool vs AFC Bournemouth"
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Twente vs Kairat Almaty",
+          "slot": "PARAMOUNT B 026",
+          "slot_norm": "PARAMOUNT B 26",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) FC Twente vs Kairat Almaty"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) Carabao Cup: Crystal Palace vs Sunderland",
-          "slot": "PARAMOUNT C 02",
-          "slot_norm": "PARAMOUNT C 2",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) Carabao Cup: Crystal Palace vs Sunderland"
+          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) FK Borac vs Riga FC",
+          "slot": "PARAMOUNT B 027",
+          "slot_norm": "PARAMOUNT B 27",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535860:t> (14:31 ET) FK Borac vs Riga FC"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Bayern vs Barcelona",
-          "slot": "PARAMOUNT C 03",
-          "slot_norm": "PARAMOUNT C 3",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Bayern vs Barcelona"
+          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) Jablonec vs FC Iberia Tbilisi",
+          "slot": "PARAMOUNT B 028",
+          "slot_norm": "PARAMOUNT B 28",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535860:t> (14:31 ET) Jablonec vs FC Iberia Tbilisi"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: The Golazo Show",
-          "slot": "PARAMOUNT C 04",
-          "slot_norm": "PARAMOUNT C 4",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: The Golazo Show"
+          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) Inter Escaldes vs AGF Aarhus",
+          "slot": "PARAMOUNT B 029",
+          "slot_norm": "PARAMOUNT B 29",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535860:t> (14:31 ET) Inter Escaldes vs AGF Aarhus"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Inter vs Arsenal",
-          "slot": "PARAMOUNT C 05",
-          "slot_norm": "PARAMOUNT C 5",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Inter vs Arsenal"
+          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) KAA Gent vs Brann",
+          "slot": "PARAMOUNT B 030",
+          "slot_norm": "PARAMOUNT B 30",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535860:t> (14:31 ET) KAA Gent vs Brann"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Roma vs Real Madrid",
-          "slot": "PARAMOUNT C 06",
-          "slot_norm": "PARAMOUNT C 6",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Roma vs Real Madrid"
+          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) Pafos vs Heart of Midlothian",
+          "slot": "PARAMOUNT B 031",
+          "slot_norm": "PARAMOUNT B 31",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535860:t> (14:31 ET) Pafos vs Heart of Midlothian"
         },
         {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: OH Leuven vs Chelsea",
-          "slot": "PARAMOUNT C 07",
-          "slot_norm": "PARAMOUNT C 7",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: OH Leuven vs Chelsea"
-        },
-        {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Man City vs Austria Wien",
-          "slot": "PARAMOUNT C 08",
-          "slot_norm": "PARAMOUNT C 8",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Man City vs Austria Wien"
-        },
-        {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Lyonnes vs BK Häcken",
-          "slot": "PARAMOUNT C 09",
-          "slot_norm": "PARAMOUNT C 9",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Lyonnes vs BK Häcken"
-        },
-        {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: PSG vs Juventus",
-          "slot": "PARAMOUNT C 10",
-          "slot_norm": "PARAMOUNT C 10",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: PSG vs Juventus"
-        },
-        {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: HB Køge vs Benfica",
-          "slot": "PARAMOUNT C 11",
-          "slot_norm": "PARAMOUNT C 11",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: HB Køge vs Benfica"
-        },
-        {
-          "display_title": "6:00 AM <t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Servette vs Paris FC",
-          "slot": "PARAMOUNT C 12",
-          "slot_norm": "PARAMOUNT C 12",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797447600:t> (14:00 ET) UEFA Women's Champions League: Servette vs Paris FC"
+          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) CSKA Sofia vs FC Thun",
+          "slot": "PARAMOUNT B 032",
+          "slot_norm": "PARAMOUNT B 32",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535860:t> (14:31 ET) CSKA Sofia vs FC Thun"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 650658629,
-      "message_timestamp": 1797413470,
+      "message_id": 650964588,
+      "message_timestamp": 1797483652,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-16T19:00:56.691077+00:00"
+      "updated_at": "2026-12-17T08:38:37.987128+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "display_title": "6:00 AM <t:1797562800:t> (22:00 ET) XFC 55",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797562800:t> (22:00 ET) XFC 55"
         },
         {
-          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "display_title": "6:00 AM <t:1797562800:t> (22:00 ET) XFC 55",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797562800:t> (22:00 ET) XFC 55"
         },
         {
-          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
         },
         {
-          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
           "slot": "PPV C 002",
           "slot_norm": "PPV C 2",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
-        },
-        {
-          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide Doomsday",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-16T12:00:00-05:00",
-          "stop": "2026-12-17T00:00:00-05:00",
-          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide Doomsday"
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 650848747,
-      "message_timestamp": 1797449436,
+      "message_id": 650964705,
+      "message_timestamp": 1797483682,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-17T01:28:44.338510+00:00"
+      "updated_at": "2026-12-17T08:38:38.275484+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
