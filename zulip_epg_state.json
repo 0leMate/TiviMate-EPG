@@ -312,13 +312,45 @@
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
           "title": "<t:1797562800:t> (22:00 ET) XFC 55"
+        },
+        {
+          "display_title": "6:00 AM <t:1797514200:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43",
+          "slot": "PPV C 001",
+          "slot_norm": "PPV C 1",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797514200:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43"
+        },
+        {
+          "display_title": "6:00 AM <t:1797544800:t> (17:00 ET) DeMoor vs Arlovski: Prelims",
+          "slot": "PPV C 002",
+          "slot_norm": "PPV C 2",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797544800:t> (17:00 ET) DeMoor vs Arlovski: Prelims"
+        },
+        {
+          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) DeMoor vs Arlovski",
+          "slot": "PPV C 003",
+          "slot_norm": "PPV C 3",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797555600:t> (20:00 ET) DeMoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) DeMoor vs Arlovski",
+          "slot": "PPV C 004",
+          "slot_norm": "PPV C 4",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797555600:t> (20:00 ET) DeMoor vs Arlovski"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 651055369,
-      "message_timestamp": 1797507074,
+      "message_id": 651317934,
+      "message_timestamp": 1797537651,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-17T16:44:29.642973+00:00"
+      "updated_at": "2026-12-17T22:18:04.804099+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",

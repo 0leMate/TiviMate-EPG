@@ -9622,22 +9622,22 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001:</display-name>
+    <display-name>PPV C 001: 08:30 ONE Friday Fights 183 &amp; The Inner Circle 43</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
     <display-name>PPV C 002</display-name>
-    <display-name>PPV C 002:</display-name>
+    <display-name>PPV C 002: 17:00 DeMoor vs Arlovski: Prelims</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.003">
     <display-name>PPV C 003</display-name>
-    <display-name>PPV C 003:</display-name>
+    <display-name>PPV C 003: 20:00 DeMoor vs Arlovski</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.004">
     <display-name>PPV C 004</display-name>
-    <display-name>PPV C 004:</display-name>
+    <display-name>PPV C 004: 20:00 DeMoor vs Arlovski</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.005">
@@ -16155,6 +16155,26 @@
   </programme>
   <programme start="20261217120000 -0500" stop="20261218000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.01">
     <title>6:00 AM &lt;t:1797562800:t&gt; (22:00 ET) XFC 55</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261217120000 -0500" stop="20261218000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
+    <title>6:00 AM &lt;t:1797514200:t&gt; (08:30 ET) ONE Friday Fights 183 &amp; The Inner Circle 43</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261217120000 -0500" stop="20261218000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.002">
+    <title>6:00 AM &lt;t:1797544800:t&gt; (17:00 ET) DeMoor vs Arlovski: Prelims</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261217120000 -0500" stop="20261218000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.003">
+    <title>6:00 AM &lt;t:1797555600:t&gt; (20:00 ET) DeMoor vs Arlovski</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261217120000 -0500" stop="20261218000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.004">
+    <title>6:00 AM &lt;t:1797555600:t&gt; (20:00 ET) DeMoor vs Arlovski</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
