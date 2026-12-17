@@ -112,163 +112,187 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797534000:t> (14:00 ET) Fleetwood Town vs Everton",
-          "slot": "PARAMOUNT B 014",
-          "slot_norm": "PARAMOUNT B 14",
+          "display_title": "6:00 AM <t:1797516000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
+          "slot": "PARAMOUNT 001",
+          "slot_norm": "PARAMOUNT 1",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797534000:t> (14:00 ET) Fleetwood Town vs Everton"
+          "title": "<t:1797516000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Panathinaikos vs Brighton",
-          "slot": "PARAMOUNT B 015",
-          "slot_norm": "PARAMOUNT B 15",
+          "display_title": "6:00 AM <t:1797523200:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
+          "slot": "PARAMOUNT 002",
+          "slot_norm": "PARAMOUNT 2",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Panathinaikos vs Brighton"
+          "title": "<t:1797523200:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Ajax vs Getafe",
-          "slot": "PARAMOUNT B 016",
-          "slot_norm": "PARAMOUNT B 16",
+          "display_title": "6:00 AM <t:1797526800:t> (12:00 ET) CBS Sports HQ: Just Football",
+          "slot": "PARAMOUNT 003",
+          "slot_norm": "PARAMOUNT 3",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Ajax vs Getafe"
+          "title": "<t:1797526800:t> (12:00 ET) CBS Sports HQ: Just Football"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Crvena Zvezda vs Trabzonspor",
-          "slot": "PARAMOUNT B 017",
-          "slot_norm": "PARAMOUNT B 17",
+          "display_title": "6:00 AM <t:1797534000:t> (14:00 ET) Carabao Cup: Fleetwood Town vs Everton",
+          "slot": "PARAMOUNT 004",
+          "slot_norm": "PARAMOUNT 4",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Crvena Zvezda vs Trabzonspor"
+          "title": "<t:1797534000:t> (14:00 ET) Carabao Cup: Fleetwood Town vs Everton"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Atalanta vs Mjällby",
-          "slot": "PARAMOUNT B 018",
-          "slot_norm": "PARAMOUNT B 18",
+          "display_title": "6:00 AM <t:1797534000:t> (14:00 ET) CBS Sports HQ: With the First Pick",
+          "slot": "PARAMOUNT 005",
+          "slot_norm": "PARAMOUNT 5",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Atalanta vs Mjällby"
+          "title": "<t:1797534000:t> (14:00 ET) CBS Sports HQ: With the First Pick"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Monaco vs L. Red Imps",
-          "slot": "PARAMOUNT B 019",
-          "slot_norm": "PARAMOUNT B 19",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Jablonec vs FC Iberia Tbilisi",
+          "slot": "PARAMOUNT 006",
+          "slot_norm": "PARAMOUNT 6",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Monaco vs L. Red Imps"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Jablonec vs FC Iberia Tbilisi"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Braga vs Egnatia",
-          "slot": "PARAMOUNT B 020",
-          "slot_norm": "PARAMOUNT B 20",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FC Midtjylland vs Hajduk Split",
+          "slot": "PARAMOUNT 007",
+          "slot_norm": "PARAMOUNT 7",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Braga vs Egnatia"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FC Midtjylland vs Hajduk Split"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Craiova vs Copenhagen",
-          "slot": "PARAMOUNT B 021",
-          "slot_norm": "PARAMOUNT B 21",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: CSKA Sofia vs FC Thun",
+          "slot": "PARAMOUNT 008",
+          "slot_norm": "PARAMOUNT 8",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Craiova vs Copenhagen"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: CSKA Sofia vs FC Thun"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) Kauno Žalgiris vs Freiburg",
-          "slot": "PARAMOUNT B 022",
-          "slot_norm": "PARAMOUNT B 22",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Pafos vs Heart of Midlothian",
+          "slot": "PARAMOUNT 009",
+          "slot_norm": "PARAMOUNT 9",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) Kauno Žalgiris vs Freiburg"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Pafos vs Heart of Midlothian"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Lugano vs K. Sint Truidense",
-          "slot": "PARAMOUNT B 023",
-          "slot_norm": "PARAMOUNT B 23",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: KAA Gent vs Brann",
+          "slot": "PARAMOUNT 010",
+          "slot_norm": "PARAMOUNT 10",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) FC Lugano vs K. Sint Truidense"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: KAA Gent vs Brann"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Midtjylland vs Hajduk Split",
-          "slot": "PARAMOUNT B 024",
-          "slot_norm": "PARAMOUNT B 24",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Inter Escaldes vs AGF Aarhus",
+          "slot": "PARAMOUNT 011",
+          "slot_norm": "PARAMOUNT 11",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) FC Midtjylland vs Hajduk Split"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Inter Escaldes vs AGF Aarhus"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Nordsjælland vs KuPS Kuopio",
-          "slot": "PARAMOUNT B 025",
-          "slot_norm": "PARAMOUNT B 25",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Panathinaikos vs Brighton",
+          "slot": "PARAMOUNT 012",
+          "slot_norm": "PARAMOUNT 12",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) FC Nordsjælland vs KuPS Kuopio"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Panathinaikos vs Brighton"
         },
         {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) FC Twente vs Kairat Almaty",
-          "slot": "PARAMOUNT B 026",
-          "slot_norm": "PARAMOUNT B 26",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Ajax vs Getafe",
+          "slot": "PARAMOUNT 013",
+          "slot_norm": "PARAMOUNT 13",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) FC Twente vs Kairat Almaty"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Ajax vs Getafe"
         },
         {
-          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) FK Borac vs Riga FC",
-          "slot": "PARAMOUNT B 027",
-          "slot_norm": "PARAMOUNT B 27",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Crvena Zvezda vs Trabzonspor",
+          "slot": "PARAMOUNT 014",
+          "slot_norm": "PARAMOUNT 14",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535860:t> (14:31 ET) FK Borac vs Riga FC"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Crvena Zvezda vs Trabzonspor"
         },
         {
-          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) Jablonec vs FC Iberia Tbilisi",
-          "slot": "PARAMOUNT B 028",
-          "slot_norm": "PARAMOUNT B 28",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Atalanta vs Mjällby",
+          "slot": "PARAMOUNT 015",
+          "slot_norm": "PARAMOUNT 15",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535860:t> (14:31 ET) Jablonec vs FC Iberia Tbilisi"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Atalanta vs Mjällby"
         },
         {
-          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) Inter Escaldes vs AGF Aarhus",
-          "slot": "PARAMOUNT B 029",
-          "slot_norm": "PARAMOUNT B 29",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Monaco vs L. Red Imps",
+          "slot": "PARAMOUNT 016",
+          "slot_norm": "PARAMOUNT 16",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535860:t> (14:31 ET) Inter Escaldes vs AGF Aarhus"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Monaco vs L. Red Imps"
         },
         {
-          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) KAA Gent vs Brann",
-          "slot": "PARAMOUNT B 030",
-          "slot_norm": "PARAMOUNT B 30",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Braga vs Egnatia",
+          "slot": "PARAMOUNT 017",
+          "slot_norm": "PARAMOUNT 17",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535860:t> (14:31 ET) KAA Gent vs Brann"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Braga vs Egnatia"
         },
         {
-          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) Pafos vs Heart of Midlothian",
-          "slot": "PARAMOUNT B 031",
-          "slot_norm": "PARAMOUNT B 31",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Craiova vs Copenhagen",
+          "slot": "PARAMOUNT 018",
+          "slot_norm": "PARAMOUNT 18",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535860:t> (14:31 ET) Pafos vs Heart of Midlothian"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Craiova vs Copenhagen"
         },
         {
-          "display_title": "6:00 AM <t:1797535860:t> (14:31 ET) CSKA Sofia vs FC Thun",
-          "slot": "PARAMOUNT B 032",
-          "slot_norm": "PARAMOUNT B 32",
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Kauno Žalgiris vs Freiburg",
+          "slot": "PARAMOUNT 019",
+          "slot_norm": "PARAMOUNT 19",
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535860:t> (14:31 ET) CSKA Sofia vs FC Thun"
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Kauno Žalgiris vs Freiburg"
+        },
+        {
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FC Lugano vs K. Sint-Truidense",
+          "slot": "PARAMOUNT 020",
+          "slot_norm": "PARAMOUNT 20",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FC Lugano vs K. Sint-Truidense"
+        },
+        {
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FK Borac vs Riga FC",
+          "slot": "PARAMOUNT 021",
+          "slot_norm": "PARAMOUNT 21",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FK Borac vs Riga FC"
+        },
+        {
+          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FC Nordsjælland vs KuPS Kuopio",
+          "slot": "PARAMOUNT 022",
+          "slot_norm": "PARAMOUNT 22",
+          "start": "2026-12-17T12:00:00-05:00",
+          "stop": "2026-12-18T00:00:00-05:00",
+          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FC Nordsjælland vs KuPS Kuopio"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 650964588,
-      "message_timestamp": 1797483652,
+      "message_id": 651088365,
+      "message_timestamp": 1797514248,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-17T08:38:37.987128+00:00"
+      "updated_at": "2026-12-17T16:44:29.444576+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -288,29 +312,13 @@
           "start": "2026-12-17T12:00:00-05:00",
           "stop": "2026-12-18T00:00:00-05:00",
           "title": "<t:1797562800:t> (22:00 ET) XFC 55"
-        },
-        {
-          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
-          "slot": "PPV C 001",
-          "slot_norm": "PPV C 1",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
-        },
-        {
-          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
-          "slot": "PPV C 002",
-          "slot_norm": "PPV C 2",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797555600:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 650964705,
-      "message_timestamp": 1797483682,
+      "message_id": 651055369,
+      "message_timestamp": 1797507074,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-17T08:38:38.275484+00:00"
+      "updated_at": "2026-12-17T16:44:29.642973+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -446,53 +454,61 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1797393300:t> (03:55 UTC) NBA Nuggets vs Trail Blazers",
-          "slot": "SKY SPORTS+ 06",
-          "slot_norm": "SKY SPORTS+ 6",
-          "start": "2026-12-16T12:00:00+00:00",
-          "stop": "2026-12-17T00:00:00+00:00",
-          "title": "<t:1797393300:t> (03:55 UTC) NBA Nuggets vs Trail Blazers"
-        },
-        {
-          "display_title": "1:00 AM <t:1797408300:t> (08:05 UTC) Big Bash League Sydney Thunder vs Adelaide Strikers",
-          "slot": "SKY SPORTS+ 07",
-          "slot_norm": "SKY SPORTS+ 7",
-          "start": "2026-12-16T12:00:00+00:00",
-          "stop": "2026-12-17T00:00:00+00:00",
-          "title": "<t:1797408300:t> (08:05 UTC) Big Bash League Sydney Thunder vs Adelaide Strikers"
+          "display_title": "1:00 AM <t:1797533700:t> (18:55 UTC) Fleetwood vs Everton",
+          "slot": "SKY SPORTS+ B 01",
+          "slot_norm": "SKY SPORTS+ B 1",
+          "start": "2026-12-17T12:00:00+00:00",
+          "stop": "2026-12-18T00:00:00+00:00",
+          "title": "<t:1797533700:t> (18:55 UTC) Fleetwood vs Everton"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 650556141,
-      "message_timestamp": 1797379312,
+      "message_id": 651070849,
+      "message_timestamp": 1797510735,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-16T07:03:07.544496+00:00"
+      "updated_at": "2026-12-17T16:44:29.967544+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
-          "slot": "AU STAN 001",
-          "slot_norm": "AU STAN 1",
-          "start": "2026-12-16T12:00:00+11:00",
-          "stop": "2026-12-17T00:00:00+11:00",
-          "title": "<t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Monaco vs Lincoln Red Imps UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 016",
+          "slot_norm": "AU STAN B 16",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Monaco vs Lincoln Red Imps UEFA Conference League Matchday 6 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-16T12:00:00+11:00",
-          "stop": "2026-12-17T00:00:00+11:00",
-          "title": "<t:1797415020:t> (20:57 AEDT) Kashima Antlers vs Machida Zelvia J.League 2026"
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Crvena zvezda vs Trabzonspor UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 017",
+          "slot_norm": "AU STAN B 17",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Crvena zvezda vs Trabzonspor UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Inter Club d\\`Escaldes vs AGF UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 018",
+          "slot_norm": "AU STAN B 18",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Inter Club d\\`Escaldes vs AGF UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537600:t> (07:00 AEDT) Day 1 • Auckland Global Youth Sevens 2026",
+          "slot": "AU STAN B 019",
+          "slot_norm": "AU STAN B 19",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537600:t> (07:00 AEDT) Day 1 • Auckland Global Youth Sevens 2026"
         }
       ],
       "group": "AU STAN",
-      "message_id": 650693796,
-      "message_timestamp": 1797420650,
+      "message_id": 651079092,
+      "message_timestamp": 1797512469,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-16T19:00:58.347899+00:00"
+      "updated_at": "2026-12-17T16:44:30.155319+00:00"
     }
   },
   "version": 1
