@@ -9622,12 +9622,12 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001:</display-name>
+    <display-name>PPV C 001: 20:00 WWE Worlds Collide DOOMSDAY</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
     <display-name>PPV C 002</display-name>
-    <display-name>PPV C 002:</display-name>
+    <display-name>PPV C 002: 20:00 WWE Worlds Collide DOOMSDAY</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.003">
@@ -16143,6 +16143,16 @@
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
   <programme start="20261216120000 -0500" stop="20261217000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.01">
+    <title>6:00 AM &lt;t:1797469200:t&gt; (20:00 ET) WWE Worlds Collide DOOMSDAY</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261216120000 -0500" stop="20261217000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
+    <title>6:00 AM &lt;t:1797469200:t&gt; (20:00 ET) WWE Worlds Collide DOOMSDAY</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261216120000 -0500" stop="20261217000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.002">
     <title>6:00 AM &lt;t:1797469200:t&gt; (20:00 ET) WWE Worlds Collide DOOMSDAY</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>

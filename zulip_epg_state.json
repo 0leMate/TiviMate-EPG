@@ -330,6 +330,22 @@
           "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
         },
         {
+          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "slot": "PPV C 001",
+          "slot_norm": "PPV C 1",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
+        },
+        {
+          "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY",
+          "slot": "PPV C 002",
+          "slot_norm": "PPV C 2",
+          "start": "2026-12-16T12:00:00-05:00",
+          "stop": "2026-12-17T00:00:00-05:00",
+          "title": "<t:1797469200:t> (20:00 ET) WWE Worlds Collide DOOMSDAY"
+        },
+        {
           "display_title": "6:00 AM <t:1797469200:t> (20:00 ET) WWE Worlds Collide Doomsday",
           "slot": "PPV D 01",
           "slot_norm": "PPV D 1",
@@ -339,10 +355,10 @@
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 650701841,
-      "message_timestamp": 1797422450,
+      "message_id": 650848747,
+      "message_timestamp": 1797449436,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-16T19:00:57.130463+00:00"
+      "updated_at": "2026-12-17T01:28:44.338510+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
