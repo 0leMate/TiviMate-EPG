@@ -112,27 +112,171 @@
       "channel": "paramount",
       "events": [
         {
+          "display_title": "6:00 AM <t:1797602400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
+          "slot": "PARAMOUNT 001",
+          "slot_norm": "PARAMOUNT 1",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797602400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+        },
+        {
+          "display_title": "6:00 AM <t:1797609600:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
+          "slot": "PARAMOUNT 002",
+          "slot_norm": "PARAMOUNT 2",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797609600:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+        },
+        {
+          "display_title": "6:00 AM <t:1797613200:t> (12:00 ET) CBS Sports HQ: Just Football",
+          "slot": "PARAMOUNT 003",
+          "slot_norm": "PARAMOUNT 3",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797613200:t> (12:00 ET) CBS Sports HQ: Just Football"
+        },
+        {
+          "display_title": "6:00 AM <t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio",
+          "slot": "PARAMOUNT 004",
+          "slot_norm": "PARAMOUNT 4",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio"
+        },
+        {
+          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) CBS Sports HQ: College Football Picks Show",
+          "slot": "PARAMOUNT 005",
+          "slot_norm": "PARAMOUNT 5",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797620400:t> (14:00 ET) CBS Sports HQ: College Football Picks Show"
+        },
+        {
+          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage",
+          "slot": "PARAMOUNT 006",
+          "slot_norm": "PARAMOUNT 6",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage"
+        },
+        {
+          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter",
+          "slot": "PARAMOUNT 007",
+          "slot_norm": "PARAMOUNT 7",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter"
+        },
+        {
+          "display_title": "6:00 AM <t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United",
+          "slot": "PARAMOUNT 008",
+          "slot_norm": "PARAMOUNT 8",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United"
+        },
+        {
+          "display_title": "6:00 AM <t:1797624000:t> (15:00 ET) CBS Sports HQ: This Just In",
+          "slot": "PARAMOUNT 009",
+          "slot_norm": "PARAMOUNT 9",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797624000:t> (15:00 ET) CBS Sports HQ: This Just In"
+        },
+        {
+          "display_title": "6:00 AM <t:1797627600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
+          "slot": "PARAMOUNT 010",
+          "slot_norm": "PARAMOUNT 10",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797627600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
+        },
+        {
+          "display_title": "6:00 AM <t:1797634800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
+          "slot": "PARAMOUNT 011",
+          "slot_norm": "PARAMOUNT 11",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797634800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
+        },
+        {
+          "display_title": "6:00 AM <t:1797638400:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights",
+          "slot": "PARAMOUNT 012",
+          "slot_norm": "PARAMOUNT 12",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797638400:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+        },
+        {
           "display_title": "6:00 AM <t:1797614400:t> (12:20 ET) Frosinone vs Lazio",
-          "slot": "PARAMOUNT B 021",
-          "slot_norm": "PARAMOUNT B 21",
+          "slot": "PARAMOUNT B 001",
+          "slot_norm": "PARAMOUNT B 1",
           "start": "2026-12-18T12:00:00-05:00",
           "stop": "2026-12-19T00:00:00-05:00",
           "title": "<t:1797614400:t> (12:20 ET) Frosinone vs Lazio"
         },
         {
           "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Lecce vs Inter",
-          "slot": "PARAMOUNT B 022",
-          "slot_norm": "PARAMOUNT B 22",
+          "slot": "PARAMOUNT B 002",
+          "slot_norm": "PARAMOUNT B 2",
           "start": "2026-12-18T12:00:00-05:00",
           "stop": "2026-12-19T00:00:00-05:00",
           "title": "<t:1797622500:t> (14:35 ET) Lecce vs Inter"
+        },
+        {
+          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Cambridge United vs Stevenage",
+          "slot": "PARAMOUNT B 003",
+          "slot_norm": "PARAMOUNT B 3",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797622500:t> (14:35 ET) Cambridge United vs Stevenage"
+        },
+        {
+          "display_title": "6:00 AM <t:1797623400:t> (14:50 ET) West Bromwich Albion vs Sheffield United",
+          "slot": "PARAMOUNT B 004",
+          "slot_norm": "PARAMOUNT B 4",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797623400:t> (14:50 ET) West Bromwich Albion vs Sheffield United"
+        },
+        {
+          "display_title": "6:00 AM <t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio"
+        },
+        {
+          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter"
+        },
+        {
+          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage",
+          "slot": "PARAMOUNT C 03",
+          "slot_norm": "PARAMOUNT C 3",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage"
+        },
+        {
+          "display_title": "6:00 AM <t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United",
+          "slot": "PARAMOUNT C 04",
+          "slot_norm": "PARAMOUNT C 4",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 651468487,
-      "message_timestamp": 1797570084,
+      "message_id": 651679458,
+      "message_timestamp": 1797602836,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-18T08:31:06.697318+00:00"
+      "updated_at": "2026-12-18T16:23:38.337152+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -248,13 +392,45 @@
           "start": "2026-12-18T12:00:00-05:00",
           "stop": "2026-12-19T00:00:00-05:00",
           "title": "<t:1797642000:t> (20:00 ET) DeMoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797645600:t> (21:00 ET) One fight Night 50",
+          "slot": "PPV C 005",
+          "slot_norm": "PPV C 5",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797645600:t> (21:00 ET) One fight Night 50"
+        },
+        {
+          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) PRELIMS DeMoor vs Arlovski",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797631200:t> (17:00 ET) PRELIMS DeMoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) DeMoor vs Arlovski",
+          "slot": "PPV D 02",
+          "slot_norm": "PPV D 2",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) DeMoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797638400:t> (19:00 ET) GFL Miami Monsters vs Buenos Aires Gauchos",
+          "slot": "PPV D 05",
+          "slot_norm": "PPV D 5",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797638400:t> (19:00 ET) GFL Miami Monsters vs Buenos Aires Gauchos"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 651477627,
-      "message_timestamp": 1797571850,
+      "message_id": 651639920,
+      "message_timestamp": 1797597132,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-18T08:31:07.154423+00:00"
+      "updated_at": "2026-12-18T16:23:38.845576+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -408,6 +584,126 @@
       "channel": "stan-sport",
       "events": [
         {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Panathinaikos vs Brighton & Hove Albion UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 001",
+          "slot_norm": "AU STAN B 1",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Panathinaikos vs Brighton & Hove Albion UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) CSKA Sofia vs Thun UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 002",
+          "slot_norm": "AU STAN B 2",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) CSKA Sofia vs Thun UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Jablonec vs Iberia 1999 UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 003",
+          "slot_norm": "AU STAN B 3",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Jablonec vs Iberia 1999 UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Sporting Braga vs Egnatia Rrogozhinë UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 004",
+          "slot_norm": "AU STAN B 4",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Sporting Braga vs Egnatia Rrogozhinë UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Universitatea Craiova vs København UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 005",
+          "slot_norm": "AU STAN B 5",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Universitatea Craiova vs København UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Twente vs Kairat UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 006",
+          "slot_norm": "AU STAN B 6",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Twente vs Kairat UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Gent vs Brann UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 007",
+          "slot_norm": "AU STAN B 7",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Gent vs Brann UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Borac Banja Luka vs Riga UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 008",
+          "slot_norm": "AU STAN B 8",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Borac Banja Luka vs Riga UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Lugano vs SintTruiden UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 009",
+          "slot_norm": "AU STAN B 9",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Lugano vs SintTruiden UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Atalanta vs Mjällby UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 010",
+          "slot_norm": "AU STAN B 10",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Atalanta vs Mjällby UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Nordsjælland vs KuPS UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 011",
+          "slot_norm": "AU STAN B 11",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Nordsjælland vs KuPS UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Ajax vs Getafe UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 012",
+          "slot_norm": "AU STAN B 12",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Ajax vs Getafe UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Pafos vs Heart of Midlothian UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 013",
+          "slot_norm": "AU STAN B 13",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Pafos vs Heart of Midlothian UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Kauno Žalgiris vs Freiburg UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 014",
+          "slot_norm": "AU STAN B 14",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Kauno Žalgiris vs Freiburg UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Midtjylland vs Hajduk Split UEFA Conference League Matchday 6 2026/2027",
+          "slot": "AU STAN B 015",
+          "slot_norm": "AU STAN B 15",
+          "start": "2026-12-18T12:00:00+11:00",
+          "stop": "2026-12-19T00:00:00+11:00",
+          "title": "<t:1797537300:t> (06:55 AEDT) Midtjylland vs Hajduk Split UEFA Conference League Matchday 6 2026/2027"
+        },
+        {
           "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Monaco vs Lincoln Red Imps UEFA Conference League Matchday 6 2026/2027",
           "slot": "AU STAN B 016",
           "slot_norm": "AU STAN B 16",
@@ -422,29 +718,13 @@
           "start": "2026-12-18T12:00:00+11:00",
           "stop": "2026-12-19T00:00:00+11:00",
           "title": "<t:1797537300:t> (06:55 AEDT) Crvena zvezda vs Trabzonspor UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Inter Club d\\`Escaldes vs AGF UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 018",
-          "slot_norm": "AU STAN B 18",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Inter Club d\\`Escaldes vs AGF UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537600:t> (07:00 AEDT) Day 1 • Auckland Global Youth Sevens 2026",
-          "slot": "AU STAN B 019",
-          "slot_norm": "AU STAN B 19",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537600:t> (07:00 AEDT) Day 1 • Auckland Global Youth Sevens 2026"
         }
       ],
       "group": "AU STAN",
-      "message_id": 651079092,
-      "message_timestamp": 1797512469,
+      "message_id": 651590520,
+      "message_timestamp": 1797590014,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-17T16:44:30.155319+00:00"
+      "updated_at": "2026-12-18T16:23:40.227099+00:00"
     }
   },
   "version": 1
