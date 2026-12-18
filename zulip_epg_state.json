@@ -4,19 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797555600:t> (20:00 ET) iRacing"
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) iRacing"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 650964543,
-      "message_timestamp": 1797483637,
+      "message_id": 651468312,
+      "message_timestamp": 1797570059,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-17T08:38:37.696858+00:00"
+      "updated_at": "2026-12-18T08:31:06.211746+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,245 +112,149 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797516000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797516000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+          "display_title": "6:00 AM <t:1797614400:t> (12:20 ET) Frosinone vs Lazio",
+          "slot": "PARAMOUNT B 021",
+          "slot_norm": "PARAMOUNT B 21",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797614400:t> (12:20 ET) Frosinone vs Lazio"
         },
         {
-          "display_title": "6:00 AM <t:1797523200:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797523200:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
-        },
-        {
-          "display_title": "6:00 AM <t:1797526800:t> (12:00 ET) CBS Sports HQ: Just Football",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797526800:t> (12:00 ET) CBS Sports HQ: Just Football"
-        },
-        {
-          "display_title": "6:00 AM <t:1797534000:t> (14:00 ET) Carabao Cup: Fleetwood Town vs Everton",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797534000:t> (14:00 ET) Carabao Cup: Fleetwood Town vs Everton"
-        },
-        {
-          "display_title": "6:00 AM <t:1797534000:t> (14:00 ET) CBS Sports HQ: With the First Pick",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797534000:t> (14:00 ET) CBS Sports HQ: With the First Pick"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Jablonec vs FC Iberia Tbilisi",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Jablonec vs FC Iberia Tbilisi"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FC Midtjylland vs Hajduk Split",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FC Midtjylland vs Hajduk Split"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: CSKA Sofia vs FC Thun",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: CSKA Sofia vs FC Thun"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Pafos vs Heart of Midlothian",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Pafos vs Heart of Midlothian"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: KAA Gent vs Brann",
-          "slot": "PARAMOUNT 010",
-          "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: KAA Gent vs Brann"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Inter Escaldes vs AGF Aarhus",
-          "slot": "PARAMOUNT 011",
-          "slot_norm": "PARAMOUNT 11",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Inter Escaldes vs AGF Aarhus"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Panathinaikos vs Brighton",
-          "slot": "PARAMOUNT 012",
-          "slot_norm": "PARAMOUNT 12",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Panathinaikos vs Brighton"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Ajax vs Getafe",
-          "slot": "PARAMOUNT 013",
-          "slot_norm": "PARAMOUNT 13",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Ajax vs Getafe"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Crvena Zvezda vs Trabzonspor",
-          "slot": "PARAMOUNT 014",
-          "slot_norm": "PARAMOUNT 14",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Crvena Zvezda vs Trabzonspor"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Atalanta vs Mjällby",
-          "slot": "PARAMOUNT 015",
-          "slot_norm": "PARAMOUNT 15",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Atalanta vs Mjällby"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Monaco vs L. Red Imps",
-          "slot": "PARAMOUNT 016",
-          "slot_norm": "PARAMOUNT 16",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Monaco vs L. Red Imps"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Braga vs Egnatia",
-          "slot": "PARAMOUNT 017",
-          "slot_norm": "PARAMOUNT 17",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Braga vs Egnatia"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Craiova vs Copenhagen",
-          "slot": "PARAMOUNT 018",
-          "slot_norm": "PARAMOUNT 18",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Craiova vs Copenhagen"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: Kauno Žalgiris vs Freiburg",
-          "slot": "PARAMOUNT 019",
-          "slot_norm": "PARAMOUNT 19",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: Kauno Žalgiris vs Freiburg"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FC Lugano vs K. Sint-Truidense",
-          "slot": "PARAMOUNT 020",
-          "slot_norm": "PARAMOUNT 20",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FC Lugano vs K. Sint-Truidense"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FK Borac vs Riga FC",
-          "slot": "PARAMOUNT 021",
-          "slot_norm": "PARAMOUNT 21",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FK Borac vs Riga FC"
-        },
-        {
-          "display_title": "6:00 AM <t:1797535800:t> (14:30 ET) UEFA Conference League: FC Nordsjælland vs KuPS Kuopio",
-          "slot": "PARAMOUNT 022",
-          "slot_norm": "PARAMOUNT 22",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797535800:t> (14:30 ET) UEFA Conference League: FC Nordsjælland vs KuPS Kuopio"
+          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Lecce vs Inter",
+          "slot": "PARAMOUNT B 022",
+          "slot_norm": "PARAMOUNT B 22",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797622500:t> (14:35 ET) Lecce vs Inter"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 651088365,
-      "message_timestamp": 1797514248,
+      "message_id": 651468487,
+      "message_timestamp": 1797570084,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-17T16:44:29.444576+00:00"
+      "updated_at": "2026-12-18T08:31:06.697318+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797562800:t> (22:00 ET) XFC 55",
+          "display_title": "6:00 AM <t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797562800:t> (22:00 ET) XFC 55"
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi"
         },
         {
-          "display_title": "6:00 AM <t:1797562800:t> (22:00 ET) XFC 55",
+          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski",
+          "slot": "PPV 02",
+          "slot_norm": "PPV 2",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) Demoor vs Arlovski",
+          "slot": "PPV 03",
+          "slot_norm": "PPV 3",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) Demoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate",
+          "slot": "PPV 04",
+          "slot_norm": "PPV 4",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate"
+        },
+        {
+          "display_title": "6:00 AM <t:1797652800:t> (23:00 ET) Inka MMA 64",
+          "slot": "PPV 05",
+          "slot_norm": "PPV 5",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797652800:t> (23:00 ET) Inka MMA 64"
+        },
+        {
+          "display_title": "6:00 AM <t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797562800:t> (22:00 ET) XFC 55"
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi"
         },
         {
-          "display_title": "6:00 AM <t:1797514200:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43",
+          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski",
+          "slot": "PPV B 02",
+          "slot_norm": "PPV B 2",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) Demoor vs Arlovski",
+          "slot": "PPV B 03",
+          "slot_norm": "PPV B 3",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) Demoor vs Arlovski"
+        },
+        {
+          "display_title": "6:00 AM <t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate",
+          "slot": "PPV B 04",
+          "slot_norm": "PPV B 4",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate"
+        },
+        {
+          "display_title": "6:00 AM <t:1797652800:t> (23:00 ET) Inka MMA 64",
+          "slot": "PPV B 05",
+          "slot_norm": "PPV B 5",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797652800:t> (23:00 ET) Inka MMA 64"
+        },
+        {
+          "display_title": "6:00 AM <t:1797600600:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797514200:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43"
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797600600:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43"
         },
         {
-          "display_title": "6:00 AM <t:1797544800:t> (17:00 ET) DeMoor vs Arlovski: Prelims",
+          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) DeMoor vs Arlovski: Prelims",
           "slot": "PPV C 002",
           "slot_norm": "PPV C 2",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797544800:t> (17:00 ET) DeMoor vs Arlovski: Prelims"
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797631200:t> (17:00 ET) DeMoor vs Arlovski: Prelims"
         },
         {
-          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) DeMoor vs Arlovski",
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) DeMoor vs Arlovski",
           "slot": "PPV C 003",
           "slot_norm": "PPV C 3",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797555600:t> (20:00 ET) DeMoor vs Arlovski"
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) DeMoor vs Arlovski"
         },
         {
-          "display_title": "6:00 AM <t:1797555600:t> (20:00 ET) DeMoor vs Arlovski",
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) DeMoor vs Arlovski",
           "slot": "PPV C 004",
           "slot_norm": "PPV C 4",
-          "start": "2026-12-17T12:00:00-05:00",
-          "stop": "2026-12-18T00:00:00-05:00",
-          "title": "<t:1797555600:t> (20:00 ET) DeMoor vs Arlovski"
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) DeMoor vs Arlovski"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 651317934,
-      "message_timestamp": 1797537651,
+      "message_id": 651477627,
+      "message_timestamp": 1797571850,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-17T22:18:04.804099+00:00"
+      "updated_at": "2026-12-18T08:31:07.154423+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
