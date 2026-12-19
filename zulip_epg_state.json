@@ -282,14 +282,6 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi",
-          "slot": "PPV 01",
-          "slot_norm": "PPV 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi"
-        },
-        {
           "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski",
           "slot": "PPV 02",
           "slot_norm": "PPV 2",
@@ -320,14 +312,6 @@
           "start": "2026-12-18T12:00:00-05:00",
           "stop": "2026-12-19T00:00:00-05:00",
           "title": "<t:1797652800:t> (23:00 ET) Inka MMA 64"
-        },
-        {
-          "display_title": "6:00 AM <t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi",
-          "slot": "PPV B 01",
-          "slot_norm": "PPV B 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797600600:t> (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi"
         },
         {
           "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski",
@@ -362,12 +346,12 @@
           "title": "<t:1797652800:t> (23:00 ET) Inka MMA 64"
         },
         {
-          "display_title": "6:00 AM <t:1797600600:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43",
+          "display_title": "6:00 AM <t:1797595200:t> (07:00 ET) Naiza FC 87",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
           "start": "2026-12-18T12:00:00-05:00",
           "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797600600:t> (08:30 ET) ONE Friday Fights 183 & The Inner Circle 43"
+          "title": "<t:1797595200:t> (07:00 ET) Naiza FC 87"
         },
         {
           "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) DeMoor vs Arlovski: Prelims",
@@ -402,6 +386,62 @@
           "title": "<t:1797645600:t> (21:00 ET) One fight Night 50"
         },
         {
+          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) Cacace vs Ball",
+          "slot": "PPV C 006",
+          "slot_norm": "PPV C 6",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797620400:t> (14:00 ET) Cacace vs Ball"
+        },
+        {
+          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) Cacace vs Ball",
+          "slot": "PPV C 007",
+          "slot_norm": "PPV C 7",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797620400:t> (14:00 ET) Cacace vs Ball"
+        },
+        {
+          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) FSC 39 - London",
+          "slot": "PPV C 008",
+          "slot_norm": "PPV C 8",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797620400:t> (14:00 ET) FSC 39 - London"
+        },
+        {
+          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) FSC 39 - London",
+          "slot": "PPV C 009",
+          "slot_norm": "PPV C 9",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797620400:t> (14:00 ET) FSC 39 - London"
+        },
+        {
+          "display_title": "6:00 AM <t:1797636600:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In",
+          "slot": "PPV C 010",
+          "slot_norm": "PPV C 10",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797636600:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In"
+        },
+        {
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) AEW Worlds End 2026",
+          "slot": "PPV C 011",
+          "slot_norm": "PPV C 11",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) AEW Worlds End 2026"
+        },
+        {
+          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) Haney vs Paro",
+          "slot": "PPV C 012",
+          "slot_norm": "PPV C 12",
+          "start": "2026-12-18T12:00:00-05:00",
+          "stop": "2026-12-19T00:00:00-05:00",
+          "title": "<t:1797642000:t> (20:00 ET) Haney vs Paro"
+        },
+        {
           "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) PRELIMS DeMoor vs Arlovski",
           "slot": "PPV D 01",
           "slot_norm": "PPV D 1",
@@ -427,10 +467,10 @@
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 651639920,
-      "message_timestamp": 1797597132,
+      "message_id": 651919171,
+      "message_timestamp": 1797638446,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-18T16:23:38.845576+00:00"
+      "updated_at": "2026-12-19T01:26:23.446969+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -584,147 +624,43 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Panathinaikos vs Brighton & Hove Albion UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Panathinaikos vs Brighton & Hove Albion UEFA Conference League Matchday 6 2026/2027"
+          "display_title": "2:00 PM <t:1797696000:t> (03:00 AEDT) PFL 16 Lyon 2026",
+          "slot": "AU STAN B 018",
+          "slot_norm": "AU STAN B 18",
+          "start": "2026-12-20T12:00:00+11:00",
+          "stop": "2026-12-21T00:00:00+11:00",
+          "title": "<t:1797696000:t> (03:00 AEDT) PFL 16 Lyon 2026"
         },
         {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) CSKA Sofia vs Thun UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 002",
-          "slot_norm": "AU STAN B 2",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) CSKA Sofia vs Thun UEFA Conference League Matchday 6 2026/2027"
+          "display_title": "2:00 PM <t:1797700800:t> (04:20 AEDT) Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 019",
+          "slot_norm": "AU STAN B 19",
+          "start": "2026-12-20T12:00:00+11:00",
+          "stop": "2026-12-21T00:00:00+11:00",
+          "title": "<t:1797700800:t> (04:20 AEDT) Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Jablonec vs Iberia 1999 UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 003",
-          "slot_norm": "AU STAN B 3",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Jablonec vs Iberia 1999 UEFA Conference League Matchday 6 2026/2027"
+          "display_title": "2:00 PM <t:1797700800:t> (04:20 AEDT) • Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 020",
+          "slot_norm": "AU STAN B 20",
+          "start": "2026-12-20T12:00:00+11:00",
+          "stop": "2026-12-21T00:00:00+11:00",
+          "title": "<t:1797700800:t> (04:20 AEDT) • Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Sporting Braga vs Egnatia Rrogozhinë UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 004",
-          "slot_norm": "AU STAN B 4",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Sporting Braga vs Egnatia Rrogozhinë UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Universitatea Craiova vs København UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 005",
-          "slot_norm": "AU STAN B 5",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Universitatea Craiova vs København UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Twente vs Kairat UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 006",
-          "slot_norm": "AU STAN B 6",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Twente vs Kairat UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Gent vs Brann UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 007",
-          "slot_norm": "AU STAN B 7",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Gent vs Brann UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Borac Banja Luka vs Riga UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 008",
-          "slot_norm": "AU STAN B 8",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Borac Banja Luka vs Riga UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Lugano vs SintTruiden UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 009",
-          "slot_norm": "AU STAN B 9",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Lugano vs SintTruiden UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Atalanta vs Mjällby UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 010",
-          "slot_norm": "AU STAN B 10",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Atalanta vs Mjällby UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Nordsjælland vs KuPS UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 011",
-          "slot_norm": "AU STAN B 11",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Nordsjælland vs KuPS UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Ajax vs Getafe UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 012",
-          "slot_norm": "AU STAN B 12",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Ajax vs Getafe UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Pafos vs Heart of Midlothian UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 013",
-          "slot_norm": "AU STAN B 13",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Pafos vs Heart of Midlothian UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Kauno Žalgiris vs Freiburg UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 014",
-          "slot_norm": "AU STAN B 14",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Kauno Žalgiris vs Freiburg UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Midtjylland vs Hajduk Split UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 015",
-          "slot_norm": "AU STAN B 15",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Midtjylland vs Hajduk Split UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Monaco vs Lincoln Red Imps UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 016",
-          "slot_norm": "AU STAN B 16",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Monaco vs Lincoln Red Imps UEFA Conference League Matchday 6 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797537300:t> (06:55 AEDT) Crvena zvezda vs Trabzonspor UEFA Conference League Matchday 6 2026/2027",
-          "slot": "AU STAN B 017",
-          "slot_norm": "AU STAN B 17",
-          "start": "2026-12-18T12:00:00+11:00",
-          "stop": "2026-12-19T00:00:00+11:00",
-          "title": "<t:1797537300:t> (06:55 AEDT) Crvena zvezda vs Trabzonspor UEFA Conference League Matchday 6 2026/2027"
+          "display_title": "2:00 PM <t:1797701100:t> (04:25 AEDT) Northampton vs Exeter PREM Rugby Round 7 2026/27",
+          "slot": "AU STAN B 021",
+          "slot_norm": "AU STAN B 21",
+          "start": "2026-12-20T12:00:00+11:00",
+          "stop": "2026-12-21T00:00:00+11:00",
+          "title": "<t:1797701100:t> (04:25 AEDT) Northampton vs Exeter PREM Rugby Round 7 2026/27"
         }
       ],
       "group": "AU STAN",
-      "message_id": 651590520,
-      "message_timestamp": 1797590014,
+      "message_id": 651919337,
+      "message_timestamp": 1797638476,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-18T16:23:40.227099+00:00"
+      "updated_at": "2026-12-19T01:26:24.494443+00:00"
     }
   },
   "version": 1

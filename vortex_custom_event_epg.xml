@@ -9252,7 +9252,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.01">
     <display-name>PPV 01</display-name>
-    <display-name>PPV 01: 08:30 ONE Friday Fights 183 Jaradchai vs Bosi</display-name>
+    <display-name>PPV 01:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.02">
@@ -9452,7 +9452,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.01">
     <display-name>PPV B 01</display-name>
-    <display-name>PPV B 01: 08:30 ONE Friday Fights 183 Jaradchai vs Bosi</display-name>
+    <display-name>PPV B 01:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.02">
@@ -9622,7 +9622,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001: 08:30 ONE Friday Fights 183 &amp; The Inner Circle 43</display-name>
+    <display-name>PPV C 001: 07:00 Naiza FC 87</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
@@ -9647,37 +9647,37 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.006">
     <display-name>PPV C 006</display-name>
-    <display-name>PPV C 006:</display-name>
+    <display-name>PPV C 006: 14:00 Cacace vs Ball</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.007">
     <display-name>PPV C 007</display-name>
-    <display-name>PPV C 007:</display-name>
+    <display-name>PPV C 007: 14:00 Cacace vs Ball</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.008">
     <display-name>PPV C 008</display-name>
-    <display-name>PPV C 008:</display-name>
+    <display-name>PPV C 008: 14:00 FSC 39 - London</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.009">
     <display-name>PPV C 009</display-name>
-    <display-name>PPV C 009:</display-name>
+    <display-name>PPV C 009: 14:00 FSC 39 - London</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.010">
     <display-name>PPV C 010</display-name>
-    <display-name>PPV C 010:</display-name>
+    <display-name>PPV C 010: 18:30 AEW Worlds End 2026 | Buy-In</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.011">
     <display-name>PPV C 011</display-name>
-    <display-name>PPV C 011:</display-name>
+    <display-name>PPV C 011: 20:00 AEW Worlds End 2026</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.012">
     <display-name>PPV C 012</display-name>
-    <display-name>PPV C 012:</display-name>
+    <display-name>PPV C 012: 20:00 Haney vs Paro</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.013">
@@ -14723,88 +14723,23 @@
     <display-name>SKY SPORTS+ B 01</display-name>
     <display-name>SKY SPORTS+</display-name>
   </channel>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.001">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Panathinaikos vs Brighton &amp; Hove Albion UEFA Conference League Matchday 6 2026/2027</title>
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.018">
+    <title>2:00 PM &lt;t:1797696000:t&gt; (03:00 AEDT) PFL 16 Lyon 2026</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.002">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) CSKA Sofia vs Thun UEFA Conference League Matchday 6 2026/2027</title>
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.019">
+    <title>2:00 PM &lt;t:1797700800:t&gt; (04:20 AEDT) Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.003">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Jablonec vs Iberia 1999 UEFA Conference League Matchday 6 2026/2027</title>
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.020">
+    <title>2:00 PM &lt;t:1797700800:t&gt; (04:20 AEDT) • Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.004">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Sporting Braga vs Egnatia Rrogozhinë UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.005">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Universitatea Craiova vs København UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.006">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Twente vs Kairat UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.007">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Gent vs Brann UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.008">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Borac Banja Luka vs Riga UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.009">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Lugano vs SintTruiden UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.010">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Atalanta vs Mjällby UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.011">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Nordsjælland vs KuPS UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.012">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Ajax vs Getafe UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.013">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Pafos vs Heart of Midlothian UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.014">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Kauno Žalgiris vs Freiburg UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.015">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Midtjylland vs Hajduk Split UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.016">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Monaco vs Lincoln Red Imps UEFA Conference League Matchday 6 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261218120000 +1100" stop="20261219000000 +1100" channel="custom.AU.STAN.AU.STAN.B.017">
-    <title>2:00 PM &lt;t:1797537300:t&gt; (06:55 AEDT) Crvena zvezda vs Trabzonspor UEFA Conference League Matchday 6 2026/2027</title>
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.021">
+    <title>2:00 PM &lt;t:1797701100:t&gt; (04:25 AEDT) Northampton vs Exeter PREM Rugby Round 7 2026/27</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
@@ -16383,11 +16318,6 @@
     <category>Sports</category>
     <desc>Zulip #pay-per-view2 • PAY PER VIEW 2</desc>
   </programme>
-  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.01">
-    <title>6:00 AM &lt;t:1797600600:t&gt; (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
   <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.02">
     <title>6:00 AM &lt;t:1797631200:t&gt; (17:00 ET) Prelims DeMoor vs Arlovski</title>
     <category>Sports</category>
@@ -16405,11 +16335,6 @@
   </programme>
   <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.05">
     <title>6:00 AM &lt;t:1797652800:t&gt; (23:00 ET) Inka MMA 64</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.01">
-    <title>6:00 AM &lt;t:1797600600:t&gt; (08:30 ET) ONE Friday Fights 183 Jaradchai vs Bosi</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
@@ -16434,7 +16359,7 @@
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
   <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
-    <title>6:00 AM &lt;t:1797600600:t&gt; (08:30 ET) ONE Friday Fights 183 &amp; The Inner Circle 43</title>
+    <title>6:00 AM &lt;t:1797595200:t&gt; (07:00 ET) Naiza FC 87</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
@@ -16455,6 +16380,41 @@
   </programme>
   <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.005">
     <title>6:00 AM &lt;t:1797645600:t&gt; (21:00 ET) One fight Night 50</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.006">
+    <title>6:00 AM &lt;t:1797620400:t&gt; (14:00 ET) Cacace vs Ball</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.007">
+    <title>6:00 AM &lt;t:1797620400:t&gt; (14:00 ET) Cacace vs Ball</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.008">
+    <title>6:00 AM &lt;t:1797620400:t&gt; (14:00 ET) FSC 39 - London</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.009">
+    <title>6:00 AM &lt;t:1797620400:t&gt; (14:00 ET) FSC 39 - London</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.010">
+    <title>6:00 AM &lt;t:1797636600:t&gt; (18:30 ET) AEW Worlds End 2026 \| Buy-In</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.011">
+    <title>6:00 AM &lt;t:1797642000:t&gt; (20:00 ET) AEW Worlds End 2026</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261218120000 -0500" stop="20261219000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.012">
+    <title>6:00 AM &lt;t:1797642000:t&gt; (20:00 ET) Haney vs Paro</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
