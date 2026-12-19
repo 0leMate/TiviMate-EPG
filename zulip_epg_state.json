@@ -4,19 +4,19 @@
       "channel": "dirtvision",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) iRacing",
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) iRacing",
           "slot": "DIRT B 01",
           "slot_norm": "DIRT B 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) iRacing"
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) iRacing"
         }
       ],
       "group": "DIRTVISION",
-      "message_id": 651468312,
-      "message_timestamp": 1797570059,
+      "message_id": 652016781,
+      "message_timestamp": 1797656451,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-18T08:31:06.211746+00:00"
+      "updated_at": "2026-12-19T08:11:46.955455+00:00"
     },
     "discovery-plus": {
       "channel": "discovery-plus",
@@ -112,365 +112,165 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797602400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797602400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+          "display_title": "6:00 AM <t:1797682800:t> (07:20 ET) Birmingham City vs West Ham United",
+          "slot": "PARAMOUNT B 005",
+          "slot_norm": "PARAMOUNT B 5",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797682800:t> (07:20 ET) Birmingham City vs West Ham United"
         },
         {
-          "display_title": "6:00 AM <t:1797609600:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797609600:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+          "display_title": "6:00 AM <t:1797682800:t> (07:20 ET) Swansea City vs Preston North End",
+          "slot": "PARAMOUNT B 006",
+          "slot_norm": "PARAMOUNT B 6",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797682800:t> (07:20 ET) Swansea City vs Preston North End"
         },
         {
-          "display_title": "6:00 AM <t:1797613200:t> (12:00 ET) CBS Sports HQ: Just Football",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797613200:t> (12:00 ET) CBS Sports HQ: Just Football"
+          "display_title": "6:00 AM <t:1797683700:t> (07:35 ET) Brighton vs Chelsea",
+          "slot": "PARAMOUNT B 007",
+          "slot_norm": "PARAMOUNT B 7",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797683700:t> (07:35 ET) Brighton vs Chelsea"
         },
         {
-          "display_title": "6:00 AM <t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio"
+          "display_title": "6:00 AM <t:1797683700:t> (07:35 ET) Aston Villa vs London City",
+          "slot": "PARAMOUNT B 008",
+          "slot_norm": "PARAMOUNT B 8",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797683700:t> (07:35 ET) Aston Villa vs London City"
         },
         {
-          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) CBS Sports HQ: College Football Picks Show",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797620400:t> (14:00 ET) CBS Sports HQ: College Football Picks Show"
+          "display_title": "6:00 AM <t:1797688200:t> (08:50 ET) Sassuolo vs Parma",
+          "slot": "PARAMOUNT B 009",
+          "slot_norm": "PARAMOUNT B 9",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797688200:t> (08:50 ET) Sassuolo vs Parma"
         },
         {
-          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage"
+          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) Wrexham vs Queens Park Rangers",
+          "slot": "PARAMOUNT B 010",
+          "slot_norm": "PARAMOUNT B 10",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797690600:t> (09:30 ET) Wrexham vs Queens Park Rangers"
         },
         {
-          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter"
+          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) Southampton vs Blackburn Rovers",
+          "slot": "PARAMOUNT B 011",
+          "slot_norm": "PARAMOUNT B 11",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797690600:t> (09:30 ET) Southampton vs Blackburn Rovers"
         },
         {
-          "display_title": "6:00 AM <t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United"
+          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) Burnley vs Stoke City",
+          "slot": "PARAMOUNT B 012",
+          "slot_norm": "PARAMOUNT B 12",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797690600:t> (09:30 ET) Burnley vs Stoke City"
         },
         {
-          "display_title": "6:00 AM <t:1797624000:t> (15:00 ET) CBS Sports HQ: This Just In",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797624000:t> (15:00 ET) CBS Sports HQ: This Just In"
+          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) Norwich City vs Wolves",
+          "slot": "PARAMOUNT B 013",
+          "slot_norm": "PARAMOUNT B 13",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797690600:t> (09:30 ET) Norwich City vs Wolves"
         },
         {
-          "display_title": "6:00 AM <t:1797627600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
-          "slot": "PARAMOUNT 010",
-          "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797627600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
+          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) Reading vs Leicester City",
+          "slot": "PARAMOUNT B 014",
+          "slot_norm": "PARAMOUNT B 14",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797690600:t> (09:30 ET) Reading vs Leicester City"
         },
         {
-          "display_title": "6:00 AM <t:1797634800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
-          "slot": "PARAMOUNT 011",
-          "slot_norm": "PARAMOUNT 11",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797634800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
+          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) Middlesbrough vs Portsmouth",
+          "slot": "PARAMOUNT B 015",
+          "slot_norm": "PARAMOUNT B 15",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797690600:t> (09:30 ET) Middlesbrough vs Portsmouth"
         },
         {
-          "display_title": "6:00 AM <t:1797638400:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 012",
-          "slot_norm": "PARAMOUNT 12",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797638400:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) Grimsby Town vs Barnet",
+          "slot": "PARAMOUNT B 016",
+          "slot_norm": "PARAMOUNT B 16",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797690600:t> (09:30 ET) Grimsby Town vs Barnet"
         },
         {
-          "display_title": "6:00 AM <t:1797614400:t> (12:20 ET) Frosinone vs Lazio",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797614400:t> (12:20 ET) Frosinone vs Lazio"
+          "display_title": "6:00 AM <t:1797699000:t> (11:50 ET) Milan vs Como",
+          "slot": "PARAMOUNT B 017",
+          "slot_norm": "PARAMOUNT B 17",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797699000:t> (11:50 ET) Milan vs Como"
         },
         {
-          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Lecce vs Inter",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797622500:t> (14:35 ET) Lecce vs Inter"
+          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Roma vs Juventus",
+          "slot": "PARAMOUNT B 018",
+          "slot_norm": "PARAMOUNT B 18",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797706800:t> (14:00 ET) Roma vs Juventus"
         },
         {
-          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Cambridge United vs Stevenage",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797622500:t> (14:35 ET) Cambridge United vs Stevenage"
-        },
-        {
-          "display_title": "6:00 AM <t:1797623400:t> (14:50 ET) West Bromwich Albion vs Sheffield United",
-          "slot": "PARAMOUNT B 004",
-          "slot_norm": "PARAMOUNT B 4",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797623400:t> (14:50 ET) West Bromwich Albion vs Sheffield United"
-        },
-        {
-          "display_title": "6:00 AM <t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio",
-          "slot": "PARAMOUNT C 01",
-          "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797614400:t> (12:20 ET) Serie A: Frosinone vs Lazio"
-        },
-        {
-          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter",
-          "slot": "PARAMOUNT C 02",
-          "slot_norm": "PARAMOUNT C 2",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797622500:t> (14:35 ET) Serie A: Lecce vs Inter"
-        },
-        {
-          "display_title": "6:00 AM <t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage",
-          "slot": "PARAMOUNT C 03",
-          "slot_norm": "PARAMOUNT C 3",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797622500:t> (14:35 ET) English Football League: Cambridge United vs Stevenage"
-        },
-        {
-          "display_title": "6:00 AM <t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United",
-          "slot": "PARAMOUNT C 04",
-          "slot_norm": "PARAMOUNT C 4",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797623400:t> (14:50 ET) English Football League: West Bromwich Albion vs Sheffield United"
+          "display_title": "6:00 AM <t:1797727500:t> (19:45 ET) PBR Chicago Day 1",
+          "slot": "PARAMOUNT B 019",
+          "slot_norm": "PARAMOUNT B 19",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797727500:t> (19:45 ET) PBR Chicago Day 1"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 651679458,
-      "message_timestamp": 1797602836,
+      "message_id": 652016957,
+      "message_timestamp": 1797656473,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-18T16:23:38.337152+00:00"
+      "updated_at": "2026-12-19T08:11:47.320150+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski",
-          "slot": "PPV 02",
-          "slot_norm": "PPV 2",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) Demoor vs Arlovski",
-          "slot": "PPV 03",
-          "slot_norm": "PPV 3",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) Demoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate",
-          "slot": "PPV 04",
-          "slot_norm": "PPV 4",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate"
-        },
-        {
-          "display_title": "6:00 AM <t:1797652800:t> (23:00 ET) Inka MMA 64",
-          "slot": "PPV 05",
-          "slot_norm": "PPV 5",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797652800:t> (23:00 ET) Inka MMA 64"
-        },
-        {
-          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797631200:t> (17:00 ET) Prelims DeMoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) Demoor vs Arlovski",
-          "slot": "PPV B 03",
-          "slot_norm": "PPV B 3",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) Demoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate",
-          "slot": "PPV B 04",
-          "slot_norm": "PPV B 4",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797645600:t> (21:00 ET) ONE Fight Night 50 Bravo vs Kouyate"
-        },
-        {
-          "display_title": "6:00 AM <t:1797652800:t> (23:00 ET) Inka MMA 64",
-          "slot": "PPV B 05",
-          "slot_norm": "PPV B 5",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797652800:t> (23:00 ET) Inka MMA 64"
-        },
-        {
-          "display_title": "6:00 AM <t:1797595200:t> (07:00 ET) Naiza FC 87",
-          "slot": "PPV C 001",
-          "slot_norm": "PPV C 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797595200:t> (07:00 ET) Naiza FC 87"
-        },
-        {
-          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) DeMoor vs Arlovski: Prelims",
-          "slot": "PPV C 002",
-          "slot_norm": "PPV C 2",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797631200:t> (17:00 ET) DeMoor vs Arlovski: Prelims"
-        },
-        {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) DeMoor vs Arlovski",
-          "slot": "PPV C 003",
-          "slot_norm": "PPV C 3",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) DeMoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) DeMoor vs Arlovski",
-          "slot": "PPV C 004",
-          "slot_norm": "PPV C 4",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) DeMoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797645600:t> (21:00 ET) One fight Night 50",
-          "slot": "PPV C 005",
-          "slot_norm": "PPV C 5",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797645600:t> (21:00 ET) One fight Night 50"
-        },
-        {
-          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) Cacace vs Ball",
-          "slot": "PPV C 006",
-          "slot_norm": "PPV C 6",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797620400:t> (14:00 ET) Cacace vs Ball"
-        },
-        {
-          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) Cacace vs Ball",
-          "slot": "PPV C 007",
-          "slot_norm": "PPV C 7",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797620400:t> (14:00 ET) Cacace vs Ball"
-        },
-        {
-          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) FSC 39 - London",
-          "slot": "PPV C 008",
-          "slot_norm": "PPV C 8",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797620400:t> (14:00 ET) FSC 39 - London"
-        },
-        {
-          "display_title": "6:00 AM <t:1797620400:t> (14:00 ET) FSC 39 - London",
-          "slot": "PPV C 009",
-          "slot_norm": "PPV C 9",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797620400:t> (14:00 ET) FSC 39 - London"
-        },
-        {
-          "display_title": "6:00 AM <t:1797636600:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In",
+          "display_title": "6:00 AM <t:1797723000:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In",
           "slot": "PPV C 010",
           "slot_norm": "PPV C 10",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797636600:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In"
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797723000:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In"
         },
         {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) AEW Worlds End 2026",
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End 2026",
           "slot": "PPV C 011",
           "slot_norm": "PPV C 11",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) AEW Worlds End 2026"
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End 2026"
         },
         {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) Haney vs Paro",
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
           "slot": "PPV C 012",
           "slot_norm": "PPV C 12",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) Haney vs Paro"
-        },
-        {
-          "display_title": "6:00 AM <t:1797631200:t> (17:00 ET) PRELIMS DeMoor vs Arlovski",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797631200:t> (17:00 ET) PRELIMS DeMoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797642000:t> (20:00 ET) DeMoor vs Arlovski",
-          "slot": "PPV D 02",
-          "slot_norm": "PPV D 2",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797642000:t> (20:00 ET) DeMoor vs Arlovski"
-        },
-        {
-          "display_title": "6:00 AM <t:1797638400:t> (19:00 ET) GFL Miami Monsters vs Buenos Aires Gauchos",
-          "slot": "PPV D 05",
-          "slot_norm": "PPV D 5",
-          "start": "2026-12-18T12:00:00-05:00",
-          "stop": "2026-12-19T00:00:00-05:00",
-          "title": "<t:1797638400:t> (19:00 ET) GFL Miami Monsters vs Buenos Aires Gauchos"
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 651919171,
-      "message_timestamp": 1797638446,
+      "message_id": 652046694,
+      "message_timestamp": 1797661862,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-19T01:26:23.446969+00:00"
+      "updated_at": "2026-12-19T08:11:47.694212+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
