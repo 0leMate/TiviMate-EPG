@@ -9252,7 +9252,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.01">
     <display-name>PPV 01</display-name>
-    <display-name>PPV 01:</display-name>
+    <display-name>PPV 01: AEW Collision</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.02">
@@ -9632,17 +9632,17 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.003">
     <display-name>PPV C 003</display-name>
-    <display-name>PPV C 003: 08:10 Khyzhniak vs Kongolo</display-name>
+    <display-name>PPV C 003:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.004">
     <display-name>PPV C 004</display-name>
-    <display-name>PPV C 004: 08:10 Khyzhniak vs Kongolo</display-name>
+    <display-name>PPV C 004:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.005">
     <display-name>PPV C 005</display-name>
-    <display-name>PPV C 005: 11:30 Cacace vs Ball: Prelims</display-name>
+    <display-name>PPV C 005:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.006">
@@ -14743,98 +14743,98 @@
     <display-name>SKY SPORTS+ B 10</display-name>
     <display-name>SKY SPORTS+</display-name>
   </channel>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.005">
-    <title>2:00 PM &lt;t:1797688800:t&gt; (01:00 AEDT) Men\`s Elite: Antwerp UCI Cyclocross World Cup 2026/27</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.006">
-    <title>2:00 PM &lt;t:1797691800:t&gt; (01:50 AEDT) Leeds United vs Fulham Premier League Matchweek 16 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.007">
-    <title>2:00 PM &lt;t:1797691800:t&gt; (01:50 AEDT) Goal Rush: Manchester City vs Hull City • 20 Dec Premier League 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.008">
-    <title>2:00 PM &lt;t:1797691800:t&gt; (01:50 AEDT) Manchester City vs Hull City Premier League Matchweek 16 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.009">
-    <title>2:00 PM &lt;t:1797691800:t&gt; (01:50 AEDT) Bournemouth vs Coventry City Premier League Matchweek 16 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.010">
-    <title>2:00 PM &lt;t:1797692100:t&gt; (01:55 AEDT) Gloucester vs Saracens PREM Rugby Round 7 2026/27</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.011">
-    <title>2:00 PM &lt;t:1797692400:t&gt; (02:00 AEDT) Leicester vs Sale PREM Rugby Round 7 2026/27</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.012">
-    <title>2:00 PM &lt;t:1797696000:t&gt; (03:00 AEDT) PFL 16 Lyon 2026</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.013">
-    <title>2:00 PM &lt;t:1797700800:t&gt; (04:20 AEDT) Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027</title>
-    <category>Sports</category>
-    <desc>Zulip #stan-sport • AU STAN</desc>
-  </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.014">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.014">
     <title>2:00 PM &lt;t:1797700800:t&gt; (04:20 AEDT) • Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.015">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.015">
     <title>2:00 PM &lt;t:1797701100:t&gt; (04:25 AEDT) Northampton vs Exeter PREM Rugby Round 7 2026/27</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.016">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.016">
     <title>2:00 PM &lt;t:1797707400:t&gt; (06:10 AEDT) One Last Backhand: Stan Wawrinka</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.017">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.017">
     <title>2:00 PM &lt;t:1797708600:t&gt; (06:30 AEDT) Day 3 • Auckland Global Youth Sevens 2026</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.018">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.018">
     <title>2:00 PM &lt;t:1797710400:t&gt; (07:00 AEDT) PL Saturday Wrap: Matchweek 16 Dec 20</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.019">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.019">
     <title>2:00 PM &lt;t:1797767400:t&gt; (22:50 AEDT) Charlton Athletic vs Arsenal WSL 2026/27</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.020">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.020">
     <title>2:00 PM &lt;t:1797767400:t&gt; (22:50 AEDT) Manchester City vs Everton WSL 2026/27</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.021">
+  <programme start="20261220120000 +1100" stop="20261221000000 +1100" channel="custom.AU.STAN.AU.STAN.B.021">
     <title>2:00 PM &lt;t:1797769800:t&gt; (23:30 AEDT) Women\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.022">
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.022">
     <title>2:00 PM &lt;t:1797771600:t&gt; (00:00 AEDT) Goal Rush: Brighton &amp; Hove Albion vs Ipswich Town • 21 Dec Premier League 2026/2027</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.023">
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.023">
     <title>2:00 PM &lt;t:1797774600:t&gt; (00:50 AEDT) Brighton &amp; Hove Albion vs Ipswich Town Premier League Matchweek 16 2026/2027</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.024">
+    <title>2:00 PM &lt;t:1797774600:t&gt; (00:50 AEDT) Sunderland vs Crystal Palace Premier League Matchweek 16 2026/2027</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.025">
+    <title>2:00 PM &lt;t:1797774600:t&gt; (00:50 AEDT) Nottingham Forest vs Everton Premier League Matchweek 16 2026/2027</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.026">
+    <title>2:00 PM &lt;t:1797774600:t&gt; (00:50 AEDT) Liverpool vs Crystal Palace WSL 2026/27</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.027">
+    <title>2:00 PM &lt;t:1797774600:t&gt; (00:50 AEDT) West Ham United vs Birmingham City WSL 2026/27</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.028">
+    <title>2:00 PM &lt;t:1797775200:t&gt; (01:00 AEDT) Men\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.029">
+    <title>2:00 PM &lt;t:1797776400:t&gt; (01:20 AEDT) Manchester United vs Tottenham Hotspur WSL 2026/27</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.030">
+    <title>2:00 PM &lt;t:1797778500:t&gt; (01:55 AEDT) Bristol vs Harlequins PREM Rugby Round 7 2026/27</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.031">
+    <title>2:00 PM &lt;t:1797783600:t&gt; (03:20 AEDT) Arsenal vs Manchester United Premier League Matchweek 16 2026/2027</title>
+    <category>Sports</category>
+    <desc>Zulip #stan-sport • AU STAN</desc>
+  </programme>
+  <programme start="20261221120000 +1100" stop="20261222000000 +1100" channel="custom.AU.STAN.AU.STAN.B.032">
+    <title>2:00 PM &lt;t:1797783600:t&gt; (03:20 AEDT) • Arsenal vs Manchester United Premier League Matchweek 16 2026/2027</title>
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
@@ -16193,6 +16193,151 @@
     <category>Sports</category>
     <desc>Zulip #pay-per-view2 • PAY PER VIEW 2</desc>
   </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.02">
+    <title>6:00 AM &lt;t:1797685800:t&gt; (08:10 ET) Khyzhniak vs Kongolo</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.03">
+    <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) Cacace vs Ball</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.05">
+    <title>6:00 AM &lt;t:1797720300:t&gt; (17:45 ET) Prelims Haney vs Paro</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.06">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) Haney vs Paro</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.07">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) AEW Worlds End</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.08">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) RAF 16 Chimaev vs Evans</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.09">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) BKB 63 Nelson vs Montgomery</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.10">
+    <title>6:00 AM &lt;t:1797732000:t&gt; (21:00 ET) Cage Fury FC 163</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.11">
+    <title>6:00 AM &lt;t:1797739200:t&gt; (23:00 ET) GCW Highest In The Room</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.12">
+    <title>6:00 AM &lt;t:1797741000:t&gt; (23:30 ET) Pancrase 369</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.02">
+    <title>6:00 AM &lt;t:1797685800:t&gt; (08:10 ET) Khyzhniak vs Kongolo</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.03">
+    <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) Cacace vs Ball</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.05">
+    <title>6:00 AM &lt;t:1797720300:t&gt; (17:45 ET) Prelims Haney vs Paro</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.06">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) Haney vs Paro</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.07">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) AEW Worlds End</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.08">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) RAF 16 Chimaev vs Evans</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.09">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) BKB 63 Nelson vs Montgomery</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.10">
+    <title>6:00 AM &lt;t:1797732000:t&gt; (21:00 ET) Cage Fury FC 163</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.11">
+    <title>6:00 AM &lt;t:1797739200:t&gt; (23:00 ET) GCW Highest In The Room</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.12">
+    <title>6:00 AM &lt;t:1797741000:t&gt; (23:30 ET) Pancrase 369</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) BKB 63 Nelson vs Montgomery</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.002">
+    <title>6:00 AM &lt;t:1797720300:t&gt; (17:45 ET) Haney vs Paro: Prelims</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.006">
+    <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) Cacace vs Ball</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.007">
+    <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) Cacace vs Ball</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.008">
+    <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) FSC 39 - London</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.009">
+    <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) FSC 39 - London</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.010">
+    <title>6:00 AM &lt;t:1797723000:t&gt; (18:30 ET) AEW Worlds End 2026 \| Buy-In</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.011">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) AEW Worlds End 2026</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.012">
+    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) Haney vs Paro</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
   <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.01">
     <title>6:00 AM &lt;t:1797729000:t&gt; (20:10 ET) Khyzhniak vs Kongolo</title>
     <category>Sports</category>
@@ -16205,41 +16350,6 @@
   </programme>
   <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.03">
     <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) Cacace vs Ball</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.04">
-    <title>6:00 AM &lt;t:1797706800:t&gt; (14:00 ET) London</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.05">
-    <title>6:00 AM &lt;t:1797720300:t&gt; (17:45 ET) PRELIMS Haney vs Paro</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.06">
-    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) Haney vs Paro</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.07">
-    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) AEW Worlds End</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.08">
-    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) Chimaev vs Evans</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.09">
-    <title>6:00 AM &lt;t:1797728400:t&gt; (20:00 ET) Nelson vs Montgomery</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261219120000 -0500" stop="20261220000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.10">
-    <title>6:00 AM &lt;t:1797732000:t&gt; (21:00 ET) Cage Fury FC 163</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>

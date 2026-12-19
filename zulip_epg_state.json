@@ -161,14 +161,246 @@
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 652145179,
-      "message_timestamp": 1797681697,
+      "message_id": 652942005,
+      "message_timestamp": 1797715876,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-19T14:24:16.113788+00:00"
+      "updated_at": "2026-12-19T23:13:07.259386+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
+        {
+          "display_title": "6:00 AM <t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo",
+          "slot": "PPV 02",
+          "slot_norm": "PPV 2",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo"
+        },
+        {
+          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
+          "slot": "PPV 03",
+          "slot_norm": "PPV 3",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
+        },
+        {
+          "display_title": "6:00 AM <t:1797720300:t> (17:45 ET) Prelims Haney vs Paro",
+          "slot": "PPV 05",
+          "slot_norm": "PPV 5",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797720300:t> (17:45 ET) Prelims Haney vs Paro"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
+          "slot": "PPV 06",
+          "slot_norm": "PPV 6",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End",
+          "slot": "PPV 07",
+          "slot_norm": "PPV 7",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans",
+          "slot": "PPV 08",
+          "slot_norm": "PPV 8",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
+          "slot": "PPV 09",
+          "slot_norm": "PPV 9",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
+        },
+        {
+          "display_title": "6:00 AM <t:1797732000:t> (21:00 ET) Cage Fury FC 163",
+          "slot": "PPV 10",
+          "slot_norm": "PPV 10",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797732000:t> (21:00 ET) Cage Fury FC 163"
+        },
+        {
+          "display_title": "6:00 AM <t:1797739200:t> (23:00 ET) GCW Highest In The Room",
+          "slot": "PPV 11",
+          "slot_norm": "PPV 11",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797739200:t> (23:00 ET) GCW Highest In The Room"
+        },
+        {
+          "display_title": "6:00 AM <t:1797741000:t> (23:30 ET) Pancrase 369",
+          "slot": "PPV 12",
+          "slot_norm": "PPV 12",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797741000:t> (23:30 ET) Pancrase 369"
+        },
+        {
+          "display_title": "6:00 AM <t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo",
+          "slot": "PPV B 02",
+          "slot_norm": "PPV B 2",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo"
+        },
+        {
+          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
+          "slot": "PPV B 03",
+          "slot_norm": "PPV B 3",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
+        },
+        {
+          "display_title": "6:00 AM <t:1797720300:t> (17:45 ET) Prelims Haney vs Paro",
+          "slot": "PPV B 05",
+          "slot_norm": "PPV B 5",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797720300:t> (17:45 ET) Prelims Haney vs Paro"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
+          "slot": "PPV B 06",
+          "slot_norm": "PPV B 6",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End",
+          "slot": "PPV B 07",
+          "slot_norm": "PPV B 7",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans",
+          "slot": "PPV B 08",
+          "slot_norm": "PPV B 8",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
+          "slot": "PPV B 09",
+          "slot_norm": "PPV B 9",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
+        },
+        {
+          "display_title": "6:00 AM <t:1797732000:t> (21:00 ET) Cage Fury FC 163",
+          "slot": "PPV B 10",
+          "slot_norm": "PPV B 10",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797732000:t> (21:00 ET) Cage Fury FC 163"
+        },
+        {
+          "display_title": "6:00 AM <t:1797739200:t> (23:00 ET) GCW Highest In The Room",
+          "slot": "PPV B 11",
+          "slot_norm": "PPV B 11",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797739200:t> (23:00 ET) GCW Highest In The Room"
+        },
+        {
+          "display_title": "6:00 AM <t:1797741000:t> (23:30 ET) Pancrase 369",
+          "slot": "PPV B 12",
+          "slot_norm": "PPV B 12",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797741000:t> (23:30 ET) Pancrase 369"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
+          "slot": "PPV C 001",
+          "slot_norm": "PPV C 1",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
+        },
+        {
+          "display_title": "6:00 AM <t:1797720300:t> (17:45 ET) Haney vs Paro: Prelims",
+          "slot": "PPV C 002",
+          "slot_norm": "PPV C 2",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797720300:t> (17:45 ET) Haney vs Paro: Prelims"
+        },
+        {
+          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
+          "slot": "PPV C 006",
+          "slot_norm": "PPV C 6",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
+        },
+        {
+          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
+          "slot": "PPV C 007",
+          "slot_norm": "PPV C 7",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
+        },
+        {
+          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) FSC 39 - London",
+          "slot": "PPV C 008",
+          "slot_norm": "PPV C 8",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797706800:t> (14:00 ET) FSC 39 - London"
+        },
+        {
+          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) FSC 39 - London",
+          "slot": "PPV C 009",
+          "slot_norm": "PPV C 9",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797706800:t> (14:00 ET) FSC 39 - London"
+        },
+        {
+          "display_title": "6:00 AM <t:1797723000:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In",
+          "slot": "PPV C 010",
+          "slot_norm": "PPV C 10",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797723000:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End 2026",
+          "slot": "PPV C 011",
+          "slot_norm": "PPV C 11",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End 2026"
+        },
+        {
+          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
+          "slot": "PPV C 012",
+          "slot_norm": "PPV C 12",
+          "start": "2026-12-19T12:00:00-05:00",
+          "stop": "2026-12-20T00:00:00-05:00",
+          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
+        },
         {
           "display_title": "6:00 AM <t:1797729000:t> (20:10 ET) Khyzhniak vs Kongolo",
           "slot": "PPV D 01",
@@ -192,69 +424,13 @@
           "start": "2026-12-19T12:00:00-05:00",
           "stop": "2026-12-20T00:00:00-05:00",
           "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
-        },
-        {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) London",
-          "slot": "PPV D 04",
-          "slot_norm": "PPV D 4",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) London"
-        },
-        {
-          "display_title": "6:00 AM <t:1797720300:t> (17:45 ET) PRELIMS Haney vs Paro",
-          "slot": "PPV D 05",
-          "slot_norm": "PPV D 5",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797720300:t> (17:45 ET) PRELIMS Haney vs Paro"
-        },
-        {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
-          "slot": "PPV D 06",
-          "slot_norm": "PPV D 6",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
-        },
-        {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End",
-          "slot": "PPV D 07",
-          "slot_norm": "PPV D 7",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End"
-        },
-        {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Chimaev vs Evans",
-          "slot": "PPV D 08",
-          "slot_norm": "PPV D 8",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) Chimaev vs Evans"
-        },
-        {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Nelson vs Montgomery",
-          "slot": "PPV D 09",
-          "slot_norm": "PPV D 9",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) Nelson vs Montgomery"
-        },
-        {
-          "display_title": "6:00 AM <t:1797732000:t> (21:00 ET) Cage Fury FC 163",
-          "slot": "PPV D 10",
-          "slot_norm": "PPV D 10",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797732000:t> (21:00 ET) Cage Fury FC 163"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 652253663,
-      "message_timestamp": 1797705081,
+      "message_id": 652933772,
+      "message_timestamp": 1797714051,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-19T18:37:49.078550+00:00"
+      "updated_at": "2026-12-19T23:13:07.379265+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -448,163 +624,163 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797688800:t> (01:00 AEDT) Men\\`s Elite: Antwerp UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN 005",
-          "slot_norm": "AU STAN 5",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797688800:t> (01:00 AEDT) Men\\`s Elite: Antwerp UCI Cyclocross World Cup 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1797691800:t> (01:50 AEDT) Leeds United vs Fulham Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 006",
-          "slot_norm": "AU STAN 6",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797691800:t> (01:50 AEDT) Leeds United vs Fulham Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797691800:t> (01:50 AEDT) Goal Rush: Manchester City vs Hull City • 20 Dec Premier League 2026/2027",
-          "slot": "AU STAN 007",
-          "slot_norm": "AU STAN 7",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797691800:t> (01:50 AEDT) Goal Rush: Manchester City vs Hull City • 20 Dec Premier League 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797691800:t> (01:50 AEDT) Manchester City vs Hull City Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 008",
-          "slot_norm": "AU STAN 8",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797691800:t> (01:50 AEDT) Manchester City vs Hull City Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797691800:t> (01:50 AEDT) Bournemouth vs Coventry City Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 009",
-          "slot_norm": "AU STAN 9",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797691800:t> (01:50 AEDT) Bournemouth vs Coventry City Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797692100:t> (01:55 AEDT) Gloucester vs Saracens PREM Rugby Round 7 2026/27",
-          "slot": "AU STAN 010",
-          "slot_norm": "AU STAN 10",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797692100:t> (01:55 AEDT) Gloucester vs Saracens PREM Rugby Round 7 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1797692400:t> (02:00 AEDT) Leicester vs Sale PREM Rugby Round 7 2026/27",
-          "slot": "AU STAN 011",
-          "slot_norm": "AU STAN 11",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797692400:t> (02:00 AEDT) Leicester vs Sale PREM Rugby Round 7 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1797696000:t> (03:00 AEDT) PFL 16 Lyon 2026",
-          "slot": "AU STAN 012",
-          "slot_norm": "AU STAN 12",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797696000:t> (03:00 AEDT) PFL 16 Lyon 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1797700800:t> (04:20 AEDT) Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 013",
-          "slot_norm": "AU STAN 13",
-          "start": "2026-12-20T12:00:00+11:00",
-          "stop": "2026-12-21T00:00:00+11:00",
-          "title": "<t:1797700800:t> (04:20 AEDT) Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027"
-        },
-        {
           "display_title": "2:00 PM <t:1797700800:t> (04:20 AEDT) • Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 014",
-          "slot_norm": "AU STAN 14",
+          "slot": "AU STAN B 014",
+          "slot_norm": "AU STAN B 14",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797700800:t> (04:20 AEDT) • Liverpool vs Tottenham Hotspur Premier League Matchweek 16 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1797701100:t> (04:25 AEDT) Northampton vs Exeter PREM Rugby Round 7 2026/27",
-          "slot": "AU STAN 015",
-          "slot_norm": "AU STAN 15",
+          "slot": "AU STAN B 015",
+          "slot_norm": "AU STAN B 15",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797701100:t> (04:25 AEDT) Northampton vs Exeter PREM Rugby Round 7 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1797707400:t> (06:10 AEDT) One Last Backhand: Stan Wawrinka",
-          "slot": "AU STAN 016",
-          "slot_norm": "AU STAN 16",
+          "slot": "AU STAN B 016",
+          "slot_norm": "AU STAN B 16",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797707400:t> (06:10 AEDT) One Last Backhand: Stan Wawrinka"
         },
         {
           "display_title": "2:00 PM <t:1797708600:t> (06:30 AEDT) Day 3 • Auckland Global Youth Sevens 2026",
-          "slot": "AU STAN 017",
-          "slot_norm": "AU STAN 17",
+          "slot": "AU STAN B 017",
+          "slot_norm": "AU STAN B 17",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797708600:t> (06:30 AEDT) Day 3 • Auckland Global Youth Sevens 2026"
         },
         {
           "display_title": "2:00 PM <t:1797710400:t> (07:00 AEDT) PL Saturday Wrap: Matchweek 16 Dec 20",
-          "slot": "AU STAN 018",
-          "slot_norm": "AU STAN 18",
+          "slot": "AU STAN B 018",
+          "slot_norm": "AU STAN B 18",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797710400:t> (07:00 AEDT) PL Saturday Wrap: Matchweek 16 Dec 20"
         },
         {
           "display_title": "2:00 PM <t:1797767400:t> (22:50 AEDT) Charlton Athletic vs Arsenal WSL 2026/27",
-          "slot": "AU STAN 019",
-          "slot_norm": "AU STAN 19",
+          "slot": "AU STAN B 019",
+          "slot_norm": "AU STAN B 19",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797767400:t> (22:50 AEDT) Charlton Athletic vs Arsenal WSL 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1797767400:t> (22:50 AEDT) Manchester City vs Everton WSL 2026/27",
-          "slot": "AU STAN 020",
-          "slot_norm": "AU STAN 20",
+          "slot": "AU STAN B 020",
+          "slot_norm": "AU STAN B 20",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797767400:t> (22:50 AEDT) Manchester City vs Everton WSL 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1797769800:t> (23:30 AEDT) Women\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN 021",
-          "slot_norm": "AU STAN 21",
+          "slot": "AU STAN B 021",
+          "slot_norm": "AU STAN B 21",
           "start": "2026-12-20T12:00:00+11:00",
           "stop": "2026-12-21T00:00:00+11:00",
           "title": "<t:1797769800:t> (23:30 AEDT) Women\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1797771600:t> (00:00 AEDT) Goal Rush: Brighton & Hove Albion vs Ipswich Town • 21 Dec Premier League 2026/2027",
-          "slot": "AU STAN 022",
-          "slot_norm": "AU STAN 22",
+          "slot": "AU STAN B 022",
+          "slot_norm": "AU STAN B 22",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797771600:t> (00:00 AEDT) Goal Rush: Brighton & Hove Albion vs Ipswich Town • 21 Dec Premier League 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Brighton & Hove Albion vs Ipswich Town Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 023",
-          "slot_norm": "AU STAN 23",
+          "slot": "AU STAN B 023",
+          "slot_norm": "AU STAN B 23",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797774600:t> (00:50 AEDT) Brighton & Hove Albion vs Ipswich Town Premier League Matchweek 16 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Sunderland vs Crystal Palace Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 024",
+          "slot_norm": "AU STAN B 24",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797774600:t> (00:50 AEDT) Sunderland vs Crystal Palace Premier League Matchweek 16 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Nottingham Forest vs Everton Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 025",
+          "slot_norm": "AU STAN B 25",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797774600:t> (00:50 AEDT) Nottingham Forest vs Everton Premier League Matchweek 16 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Liverpool vs Crystal Palace WSL 2026/27",
+          "slot": "AU STAN B 026",
+          "slot_norm": "AU STAN B 26",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797774600:t> (00:50 AEDT) Liverpool vs Crystal Palace WSL 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) West Ham United vs Birmingham City WSL 2026/27",
+          "slot": "AU STAN B 027",
+          "slot_norm": "AU STAN B 27",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797774600:t> (00:50 AEDT) West Ham United vs Birmingham City WSL 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1797775200:t> (01:00 AEDT) Men\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27",
+          "slot": "AU STAN B 028",
+          "slot_norm": "AU STAN B 28",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797775200:t> (01:00 AEDT) Men\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1797776400:t> (01:20 AEDT) Manchester United vs Tottenham Hotspur WSL 2026/27",
+          "slot": "AU STAN B 029",
+          "slot_norm": "AU STAN B 29",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797776400:t> (01:20 AEDT) Manchester United vs Tottenham Hotspur WSL 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1797778500:t> (01:55 AEDT) Bristol vs Harlequins PREM Rugby Round 7 2026/27",
+          "slot": "AU STAN B 030",
+          "slot_norm": "AU STAN B 30",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797778500:t> (01:55 AEDT) Bristol vs Harlequins PREM Rugby Round 7 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1797783600:t> (03:20 AEDT) Arsenal vs Manchester United Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 031",
+          "slot_norm": "AU STAN B 31",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797783600:t> (03:20 AEDT) Arsenal vs Manchester United Premier League Matchweek 16 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1797783600:t> (03:20 AEDT) • Arsenal vs Manchester United Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 032",
+          "slot_norm": "AU STAN B 32",
+          "start": "2026-12-21T12:00:00+11:00",
+          "stop": "2026-12-22T00:00:00+11:00",
+          "title": "<t:1797783600:t> (03:20 AEDT) • Arsenal vs Manchester United Premier League Matchweek 16 2026/2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 652161011,
-      "message_timestamp": 1797685292,
+      "message_id": 652942074,
+      "message_timestamp": 1797715895,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-19T14:24:16.460417+00:00"
+      "updated_at": "2026-12-19T23:13:07.634035+00:00"
     }
   },
   "version": 1
