@@ -112,325 +112,261 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) English Football League: Reading vs Leicester City",
-          "slot": "PARAMOUNT C 10",
-          "slot_norm": "PARAMOUNT C 10",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797690600:t> (09:30 ET) English Football League: Reading vs Leicester City"
+          "display_title": "6:00 AM <t:1797765600:t> (06:20 ET) Fiorentina vs Bologna",
+          "slot": "PARAMOUNT B 016",
+          "slot_norm": "PARAMOUNT B 16",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797765600:t> (06:20 ET) Fiorentina vs Bologna"
         },
         {
-          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) English Football League: Middlesbrough vs Portsmouth",
-          "slot": "PARAMOUNT C 11",
-          "slot_norm": "PARAMOUNT C 11",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797690600:t> (09:30 ET) English Football League: Middlesbrough vs Portsmouth"
+          "display_title": "6:00 AM <t:1797767400:t> (06:50 ET) Charlton Athletic vs Arsenal",
+          "slot": "PARAMOUNT B 017",
+          "slot_norm": "PARAMOUNT B 17",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797767400:t> (06:50 ET) Charlton Athletic vs Arsenal"
         },
         {
-          "display_title": "6:00 AM <t:1797690600:t> (09:30 ET) English Football League: Grimsby Town vs Barnet",
-          "slot": "PARAMOUNT C 12",
-          "slot_norm": "PARAMOUNT C 12",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797690600:t> (09:30 ET) English Football League: Grimsby Town vs Barnet"
+          "display_title": "6:00 AM <t:1797767400:t> (06:50 ET) Man. City vs Everton",
+          "slot": "PARAMOUNT B 018",
+          "slot_norm": "PARAMOUNT B 18",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797767400:t> (06:50 ET) Man. City vs Everton"
         },
         {
-          "display_title": "6:00 AM <t:1797699000:t> (11:50 ET) Serie A: Milan vs Como",
-          "slot": "PARAMOUNT C 13",
-          "slot_norm": "PARAMOUNT C 13",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797699000:t> (11:50 ET) Serie A: Milan vs Como"
+          "display_title": "6:00 AM <t:1797767700:t> (06:55 ET) Aberdeen vs Celtic",
+          "slot": "PARAMOUNT B 019",
+          "slot_norm": "PARAMOUNT B 19",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797767700:t> (06:55 ET) Aberdeen vs Celtic"
         },
         {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Serie A: Roma vs Juventus",
-          "slot": "PARAMOUNT C 14",
-          "slot_norm": "PARAMOUNT C 14",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) Serie A: Roma vs Juventus"
+          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Venezia vs Monza",
+          "slot": "PARAMOUNT B 020",
+          "slot_norm": "PARAMOUNT B 20",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797774600:t> (08:50 ET) Venezia vs Monza"
         },
         {
-          "display_title": "6:00 AM <t:1797727500:t> (19:45 ET) PBR: Unleash The Beast: PBR Chicago Day 1",
-          "slot": "PARAMOUNT C 15",
-          "slot_norm": "PARAMOUNT C 15",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797727500:t> (19:45 ET) PBR: Unleash The Beast: PBR Chicago Day 1"
+          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Torino vs Cagliari",
+          "slot": "PARAMOUNT B 021",
+          "slot_norm": "PARAMOUNT B 21",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797774600:t> (08:50 ET) Torino vs Cagliari"
+        },
+        {
+          "display_title": "6:00 AM <t:1797785400:t> (11:50 ET) Genoa vs Udinese",
+          "slot": "PARAMOUNT B 022",
+          "slot_norm": "PARAMOUNT B 22",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797785400:t> (11:50 ET) Genoa vs Udinese"
+        },
+        {
+          "display_title": "6:00 AM <t:1797793200:t> (14:00 ET) Atalanta vs Napoli",
+          "slot": "PARAMOUNT B 023",
+          "slot_norm": "PARAMOUNT B 23",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797793200:t> (14:00 ET) Atalanta vs Napoli"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 652942005,
-      "message_timestamp": 1797715876,
+      "message_id": 653086372,
+      "message_timestamp": 1797742892,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-19T23:13:07.259386+00:00"
+      "updated_at": "2026-12-20T05:23:22.786627+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo",
-          "slot": "PPV 02",
-          "slot_norm": "PPV 2",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo"
-        },
-        {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
-          "slot": "PPV 03",
-          "slot_norm": "PPV 3",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
-        },
-        {
-          "display_title": "6:00 AM <t:1797720300:t> (17:45 ET) Prelims Haney vs Paro",
-          "slot": "PPV 05",
-          "slot_norm": "PPV 5",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797720300:t> (17:45 ET) Prelims Haney vs Paro"
-        },
-        {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) Haney vs Paro",
           "slot": "PPV 06",
           "slot_norm": "PPV 6",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) Haney vs Paro"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) AEW Worlds End",
           "slot": "PPV 07",
           "slot_norm": "PPV 7",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) AEW Worlds End"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) RAF 16 Chimaev vs Evans",
           "slot": "PPV 08",
           "slot_norm": "PPV 8",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) RAF 16 Chimaev vs Evans"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
           "slot": "PPV 09",
           "slot_norm": "PPV 9",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
         },
         {
-          "display_title": "6:00 AM <t:1797732000:t> (21:00 ET) Cage Fury FC 163",
-          "slot": "PPV 10",
-          "slot_norm": "PPV 10",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797732000:t> (21:00 ET) Cage Fury FC 163"
-        },
-        {
-          "display_title": "6:00 AM <t:1797739200:t> (23:00 ET) GCW Highest In The Room",
+          "display_title": "6:00 AM <t:1797825600:t> (23:00 ET) GCW Highest In The Room",
           "slot": "PPV 11",
           "slot_norm": "PPV 11",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797739200:t> (23:00 ET) GCW Highest In The Room"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797825600:t> (23:00 ET) GCW Highest In The Room"
         },
         {
-          "display_title": "6:00 AM <t:1797741000:t> (23:30 ET) Pancrase 369",
+          "display_title": "6:00 AM <t:1797827400:t> (23:30 ET) Pancrase 369",
           "slot": "PPV 12",
           "slot_norm": "PPV 12",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797741000:t> (23:30 ET) Pancrase 369"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797827400:t> (23:30 ET) Pancrase 369"
         },
         {
-          "display_title": "6:00 AM <t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797685800:t> (08:10 ET) Khyzhniak vs Kongolo"
+          "display_title": "6:00 AM <t:1797789600:t> (13:00 ET) Miller vs Yoka",
+          "slot": "PPV B 01",
+          "slot_norm": "PPV B 1",
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797789600:t> (13:00 ET) Miller vs Yoka"
         },
         {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
-          "slot": "PPV B 03",
-          "slot_norm": "PPV B 3",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
-        },
-        {
-          "display_title": "6:00 AM <t:1797720300:t> (17:45 ET) Prelims Haney vs Paro",
-          "slot": "PPV B 05",
-          "slot_norm": "PPV B 5",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797720300:t> (17:45 ET) Prelims Haney vs Paro"
-        },
-        {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) Haney vs Paro",
           "slot": "PPV B 06",
           "slot_norm": "PPV B 6",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) Haney vs Paro"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) AEW Worlds End",
           "slot": "PPV B 07",
           "slot_norm": "PPV B 7",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) AEW Worlds End"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) RAF 16 Chimaev vs Evans",
           "slot": "PPV B 08",
           "slot_norm": "PPV B 8",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) RAF 16 Chimaev vs Evans"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) RAF 16 Chimaev vs Evans"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
           "slot": "PPV B 09",
           "slot_norm": "PPV B 9",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
         },
         {
-          "display_title": "6:00 AM <t:1797732000:t> (21:00 ET) Cage Fury FC 163",
-          "slot": "PPV B 10",
-          "slot_norm": "PPV B 10",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797732000:t> (21:00 ET) Cage Fury FC 163"
-        },
-        {
-          "display_title": "6:00 AM <t:1797739200:t> (23:00 ET) GCW Highest In The Room",
+          "display_title": "6:00 AM <t:1797825600:t> (23:00 ET) GCW Highest In The Room",
           "slot": "PPV B 11",
           "slot_norm": "PPV B 11",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797739200:t> (23:00 ET) GCW Highest In The Room"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797825600:t> (23:00 ET) GCW Highest In The Room"
         },
         {
-          "display_title": "6:00 AM <t:1797741000:t> (23:30 ET) Pancrase 369",
+          "display_title": "6:00 AM <t:1797827400:t> (23:30 ET) Pancrase 369",
           "slot": "PPV B 12",
           "slot_norm": "PPV B 12",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797741000:t> (23:30 ET) Pancrase 369"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797827400:t> (23:30 ET) Pancrase 369"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) BKB 63 Nelson vs Montgomery",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) BKB 63 Nelson vs Montgomery"
         },
         {
-          "display_title": "6:00 AM <t:1797720300:t> (17:45 ET) Haney vs Paro: Prelims",
+          "display_title": "6:00 AM <t:1797806700:t> (17:45 ET) Haney vs Paro: Prelims",
           "slot": "PPV C 002",
           "slot_norm": "PPV C 2",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797720300:t> (17:45 ET) Haney vs Paro: Prelims"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797806700:t> (17:45 ET) Haney vs Paro: Prelims"
         },
         {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
+          "display_title": "6:00 AM <t:1797793200:t> (14:00 ET) Cacace vs Ball",
           "slot": "PPV C 006",
           "slot_norm": "PPV C 6",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797793200:t> (14:00 ET) Cacace vs Ball"
         },
         {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
+          "display_title": "6:00 AM <t:1797793200:t> (14:00 ET) Cacace vs Ball",
           "slot": "PPV C 007",
           "slot_norm": "PPV C 7",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797793200:t> (14:00 ET) Cacace vs Ball"
         },
         {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) FSC 39 - London",
+          "display_title": "6:00 AM <t:1797793200:t> (14:00 ET) FSC 39 - London",
           "slot": "PPV C 008",
           "slot_norm": "PPV C 8",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) FSC 39 - London"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797793200:t> (14:00 ET) FSC 39 - London"
         },
         {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) FSC 39 - London",
+          "display_title": "6:00 AM <t:1797793200:t> (14:00 ET) FSC 39 - London",
           "slot": "PPV C 009",
           "slot_norm": "PPV C 9",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) FSC 39 - London"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797793200:t> (14:00 ET) FSC 39 - London"
         },
         {
-          "display_title": "6:00 AM <t:1797723000:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In",
+          "display_title": "6:00 AM <t:1797809400:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In",
           "slot": "PPV C 010",
           "slot_norm": "PPV C 10",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797723000:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797809400:t> (18:30 ET) AEW Worlds End 2026 \\| Buy-In"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) AEW Worlds End 2026",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) AEW Worlds End 2026",
           "slot": "PPV C 011",
           "slot_norm": "PPV C 11",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) AEW Worlds End 2026"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) AEW Worlds End 2026"
         },
         {
-          "display_title": "6:00 AM <t:1797728400:t> (20:00 ET) Haney vs Paro",
+          "display_title": "6:00 AM <t:1797814800:t> (20:00 ET) Haney vs Paro",
           "slot": "PPV C 012",
           "slot_norm": "PPV C 12",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797728400:t> (20:00 ET) Haney vs Paro"
-        },
-        {
-          "display_title": "6:00 AM <t:1797729000:t> (20:10 ET) Khyzhniak vs Kongolo",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797729000:t> (20:10 ET) Khyzhniak vs Kongolo"
-        },
-        {
-          "display_title": "6:00 AM <t:1797697800:t> (11:30 ET) PRELIMS Cacace vs Ball",
-          "slot": "PPV D 02",
-          "slot_norm": "PPV D 2",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797697800:t> (11:30 ET) PRELIMS Cacace vs Ball"
-        },
-        {
-          "display_title": "6:00 AM <t:1797706800:t> (14:00 ET) Cacace vs Ball",
-          "slot": "PPV D 03",
-          "slot_norm": "PPV D 3",
-          "start": "2026-12-19T12:00:00-05:00",
-          "stop": "2026-12-20T00:00:00-05:00",
-          "title": "<t:1797706800:t> (14:00 ET) Cacace vs Ball"
+          "start": "2026-12-20T12:00:00-05:00",
+          "stop": "2026-12-21T00:00:00-05:00",
+          "title": "<t:1797814800:t> (20:00 ET) Haney vs Paro"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 652933772,
-      "message_timestamp": 1797714051,
+      "message_id": 653086319,
+      "message_timestamp": 1797742885,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-19T23:13:07.379265+00:00"
+      "updated_at": "2026-12-20T05:23:22.853911+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
