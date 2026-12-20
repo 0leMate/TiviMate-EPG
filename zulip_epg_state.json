@@ -297,10 +297,10 @@
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 653229506,
-      "message_timestamp": 1797769843,
+      "message_id": 653345590,
+      "message_timestamp": 1797802269,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-20T12:41:29.784471+00:00"
+      "updated_at": "2026-12-20T23:43:22.516567+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -592,155 +592,59 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797771600:t> (00:00 AEDT) Goal Rush: Brighton & Hove Albion vs Ipswich Town • 21 Dec Premier League 2026/2027",
-          "slot": "AU STAN 004",
-          "slot_norm": "AU STAN 4",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797771600:t> (00:00 AEDT) Goal Rush: Brighton & Hove Albion vs Ipswich Town • 21 Dec Premier League 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Brighton & Hove Albion vs Ipswich Town Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 005",
-          "slot_norm": "AU STAN 5",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Brighton & Hove Albion vs Ipswich Town Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Sunderland vs Crystal Palace Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 006",
-          "slot_norm": "AU STAN 6",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Sunderland vs Crystal Palace Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Nottingham Forest vs Everton Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 007",
-          "slot_norm": "AU STAN 7",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Nottingham Forest vs Everton Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Liverpool vs Crystal Palace WSL 2026/27",
-          "slot": "AU STAN 008",
-          "slot_norm": "AU STAN 8",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Liverpool vs Crystal Palace WSL 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) West Ham United vs Birmingham City WSL 2026/27",
-          "slot": "AU STAN 009",
-          "slot_norm": "AU STAN 9",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) West Ham United vs Birmingham City WSL 2026/27"
-        },
-        {
           "display_title": "2:00 PM <t:1797775200:t> (01:00 AEDT) Men\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN 010",
-          "slot_norm": "AU STAN 10",
+          "slot": "AU STAN B 010",
+          "slot_norm": "AU STAN B 10",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797775200:t> (01:00 AEDT) Men\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1797776400:t> (01:20 AEDT) Manchester United vs Tottenham Hotspur WSL 2026/27",
-          "slot": "AU STAN 011",
-          "slot_norm": "AU STAN 11",
+          "slot": "AU STAN B 011",
+          "slot_norm": "AU STAN B 11",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797776400:t> (01:20 AEDT) Manchester United vs Tottenham Hotspur WSL 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1797778500:t> (01:55 AEDT) Bristol vs Harlequins PREM Rugby Round 7 2026/27",
-          "slot": "AU STAN 012",
-          "slot_norm": "AU STAN 12",
+          "slot": "AU STAN B 012",
+          "slot_norm": "AU STAN B 12",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797778500:t> (01:55 AEDT) Bristol vs Harlequins PREM Rugby Round 7 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1797783600:t> (03:20 AEDT) Arsenal vs Manchester United Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 013",
-          "slot_norm": "AU STAN 13",
+          "slot": "AU STAN B 013",
+          "slot_norm": "AU STAN B 13",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797783600:t> (03:20 AEDT) Arsenal vs Manchester United Premier League Matchweek 16 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1797783600:t> (03:20 AEDT) • Arsenal vs Manchester United Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 014",
-          "slot_norm": "AU STAN 14",
+          "slot": "AU STAN B 014",
+          "slot_norm": "AU STAN B 14",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797783600:t> (03:20 AEDT) • Arsenal vs Manchester United Premier League Matchweek 16 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1797793200:t> (06:00 AEDT) PL Weekend Wrap: Matchweek 16 Dec 21",
-          "slot": "AU STAN 015",
-          "slot_norm": "AU STAN 15",
+          "slot": "AU STAN B 015",
+          "slot_norm": "AU STAN B 15",
           "start": "2026-12-21T12:00:00+11:00",
           "stop": "2026-12-22T00:00:00+11:00",
           "title": "<t:1797793200:t> (06:00 AEDT) PL Weekend Wrap: Matchweek 16 Dec 21"
-        },
-        {
-          "display_title": "2:00 PM <t:1797771600:t> (00:00 AEDT) Goal Rush: Brighton & Hove Albion vs Ipswich Town • 21 Dec Premier League 2026/2027",
-          "slot": "AU STAN B 004",
-          "slot_norm": "AU STAN B 4",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797771600:t> (00:00 AEDT) Goal Rush: Brighton & Hove Albion vs Ipswich Town • 21 Dec Premier League 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Brighton & Hove Albion vs Ipswich Town Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN B 005",
-          "slot_norm": "AU STAN B 5",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Brighton & Hove Albion vs Ipswich Town Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Sunderland vs Crystal Palace Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN B 006",
-          "slot_norm": "AU STAN B 6",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Sunderland vs Crystal Palace Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Nottingham Forest vs Everton Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN B 007",
-          "slot_norm": "AU STAN B 7",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Nottingham Forest vs Everton Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) Liverpool vs Crystal Palace WSL 2026/27",
-          "slot": "AU STAN B 008",
-          "slot_norm": "AU STAN B 8",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) Liverpool vs Crystal Palace WSL 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1797774600:t> (00:50 AEDT) West Ham United vs Birmingham City WSL 2026/27",
-          "slot": "AU STAN B 009",
-          "slot_norm": "AU STAN B 9",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797774600:t> (00:50 AEDT) West Ham United vs Birmingham City WSL 2026/27"
         }
       ],
       "group": "AU STAN",
-      "message_id": 653238798,
-      "message_timestamp": 1797771665,
+      "message_id": 653345552,
+      "message_timestamp": 1797802258,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-20T18:40:06.273271+00:00"
+      "updated_at": "2026-12-20T23:43:23.401636+00:00"
     }
   },
   "version": 1
