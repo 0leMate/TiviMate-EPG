@@ -112,27 +112,123 @@
       "channel": "paramount",
       "events": [
         {
+          "display_title": "6:00 AM <t:1797861600:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
+          "slot": "PARAMOUNT 001",
+          "slot_norm": "PARAMOUNT 1",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797861600:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+        },
+        {
+          "display_title": "6:00 AM <t:1797868800:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
+          "slot": "PARAMOUNT 002",
+          "slot_norm": "PARAMOUNT 2",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797868800:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+        },
+        {
+          "display_title": "6:00 AM <t:1797872400:t> (12:00 ET) CBS Sports HQ: Just Football",
+          "slot": "PARAMOUNT 003",
+          "slot_norm": "PARAMOUNT 3",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797872400:t> (12:00 ET) CBS Sports HQ: Just Football"
+        },
+        {
+          "display_title": "6:00 AM <t:1797879600:t> (14:00 ET) CBS Sports HQ: College Football Insiders",
+          "slot": "PARAMOUNT 004",
+          "slot_norm": "PARAMOUNT 4",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797879600:t> (14:00 ET) CBS Sports HQ: College Football Insiders"
+        },
+        {
+          "display_title": "6:00 AM <t:1797883200:t> (15:00 ET) CBS Sports HQ: This Just In",
+          "slot": "PARAMOUNT 005",
+          "slot_norm": "PARAMOUNT 5",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797883200:t> (15:00 ET) CBS Sports HQ: This Just In"
+        },
+        {
+          "display_title": "6:00 AM <t:1797886800:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
+          "slot": "PARAMOUNT 006",
+          "slot_norm": "PARAMOUNT 6",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797886800:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
+        },
+        {
+          "display_title": "6:00 AM <t:1797894000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
+          "slot": "PARAMOUNT 007",
+          "slot_norm": "PARAMOUNT 7",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797894000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
+        },
+        {
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw",
+          "slot": "PARAMOUNT 008",
+          "slot_norm": "PARAMOUNT 8",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw"
+        },
+        {
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw - Spanish",
+          "slot": "PARAMOUNT 009",
+          "slot_norm": "PARAMOUNT 9",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw - Spanish"
+        },
+        {
+          "display_title": "6:00 AM <t:1797901200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
+          "slot": "PARAMOUNT 010",
+          "slot_norm": "PARAMOUNT 10",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797901200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+        },
+        {
           "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw",
-          "slot": "PARAMOUNT B 014",
-          "slot_norm": "PARAMOUNT B 14",
+          "slot": "PARAMOUNT B 001",
+          "slot_norm": "PARAMOUNT B 1",
           "start": "2026-12-21T12:00:00-05:00",
           "stop": "2026-12-22T00:00:00-05:00",
           "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw"
         },
         {
           "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw - Spanish",
-          "slot": "PARAMOUNT B 015",
-          "slot_norm": "PARAMOUNT B 15",
+          "slot": "PARAMOUNT B 002",
+          "slot_norm": "PARAMOUNT B 2",
           "start": "2026-12-21T12:00:00-05:00",
           "stop": "2026-12-22T00:00:00-05:00",
           "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw - Spanish"
+        },
+        {
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw"
+        },
+        {
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw Spanish",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw Spanish"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 653411625,
-      "message_timestamp": 1797829252,
+      "message_id": 653506901,
+      "message_timestamp": 1797856262,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-21T05:56:53.660656+00:00"
+      "updated_at": "2026-12-21T15:51:56.155534+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -154,27 +250,19 @@
           "title": "<t:1797897600:t> (19:00 ET) WWE Monday Night RAW"
         },
         {
-          "display_title": "6:00 AM <t:1797876000:t> (13:00 ET) Miller vs Yoka",
-          "slot": "PPV C 001",
-          "slot_norm": "PPV C 1",
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) WWE Monday Night Raw",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
           "start": "2026-12-21T12:00:00-05:00",
           "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797876000:t> (13:00 ET) Miller vs Yoka"
-        },
-        {
-          "display_title": "6:00 AM <t:1797890400:t> (17:00 ET) Bahamondes vs Covington",
-          "slot": "PPV C 002",
-          "slot_norm": "PPV C 2",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797890400:t> (17:00 ET) Bahamondes vs Covington"
+          "title": "<t:1797897600:t> (19:00 ET) WWE Monday Night Raw"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 653411634,
-      "message_timestamp": 1797829253,
+      "message_id": 653499986,
+      "message_timestamp": 1797854472,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-21T05:56:53.998981+00:00"
+      "updated_at": "2026-12-21T15:51:56.401139+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -310,117 +398,61 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1797683400:t> (12:30 UTC) Brighton vs Chelsea",
-          "slot": "SKY SPORTS+ B 01",
-          "slot_norm": "SKY SPORTS+ B 1",
-          "start": "2026-12-19T12:00:00+00:00",
-          "stop": "2026-12-20T00:00:00+00:00",
-          "title": "<t:1797683400:t> (12:30 UTC) Brighton vs Chelsea"
-        },
-        {
-          "display_title": "1:00 AM <t:1797680400:t> (11:40 UTC) Watford vs Bolton",
-          "slot": "SKY SPORTS+ B 02",
-          "slot_norm": "SKY SPORTS+ B 2",
-          "start": "2026-12-19T12:00:00+00:00",
-          "stop": "2026-12-20T00:00:00+00:00",
-          "title": "<t:1797680400:t> (11:40 UTC) Watford vs Bolton"
-        },
-        {
-          "display_title": "1:00 AM <t:1797682500:t> (12:15 UTC) Swansea vs Preston",
+          "display_title": "1:00 AM <t:1797877500:t> (18:25 UTC) Chelsea vs Villa",
           "slot": "SKY SPORTS+ B 03",
           "slot_norm": "SKY SPORTS+ B 3",
-          "start": "2026-12-19T12:00:00+00:00",
-          "stop": "2026-12-20T00:00:00+00:00",
-          "title": "<t:1797682500:t> (12:15 UTC) Swansea vs Preston"
-        },
-        {
-          "display_title": "1:00 AM <t:1797682500:t> (12:15 UTC) Barnsley vs Huddersfield",
-          "slot": "SKY SPORTS+ B 08",
-          "slot_norm": "SKY SPORTS+ B 8",
-          "start": "2026-12-19T12:00:00+00:00",
-          "stop": "2026-12-20T00:00:00+00:00",
-          "title": "<t:1797682500:t> (12:15 UTC) Barnsley vs Huddersfield"
-        },
-        {
-          "display_title": "1:00 AM <t:1797682500:t> (12:15 UTC) Northampton vs Exeter",
-          "slot": "SKY SPORTS+ B 09",
-          "slot_norm": "SKY SPORTS+ B 9",
-          "start": "2026-12-19T12:00:00+00:00",
-          "stop": "2026-12-20T00:00:00+00:00",
-          "title": "<t:1797682500:t> (12:15 UTC) Northampton vs Exeter"
-        },
-        {
-          "display_title": "1:00 AM <t:1797682500:t> (12:15 UTC) Sheffield Wednesday vs Luton",
-          "slot": "SKY SPORTS+ B 10",
-          "slot_norm": "SKY SPORTS+ B 10",
-          "start": "2026-12-19T12:00:00+00:00",
-          "stop": "2026-12-20T00:00:00+00:00",
-          "title": "<t:1797682500:t> (12:15 UTC) Sheffield Wednesday vs Luton"
+          "start": "2026-12-21T12:00:00+00:00",
+          "stop": "2026-12-22T00:00:00+00:00",
+          "title": "<t:1797877500:t> (18:25 UTC) Chelsea vs Villa"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 652127191,
-      "message_timestamp": 1797678049,
+      "message_id": 653492536,
+      "message_timestamp": 1797852633,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-19T14:24:16.365170+00:00"
+      "updated_at": "2026-12-21T15:51:56.817143+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797775200:t> (01:00 AEDT) Men\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN B 010",
-          "slot_norm": "AU STAN B 10",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797775200:t> (01:00 AEDT) Men\\`s Elite: Koksijde UCI Cyclocross World Cup 2026/27"
+          "display_title": "2:00 PM <t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN 001",
+          "slot_norm": "AU STAN 1",
+          "start": "2026-12-22T12:00:00+11:00",
+          "stop": "2026-12-23T00:00:00+11:00",
+          "title": "<t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797776400:t> (01:20 AEDT) Manchester United vs Tottenham Hotspur WSL 2026/27",
-          "slot": "AU STAN B 011",
-          "slot_norm": "AU STAN B 11",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797776400:t> (01:20 AEDT) Manchester United vs Tottenham Hotspur WSL 2026/27"
+          "display_title": "2:00 PM <t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN 002",
+          "slot_norm": "AU STAN 2",
+          "start": "2026-12-22T12:00:00+11:00",
+          "stop": "2026-12-23T00:00:00+11:00",
+          "title": "<t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797778500:t> (01:55 AEDT) Bristol vs Harlequins PREM Rugby Round 7 2026/27",
-          "slot": "AU STAN B 012",
-          "slot_norm": "AU STAN B 12",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797778500:t> (01:55 AEDT) Bristol vs Harlequins PREM Rugby Round 7 2026/27"
+          "display_title": "2:00 PM <t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 001",
+          "slot_norm": "AU STAN B 1",
+          "start": "2026-12-22T12:00:00+11:00",
+          "stop": "2026-12-23T00:00:00+11:00",
+          "title": "<t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797783600:t> (03:20 AEDT) Arsenal vs Manchester United Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN B 013",
-          "slot_norm": "AU STAN B 13",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797783600:t> (03:20 AEDT) Arsenal vs Manchester United Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797783600:t> (03:20 AEDT) • Arsenal vs Manchester United Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN B 014",
-          "slot_norm": "AU STAN B 14",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797783600:t> (03:20 AEDT) • Arsenal vs Manchester United Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797793200:t> (06:00 AEDT) PL Weekend Wrap: Matchweek 16 Dec 21",
-          "slot": "AU STAN B 015",
-          "slot_norm": "AU STAN B 15",
-          "start": "2026-12-21T12:00:00+11:00",
-          "stop": "2026-12-22T00:00:00+11:00",
-          "title": "<t:1797793200:t> (06:00 AEDT) PL Weekend Wrap: Matchweek 16 Dec 21"
+          "display_title": "2:00 PM <t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
+          "slot": "AU STAN B 002",
+          "slot_norm": "AU STAN B 2",
+          "start": "2026-12-22T12:00:00+11:00",
+          "stop": "2026-12-23T00:00:00+11:00",
+          "title": "<t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 653380759,
-      "message_timestamp": 1797816662,
+      "message_id": 653514288,
+      "message_timestamp": 1797858063,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-21T05:56:54.702297+00:00"
+      "updated_at": "2026-12-21T15:51:57.048409+00:00"
     }
   },
   "version": 1
