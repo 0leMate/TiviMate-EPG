@@ -112,293 +112,69 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797765600:t> (06:20 ET) Serie A: Fiorentina vs Bologna",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797765600:t> (06:20 ET) Serie A: Fiorentina vs Bologna"
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw",
+          "slot": "PARAMOUNT B 014",
+          "slot_norm": "PARAMOUNT B 14",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw"
         },
         {
-          "display_title": "6:00 AM <t:1797767400:t> (06:50 ET) Barclays Women's Super League: Man. City vs Everton",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797767400:t> (06:50 ET) Barclays Women's Super League: Man. City vs Everton"
-        },
-        {
-          "display_title": "6:00 AM <t:1797767400:t> (06:50 ET) Barclays Women's Super League: Charlton Athletic vs Arsenal",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797767400:t> (06:50 ET) Barclays Women's Super League: Charlton Athletic vs Arsenal"
-        },
-        {
-          "display_title": "6:00 AM <t:1797767700:t> (06:55 ET) Scottish Professional Football League: Aberdeen vs Celtic",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797767700:t> (06:55 ET) Scottish Professional Football League: Aberdeen vs Celtic"
-        },
-        {
-          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Serie A: Torino vs Cagliari",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797774600:t> (08:50 ET) Serie A: Torino vs Cagliari"
-        },
-        {
-          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Serie A: Venezia vs Monza",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797774600:t> (08:50 ET) Serie A: Venezia vs Monza"
-        },
-        {
-          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Barclays Women's Super League: Liverpool vs Crystal Palace",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797774600:t> (08:50 ET) Barclays Women's Super League: Liverpool vs Crystal Palace"
-        },
-        {
-          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Barclays Women's Super League: West Ham United vs Birmingham City",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797774600:t> (08:50 ET) Barclays Women's Super League: West Ham United vs Birmingham City"
-        },
-        {
-          "display_title": "6:00 AM <t:1797775200:t> (09:00 ET) Barclays Women's Super League: Man. United vs Tottenham",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797775200:t> (09:00 ET) Barclays Women's Super League: Man. United vs Tottenham"
-        },
-        {
-          "display_title": "6:00 AM <t:1797776700:t> (09:25 ET) Scottish Professional Football League: Rangers vs Heart of Midlothian",
-          "slot": "PARAMOUNT 010",
-          "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797776700:t> (09:25 ET) Scottish Professional Football League: Rangers vs Heart of Midlothian"
-        },
-        {
-          "display_title": "6:00 AM <t:1797778800:t> (10:00 ET) CBS Sports HQ: The NFL Today +",
-          "slot": "PARAMOUNT 011",
-          "slot_norm": "PARAMOUNT 11",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797778800:t> (10:00 ET) CBS Sports HQ: The NFL Today +"
-        },
-        {
-          "display_title": "6:00 AM <t:1797785400:t> (11:50 ET) Serie A: Genoa vs Udinese",
-          "slot": "PARAMOUNT 012",
-          "slot_norm": "PARAMOUNT 12",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797785400:t> (11:50 ET) Serie A: Genoa vs Udinese"
-        },
-        {
-          "display_title": "6:00 AM <t:1797786000:t> (12:00 ET) CBS Sports HQ: Gameday Pregame",
-          "slot": "PARAMOUNT 013",
-          "slot_norm": "PARAMOUNT 13",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797786000:t> (12:00 ET) CBS Sports HQ: Gameday Pregame"
-        },
-        {
-          "display_title": "6:00 AM <t:1797789600:t> (13:00 ET) CBS Sports HQ: HQ Gameday Scoreboard",
-          "slot": "PARAMOUNT 014",
-          "slot_norm": "PARAMOUNT 14",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797789600:t> (13:00 ET) CBS Sports HQ: HQ Gameday Scoreboard"
-        },
-        {
-          "display_title": "6:00 AM <t:1797793200:t> (14:00 ET) Serie A: Atalanta vs Napoli",
-          "slot": "PARAMOUNT 015",
-          "slot_norm": "PARAMOUNT 15",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797793200:t> (14:00 ET) Serie A: Atalanta vs Napoli"
-        },
-        {
-          "display_title": "6:00 AM <t:1797796800:t> (15:00 ET) PBR: Unleash The Beast: PBR Chicago Day 2",
-          "slot": "PARAMOUNT 016",
-          "slot_norm": "PARAMOUNT 16",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797796800:t> (15:00 ET) PBR: Unleash The Beast: PBR Chicago Day 2"
-        },
-        {
-          "display_title": "6:00 AM <t:1797811200:t> (19:00 ET) CBS Sports HQ: The Postgame",
-          "slot": "PARAMOUNT 017",
-          "slot_norm": "PARAMOUNT 17",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797811200:t> (19:00 ET) CBS Sports HQ: The Postgame"
-        },
-        {
-          "display_title": "6:00 AM <t:1797765600:t> (06:20 ET) Fiorentina vs Bologna",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797765600:t> (06:20 ET) Fiorentina vs Bologna"
-        },
-        {
-          "display_title": "6:00 AM <t:1797767400:t> (06:50 ET) Charlton Athletic vs Arsenal",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797767400:t> (06:50 ET) Charlton Athletic vs Arsenal"
-        },
-        {
-          "display_title": "6:00 AM <t:1797767400:t> (06:50 ET) Man. City vs Everton",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797767400:t> (06:50 ET) Man. City vs Everton"
-        },
-        {
-          "display_title": "6:00 AM <t:1797767700:t> (06:55 ET) Aberdeen vs Celtic",
-          "slot": "PARAMOUNT B 004",
-          "slot_norm": "PARAMOUNT B 4",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797767700:t> (06:55 ET) Aberdeen vs Celtic"
-        },
-        {
-          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Venezia vs Monza",
-          "slot": "PARAMOUNT B 005",
-          "slot_norm": "PARAMOUNT B 5",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797774600:t> (08:50 ET) Venezia vs Monza"
-        },
-        {
-          "display_title": "6:00 AM <t:1797774600:t> (08:50 ET) Torino vs Cagliari",
-          "slot": "PARAMOUNT B 006",
-          "slot_norm": "PARAMOUNT B 6",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797774600:t> (08:50 ET) Torino vs Cagliari"
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw - Spanish",
+          "slot": "PARAMOUNT B 015",
+          "slot_norm": "PARAMOUNT B 15",
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw - Spanish"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 653345590,
-      "message_timestamp": 1797802269,
+      "message_id": 653411625,
+      "message_timestamp": 1797829252,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-20T23:43:22.516567+00:00"
+      "updated_at": "2026-12-21T05:56:53.660656+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797789600:t> (13:00 ET) Miller vs Yoka",
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) WWE Monday Night RAW",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797789600:t> (13:00 ET) Miller vs Yoka"
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) WWE Monday Night RAW"
         },
         {
-          "display_title": "6:00 AM <t:1797811200:t> (19:00 ET) Bahamondes vs Covington",
-          "slot": "PPV 02",
-          "slot_norm": "PPV 2",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797811200:t> (19:00 ET) Bahamondes vs Covington"
-        },
-        {
-          "display_title": "6:00 AM <t:1797811200:t> (19:00 ET) GCW For All The Dogs",
-          "slot": "PPV 03",
-          "slot_norm": "PPV 3",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797811200:t> (19:00 ET) GCW For All The Dogs"
-        },
-        {
-          "display_title": "6:00 AM <t:1797789600:t> (13:00 ET) Miller vs Yoka",
+          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) WWE Monday Night RAW",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797789600:t> (13:00 ET) Miller vs Yoka"
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797897600:t> (19:00 ET) WWE Monday Night RAW"
         },
         {
-          "display_title": "6:00 AM <t:1797811200:t> (19:00 ET) Bahamondes vs Covington",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797811200:t> (19:00 ET) Bahamondes vs Covington"
-        },
-        {
-          "display_title": "6:00 AM <t:1797811200:t> (19:00 ET) GCW For All The Dogs",
-          "slot": "PPV B 03",
-          "slot_norm": "PPV B 3",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797811200:t> (19:00 ET) GCW For All The Dogs"
-        },
-        {
-          "display_title": "6:00 AM <t:1797789600:t> (13:00 ET) Miller vs Yoka",
+          "display_title": "6:00 AM <t:1797876000:t> (13:00 ET) Miller vs Yoka",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797789600:t> (13:00 ET) Miller vs Yoka"
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797876000:t> (13:00 ET) Miller vs Yoka"
         },
         {
-          "display_title": "6:00 AM <t:1797804000:t> (17:00 ET) Bahamondes vs Covington",
+          "display_title": "6:00 AM <t:1797890400:t> (17:00 ET) Bahamondes vs Covington",
           "slot": "PPV C 002",
           "slot_norm": "PPV C 2",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797804000:t> (17:00 ET) Bahamondes vs Covington"
-        },
-        {
-          "display_title": "6:00 AM <t:1797789600:t> (13:00 ET) Miller vs Yoka",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797789600:t> (13:00 ET) Miller vs Yoka"
-        },
-        {
-          "display_title": "6:00 AM <t:1797811200:t> (19:00 ET) Bahamondes vs Covington",
-          "slot": "PPV D 02",
-          "slot_norm": "PPV D 2",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797811200:t> (19:00 ET) Bahamondes vs Covington"
-        },
-        {
-          "display_title": "6:00 AM <t:1797811200:t> (19:00 ET) GCW For All The Dogs",
-          "slot": "PPV D 03",
-          "slot_norm": "PPV D 3",
-          "start": "2026-12-20T12:00:00-05:00",
-          "stop": "2026-12-21T00:00:00-05:00",
-          "title": "<t:1797811200:t> (19:00 ET) GCW For All The Dogs"
+          "start": "2026-12-21T12:00:00-05:00",
+          "stop": "2026-12-22T00:00:00-05:00",
+          "title": "<t:1797890400:t> (17:00 ET) Bahamondes vs Covington"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 653319392,
-      "message_timestamp": 1797791442,
+      "message_id": 653411634,
+      "message_timestamp": 1797829253,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-20T18:40:05.598804+00:00"
+      "updated_at": "2026-12-21T05:56:53.998981+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -641,10 +417,10 @@
         }
       ],
       "group": "AU STAN",
-      "message_id": 653345552,
-      "message_timestamp": 1797802258,
+      "message_id": 653380759,
+      "message_timestamp": 1797816662,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-20T23:43:23.401636+00:00"
+      "updated_at": "2026-12-21T05:56:54.702297+00:00"
     }
   },
   "version": 1
