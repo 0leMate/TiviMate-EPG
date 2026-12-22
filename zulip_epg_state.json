@@ -112,143 +112,23 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797861600:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797861600:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
-        },
-        {
-          "display_title": "6:00 AM <t:1797868800:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797868800:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
-        },
-        {
-          "display_title": "6:00 AM <t:1797872400:t> (12:00 ET) CBS Sports HQ: Just Football",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797872400:t> (12:00 ET) CBS Sports HQ: Just Football"
-        },
-        {
-          "display_title": "6:00 AM <t:1797879600:t> (14:00 ET) CBS Sports HQ: College Football Insiders",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797879600:t> (14:00 ET) CBS Sports HQ: College Football Insiders"
-        },
-        {
-          "display_title": "6:00 AM <t:1797883200:t> (15:00 ET) CBS Sports HQ: This Just In",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797883200:t> (15:00 ET) CBS Sports HQ: This Just In"
-        },
-        {
-          "display_title": "6:00 AM <t:1797886800:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797886800:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
-        },
-        {
-          "display_title": "6:00 AM <t:1797894000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797894000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
-        },
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw"
-        },
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw - Spanish",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw - Spanish"
-        },
-        {
-          "display_title": "6:00 AM <t:1797901200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 010",
-          "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797901200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
-        },
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw"
-        },
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw - Spanish",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup Draw - Spanish"
-        },
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw",
-          "slot": "PARAMOUNT C 01",
-          "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw"
-        },
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw Spanish",
-          "slot": "PARAMOUNT C 02",
-          "slot_norm": "PARAMOUNT C 2",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) Concacaf Champions Cup: Concacaf Champions Cup Draw Spanish"
+          "display_title": "6:00 AM <t:1797966000:t> (14:00 ET) Inter vs Lazio",
+          "slot": "PARAMOUNT B 003",
+          "slot_norm": "PARAMOUNT B 3",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797966000:t> (14:00 ET) Inter vs Lazio"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 653506901,
-      "message_timestamp": 1797856262,
+      "message_id": 653770133,
+      "message_timestamp": 1797915672,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-21T15:51:56.155534+00:00"
+      "updated_at": "2026-12-22T06:52:15.771732+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) WWE Monday Night RAW",
-          "slot": "PPV 01",
-          "slot_norm": "PPV 1",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) WWE Monday Night RAW"
-        },
-        {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) WWE Monday Night RAW",
-          "slot": "PPV B 01",
-          "slot_norm": "PPV B 1",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) WWE Monday Night RAW"
-        },
         {
           "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) WWE Monday Night Raw",
           "slot": "PPV D 01",
@@ -259,10 +139,10 @@
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 653499986,
-      "message_timestamp": 1797854472,
+      "message_id": 653749706,
+      "message_timestamp": 1797908438,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-21T15:51:56.401139+00:00"
+      "updated_at": "2026-12-22T06:52:16.047219+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
