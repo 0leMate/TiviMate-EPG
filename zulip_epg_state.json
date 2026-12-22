@@ -112,19 +112,91 @@
       "channel": "paramount",
       "events": [
         {
+          "display_title": "6:00 AM <t:1797948000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
+          "slot": "PARAMOUNT 001",
+          "slot_norm": "PARAMOUNT 1",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797948000:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+        },
+        {
+          "display_title": "6:00 AM <t:1797955200:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
+          "slot": "PARAMOUNT 002",
+          "slot_norm": "PARAMOUNT 2",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797955200:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+        },
+        {
+          "display_title": "6:00 AM <t:1797958800:t> (12:00 ET) CBS Sports HQ: Just Football",
+          "slot": "PARAMOUNT 003",
+          "slot_norm": "PARAMOUNT 3",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797958800:t> (12:00 ET) CBS Sports HQ: Just Football"
+        },
+        {
+          "display_title": "6:00 AM <t:1797966000:t> (14:00 ET) Serie A: Inter vs Lazio",
+          "slot": "PARAMOUNT 004",
+          "slot_norm": "PARAMOUNT 4",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797966000:t> (14:00 ET) Serie A: Inter vs Lazio"
+        },
+        {
+          "display_title": "6:00 AM <t:1797969600:t> (15:00 ET) CBS Sports HQ: This Just In",
+          "slot": "PARAMOUNT 005",
+          "slot_norm": "PARAMOUNT 5",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797969600:t> (15:00 ET) CBS Sports HQ: This Just In"
+        },
+        {
+          "display_title": "6:00 AM <t:1797973200:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
+          "slot": "PARAMOUNT 006",
+          "slot_norm": "PARAMOUNT 6",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797973200:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
+        },
+        {
+          "display_title": "6:00 AM <t:1797980400:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
+          "slot": "PARAMOUNT 007",
+          "slot_norm": "PARAMOUNT 7",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797980400:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
+        },
+        {
+          "display_title": "6:00 AM <t:1797984000:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights",
+          "slot": "PARAMOUNT 008",
+          "slot_norm": "PARAMOUNT 8",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797984000:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+        },
+        {
           "display_title": "6:00 AM <t:1797966000:t> (14:00 ET) Inter vs Lazio",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
+          "slot": "PARAMOUNT B 001",
+          "slot_norm": "PARAMOUNT B 1",
           "start": "2026-12-22T12:00:00-05:00",
           "stop": "2026-12-23T00:00:00-05:00",
           "title": "<t:1797966000:t> (14:00 ET) Inter vs Lazio"
+        },
+        {
+          "display_title": "6:00 AM <t:1797966000:t> (14:00 ET) Serie A: Inter vs Lazio",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-12-22T12:00:00-05:00",
+          "stop": "2026-12-23T00:00:00-05:00",
+          "title": "<t:1797966000:t> (14:00 ET) Serie A: Inter vs Lazio"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 653770133,
-      "message_timestamp": 1797915672,
+      "message_id": 653924425,
+      "message_timestamp": 1797953466,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-22T06:52:15.771732+00:00"
+      "updated_at": "2026-12-22T15:58:56.756385+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -278,39 +350,23 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1797877500:t> (18:25 UTC) Chelsea vs Villa",
-          "slot": "SKY SPORTS+ B 03",
-          "slot_norm": "SKY SPORTS+ B 3",
-          "start": "2026-12-21T12:00:00+00:00",
-          "stop": "2026-12-22T00:00:00+00:00",
-          "title": "<t:1797877500:t> (18:25 UTC) Chelsea vs Villa"
+          "display_title": "1:00 AM <t:1797967800:t> (19:30 UTC) Mansfield vs Leyton Orient",
+          "slot": "SKY SPORTS+ B 01",
+          "slot_norm": "SKY SPORTS+ B 1",
+          "start": "2026-12-22T12:00:00+00:00",
+          "stop": "2026-12-23T00:00:00+00:00",
+          "title": "<t:1797967800:t> (19:30 UTC) Mansfield vs Leyton Orient"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 653492536,
-      "message_timestamp": 1797852633,
+      "message_id": 653829762,
+      "message_timestamp": 1797933638,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-21T15:51:56.817143+00:00"
+      "updated_at": "2026-12-22T15:58:57.069778+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
-        {
-          "display_title": "2:00 PM <t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 001",
-          "slot_norm": "AU STAN 1",
-          "start": "2026-12-22T12:00:00+11:00",
-          "stop": "2026-12-23T00:00:00+11:00",
-          "title": "<t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN 002",
-          "slot_norm": "AU STAN 2",
-          "start": "2026-12-22T12:00:00+11:00",
-          "stop": "2026-12-23T00:00:00+11:00",
-          "title": "<t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
-        },
         {
           "display_title": "2:00 PM <t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
           "slot": "AU STAN B 001",
@@ -329,10 +385,10 @@
         }
       ],
       "group": "AU STAN",
-      "message_id": 653514288,
-      "message_timestamp": 1797858063,
+      "message_id": 653837463,
+      "message_timestamp": 1797935450,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-21T15:51:57.048409+00:00"
+      "updated_at": "2026-12-22T15:58:57.170676+00:00"
     }
   },
   "version": 1
