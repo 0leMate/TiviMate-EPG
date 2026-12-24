@@ -186,27 +186,67 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798029000:t> (07:30 ET) Paul vs Doumbe",
+          "display_title": "6:00 AM <t:1798115400:t> (07:30 ET) Paul vs Doumbe",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798029000:t> (07:30 ET) Paul vs Doumbe"
+          "start": "2026-12-24T12:00:00-05:00",
+          "stop": "2026-12-25T00:00:00-05:00",
+          "title": "<t:1798115400:t> (07:30 ET) Paul vs Doumbe"
         },
         {
-          "display_title": "6:00 AM <t:1798029000:t> (07:30 ET) Paul vs Doumbe",
+          "display_title": "6:00 AM <t:1798115400:t> (07:30 ET) Paul vs Doumbe",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798029000:t> (07:30 ET) Paul vs Doumbe"
+          "start": "2026-12-24T12:00:00-05:00",
+          "stop": "2026-12-25T00:00:00-05:00",
+          "title": "<t:1798115400:t> (07:30 ET) Paul vs Doumbe"
+        },
+        {
+          "display_title": "6:00 AM <t:1798117200:t> (08:00 ET) Jake Paul vs Doumbe: Prelims",
+          "slot": "PPV C 001",
+          "slot_norm": "PPV C 1",
+          "start": "2026-12-24T12:00:00-05:00",
+          "stop": "2026-12-25T00:00:00-05:00",
+          "title": "<t:1798117200:t> (08:00 ET) Jake Paul vs Doumbe: Prelims"
+        },
+        {
+          "display_title": "6:00 AM <t:1798117200:t> (08:00 ET) Jake Paul vs Doumbe: Prelims",
+          "slot": "PPV C 002",
+          "slot_norm": "PPV C 2",
+          "start": "2026-12-24T12:00:00-05:00",
+          "stop": "2026-12-25T00:00:00-05:00",
+          "title": "<t:1798117200:t> (08:00 ET) Jake Paul vs Doumbe: Prelims"
+        },
+        {
+          "display_title": "6:00 AM <t:1798156800:t> (19:00 ET) Jake Paul vs Doumbe vs FHD",
+          "slot": "PPV C 003",
+          "slot_norm": "PPV C 3",
+          "start": "2026-12-24T12:00:00-05:00",
+          "stop": "2026-12-25T00:00:00-05:00",
+          "title": "<t:1798156800:t> (19:00 ET) Jake Paul vs Doumbe vs FHD"
+        },
+        {
+          "display_title": "6:00 AM <t:1798156800:t> (19:00 ET) Jake Paul vs Doumbe vs HD",
+          "slot": "PPV C 004",
+          "slot_norm": "PPV C 4",
+          "start": "2026-12-24T12:00:00-05:00",
+          "stop": "2026-12-25T00:00:00-05:00",
+          "title": "<t:1798156800:t> (19:00 ET) Jake Paul vs Doumbe vs HD"
+        },
+        {
+          "display_title": "6:00 AM <t:1798156800:t> (19:00 ET) Jake Paul vs Doumbe vs SD",
+          "slot": "PPV C 005",
+          "slot_norm": "PPV C 5",
+          "start": "2026-12-24T12:00:00-05:00",
+          "stop": "2026-12-25T00:00:00-05:00",
+          "title": "<t:1798156800:t> (19:00 ET) Jake Paul vs Doumbe vs SD"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 654505896,
-      "message_timestamp": 1798070455,
+      "message_id": 654570435,
+      "message_timestamp": 1798088445,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-24T00:31:26.468106+00:00"
+      "updated_at": "2026-12-24T09:01:13.697266+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
