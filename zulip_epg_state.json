@@ -186,19 +186,27 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1797897600:t> (19:00 ET) WWE Monday Night Raw",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-21T12:00:00-05:00",
-          "stop": "2026-12-22T00:00:00-05:00",
-          "title": "<t:1797897600:t> (19:00 ET) WWE Monday Night Raw"
+          "display_title": "6:00 AM <t:1798029000:t> (07:30 ET) Paul vs Doumbe",
+          "slot": "PPV 01",
+          "slot_norm": "PPV 1",
+          "start": "2026-12-23T12:00:00-05:00",
+          "stop": "2026-12-24T00:00:00-05:00",
+          "title": "<t:1798029000:t> (07:30 ET) Paul vs Doumbe"
+        },
+        {
+          "display_title": "6:00 AM <t:1798029000:t> (07:30 ET) Paul vs Doumbe",
+          "slot": "PPV B 01",
+          "slot_norm": "PPV B 1",
+          "start": "2026-12-23T12:00:00-05:00",
+          "stop": "2026-12-24T00:00:00-05:00",
+          "title": "<t:1798029000:t> (07:30 ET) Paul vs Doumbe"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 653749706,
-      "message_timestamp": 1797908438,
+      "message_id": 654505896,
+      "message_timestamp": 1798070455,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-22T06:52:16.047219+00:00"
+      "updated_at": "2026-12-24T00:31:26.468106+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",

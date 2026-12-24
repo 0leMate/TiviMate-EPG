@@ -9252,7 +9252,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.01">
     <display-name>PPV 01</display-name>
-    <display-name>PPV 01:</display-name>
+    <display-name>PPV 01: 07:30 Paul vs Doumbe</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.02">
@@ -9452,7 +9452,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.01">
     <display-name>PPV B 01</display-name>
-    <display-name>PPV B 01:</display-name>
+    <display-name>PPV B 01: 07:30 Paul vs Doumbe</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.02">
@@ -15847,8 +15847,13 @@
     <category>Sports</category>
     <desc>Zulip #pay-per-view2 • PAY PER VIEW 2</desc>
   </programme>
-  <programme start="20261221120000 -0500" stop="20261222000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.01">
-    <title>6:00 AM &lt;t:1797897600:t&gt; (19:00 ET) WWE Monday Night Raw</title>
+  <programme start="20261223120000 -0500" stop="20261224000000 -0500" channel="custom.PAY.PER.VIEW.PPV.01">
+    <title>6:00 AM &lt;t:1798029000:t&gt; (07:30 ET) Paul vs Doumbe</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261223120000 -0500" stop="20261224000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.01">
+    <title>6:00 AM &lt;t:1798029000:t&gt; (07:30 ET) Paul vs Doumbe</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
