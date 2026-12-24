@@ -9642,12 +9642,12 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.005">
     <display-name>PPV C 005</display-name>
-    <display-name>PPV C 005:</display-name>
+    <display-name>PPV C 005: 14:00 Jake Paul vs Doumbe</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.006">
     <display-name>PPV C 006</display-name>
-    <display-name>PPV C 006:</display-name>
+    <display-name>PPV C 006: 14:00 Jake Paul vs Doumbe</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.007">
@@ -15885,6 +15885,16 @@
   </programme>
   <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.004">
     <title>6:00 AM &lt;t:1798156800:t&gt; (19:00 ET) Jake Paul vs Doumbe vs SD</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.005">
+    <title>6:00 AM &lt;t:1798138800:t&gt; (14:00 ET) Jake Paul vs Doumbe</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.006">
+    <title>6:00 AM &lt;t:1798138800:t&gt; (14:00 ET) Jake Paul vs Doumbe</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
