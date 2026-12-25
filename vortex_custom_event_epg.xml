@@ -2,17 +2,17 @@
 <tv generator-info-name="Vortex Hybrid Zulip + M3U EPG v3.1">
   <channel id="custom.US.ESPN.ESPN.001">
     <display-name>ESPN+ 001</display-name>
-    <display-name>ESPN+ 001: 11:00 ESPN FC 12-24</display-name>
+    <display-name>ESPN+ 001:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.002">
     <display-name>ESPN+ 002</display-name>
-    <display-name>ESPN+ 002: 18:00 Isleta New Mexico Bowl Trophy Presentation 12-24</display-name>
+    <display-name>ESPN+ 002:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.003">
     <display-name>ESPN+ 003</display-name>
-    <display-name>ESPN+ 003: 22:30 Sheraton Hawai&#x27;i Bowl Trophy Presentation 12-24</display-name>
+    <display-name>ESPN+ 003:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.004">
@@ -2002,62 +2002,62 @@
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.001">
     <display-name>ESPN+ B 001</display-name>
-    <display-name>ESPN+ B 001: 08:00 Football: Good Morning Football 12-24</display-name>
+    <display-name>ESPN+ B 001:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.002">
     <display-name>ESPN+ B 002</display-name>
-    <display-name>ESPN+ B 002: 11:00 ESPN FC 12-24</display-name>
+    <display-name>ESPN+ B 002:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.003">
     <display-name>ESPN+ B 003</display-name>
-    <display-name>ESPN+ B 003: 12:00 Football: Total Access 12-24</display-name>
+    <display-name>ESPN+ B 003:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.004">
     <display-name>ESPN+ B 004</display-name>
-    <display-name>ESPN+ B 004: 13:00 Basketball: NBA Today: Christmas Special 12-24</display-name>
+    <display-name>ESPN+ B 004:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.005">
     <display-name>ESPN+ B 005</display-name>
-    <display-name>ESPN+ B 005: 14:30 Football: Wyoming vs Tulane 12-24</display-name>
+    <display-name>ESPN+ B 005:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.006">
     <display-name>ESPN+ B 006</display-name>
-    <display-name>ESPN+ B 006: 14:30 Football: Wyoming vs Tulane (ESP) 12-24</display-name>
+    <display-name>ESPN+ B 006:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.007">
     <display-name>ESPN+ B 007</display-name>
-    <display-name>ESPN+ B 007: 17:00 Football: NFL Fantasy Live 12-24</display-name>
+    <display-name>ESPN+ B 007:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.008">
     <display-name>ESPN+ B 008</display-name>
-    <display-name>ESPN+ B 008: 18:00 Football: NFL Gameday Kickoff 12-24</display-name>
+    <display-name>ESPN+ B 008:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.009">
     <display-name>ESPN+ B 009</display-name>
-    <display-name>ESPN+ B 009: 18:00 NCAA Football: Isleta New Mexico Bowl Trophy 12-24</display-name>
+    <display-name>ESPN+ B 009:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.010">
     <display-name>ESPN+ B 010</display-name>
-    <display-name>ESPN+ B 010: 19:00 Football: San Diego St vs UNLV 12-24</display-name>
+    <display-name>ESPN+ B 010:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.011">
     <display-name>ESPN+ B 011</display-name>
-    <display-name>ESPN+ B 011: 22:30 NCAA Football: Sheraton Hawai`i Bowl Trophy 12-24</display-name>
+    <display-name>ESPN+ B 011:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.012">
     <display-name>ESPN+ B 012</display-name>
-    <display-name>ESPN+ B 012: 23:30 Football: NFL Gameday Final 12-24</display-name>
+    <display-name>ESPN+ B 012:</display-name>
     <display-name>US ESPN+</display-name>
   </channel>
   <channel id="custom.US.ESPN.ESPN.B.013">
@@ -9252,7 +9252,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.01">
     <display-name>PPV 01</display-name>
-    <display-name>PPV 01: 07:30 Paul vs Doumbe</display-name>
+    <display-name>PPV 01:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.02">
@@ -9452,7 +9452,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.01">
     <display-name>PPV B 01</display-name>
-    <display-name>PPV B 01: 07:30 Paul vs Doumbe</display-name>
+    <display-name>PPV B 01:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.02">
@@ -9622,32 +9622,32 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001: 08:00 Jake Paul vs Doumbe: Prelims and Main 12-24</display-name>
+    <display-name>PPV C 001:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
     <display-name>PPV C 002</display-name>
-    <display-name>PPV C 002: 19:00 Jake Paul vs Doumbe vs FHD 12-24</display-name>
+    <display-name>PPV C 002:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.003">
     <display-name>PPV C 003</display-name>
-    <display-name>PPV C 003: 19:00 Jake Paul vs Doumbe vs HD 12-24</display-name>
+    <display-name>PPV C 003:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.004">
     <display-name>PPV C 004</display-name>
-    <display-name>PPV C 004: 19:00 Jake Paul vs Doumbe vs SD 12-24</display-name>
+    <display-name>PPV C 004:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.005">
     <display-name>PPV C 005</display-name>
-    <display-name>PPV C 005: 14:00 Jake Paul vs Doumbe</display-name>
+    <display-name>PPV C 005:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.006">
     <display-name>PPV C 006</display-name>
-    <display-name>PPV C 006: 14:00 Jake Paul vs Doumbe</display-name>
+    <display-name>PPV C 006:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.007">
@@ -10122,17 +10122,17 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.D.01">
     <display-name>PPV D 01</display-name>
-    <display-name>PPV D 01: 08:00 PRELIMS Paul vs Doumbe 12-24</display-name>
+    <display-name>PPV D 01:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.D.02">
     <display-name>PPV D 02</display-name>
-    <display-name>PPV D 02: 14:00 Paul vs Doumbe 12-24</display-name>
+    <display-name>PPV D 02:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.D.03">
     <display-name>PPV D 03</display-name>
-    <display-name>PPV D 03: 14:00 LBW Paul vs Doumbe 12-24</display-name>
+    <display-name>PPV D 03:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.D.04">
@@ -10472,22 +10472,22 @@
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.01">
     <display-name>SN+ 01</display-name>
-    <display-name>SN+ 01: 19:00 Plays of the Year - Countdown 12-24</display-name>
+    <display-name>SN+ 01:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.02">
     <display-name>SN+ 02</display-name>
-    <display-name>SN+ 02: 19:30 Misplays of the Year - Countdown 12-24</display-name>
+    <display-name>SN+ 02:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.03">
     <display-name>SN+ 03</display-name>
-    <display-name>SN+ 03: 20:00 NHL&#x27;s Best of 2026 12-24</display-name>
+    <display-name>SN+ 03:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.04">
     <display-name>SN+ 04</display-name>
-    <display-name>SN+ 04: 20:00 TNA iMPACT! 12-24</display-name>
+    <display-name>SN+ 04:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.05">
@@ -10617,22 +10617,22 @@
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.B.001">
     <display-name>SN+ B 001</display-name>
-    <display-name>SN+ B 001: 19:00 Plays of the Year - Countdown 12-24</display-name>
+    <display-name>SN+ B 001:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.B.002">
     <display-name>SN+ B 002</display-name>
-    <display-name>SN+ B 002: 19:30 Misplays of the Year - Countdown 12-24</display-name>
+    <display-name>SN+ B 002:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.B.003">
     <display-name>SN+ B 003</display-name>
-    <display-name>SN+ B 003: 20:00 NHL`s Best of 2026 12-24</display-name>
+    <display-name>SN+ B 003:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.B.004">
     <display-name>SN+ B 004</display-name>
-    <display-name>SN+ B 004: 20:00 TNA iMPACT! 12-24</display-name>
+    <display-name>SN+ B 004:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.B.005">
@@ -11117,22 +11117,22 @@
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.C.01">
     <display-name>SN+ C 01</display-name>
-    <display-name>SN+ C 01: 19:00 Plays of the Year - Countdown 12-24</display-name>
+    <display-name>SN+ C 01:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.C.02">
     <display-name>SN+ C 02</display-name>
-    <display-name>SN+ C 02: 19:30 Misplays of the Year - Countdown 12-24</display-name>
+    <display-name>SN+ C 02:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.C.03">
     <display-name>SN+ C 03</display-name>
-    <display-name>SN+ C 03: 20:00 NHL`s Best of 2026 12-24</display-name>
+    <display-name>SN+ C 03:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.C.04">
     <display-name>SN+ C 04</display-name>
-    <display-name>SN+ C 04: 20:00 TNA iMPACT! 12-24</display-name>
+    <display-name>SN+ C 04:</display-name>
     <display-name>CA SPORTSNET+</display-name>
   </channel>
   <channel id="custom.CA.SPORTSNET.SN.C.05">
@@ -12867,17 +12867,17 @@
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.001">
     <display-name>CA TSN+ D 001</display-name>
-    <display-name>CA TSN+ D 001: 03:00 Tangerine Raptors Basketball: Raptors vs Grizzlies A 12-24</display-name>
+    <display-name>CA TSN+ D 001:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.002">
     <display-name>CA TSN+ D 002</display-name>
-    <display-name>CA TSN+ D 002: 05:00 SPORTSCENTRE A 12-24</display-name>
+    <display-name>CA TSN+ D 002:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.003">
     <display-name>CA TSN+ D 003</display-name>
-    <display-name>CA TSN+ D 003: 05:30 TSN Raptors in 30: Raptors vs Grizzlies A 12-24</display-name>
+    <display-name>CA TSN+ D 003:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.004">
@@ -12887,237 +12887,237 @@
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.005">
     <display-name>CA TSN+ D 005</display-name>
-    <display-name>CA TSN+ D 005: 06:00 TSN Raptors in 30: Raptors vs Grizzlies B 12-24</display-name>
+    <display-name>CA TSN+ D 005:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.006">
     <display-name>CA TSN+ D 006</display-name>
-    <display-name>CA TSN+ D 006: 06:30 TSN Raptors in 30: Raptors vs Grizzlies C 12-24</display-name>
+    <display-name>CA TSN+ D 006:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.007">
     <display-name>CA TSN+ D 007</display-name>
-    <display-name>CA TSN+ D 007: 07:00 SPORTSCENTRE C 12-24</display-name>
+    <display-name>CA TSN+ D 007:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.008">
     <display-name>CA TSN+ D 008</display-name>
-    <display-name>CA TSN+ D 008: 07:00 TSN Raptors in 30: Raptors vs Grizzlies D 12-24</display-name>
+    <display-name>CA TSN+ D 008:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.009">
     <display-name>CA TSN+ D 009</display-name>
-    <display-name>CA TSN+ D 009: 07:30 TSN Raptors in 30: Raptors vs Grizzlies E 12-24</display-name>
+    <display-name>CA TSN+ D 009:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.010">
     <display-name>CA TSN+ D 010</display-name>
-    <display-name>CA TSN+ D 010: 08:00 SPORTSCENTRE D 12-24</display-name>
+    <display-name>CA TSN+ D 010:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.011">
     <display-name>CA TSN+ D 011</display-name>
-    <display-name>CA TSN+ D 011: 08:00 TSN Raptors in 30: Raptors vs Grizzlies F 12-24</display-name>
+    <display-name>CA TSN+ D 011:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.012">
     <display-name>CA TSN+ D 012</display-name>
-    <display-name>CA TSN+ D 012: 08:30 TSN Raptors in 30: Raptors vs Grizzlies G 12-24</display-name>
+    <display-name>CA TSN+ D 012:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.013">
     <display-name>CA TSN+ D 013</display-name>
-    <display-name>CA TSN+ D 013: 09:00 SPORTSCENTRE E 12-24</display-name>
+    <display-name>CA TSN+ D 013:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.014">
     <display-name>CA TSN+ D 014</display-name>
-    <display-name>CA TSN+ D 014: 09:00 TSN Raptors in 30: Raptors vs Grizzlies H 12-24</display-name>
+    <display-name>CA TSN+ D 014:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.015">
     <display-name>CA TSN+ D 015</display-name>
-    <display-name>CA TSN+ D 015: 09:30 TSN Raptors in 30: Raptors vs Grizzlies I 12-24</display-name>
+    <display-name>CA TSN+ D 015:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.016">
     <display-name>CA TSN+ D 016</display-name>
-    <display-name>CA TSN+ D 016: 10:00 SPORTSCENTRE F 12-24</display-name>
+    <display-name>CA TSN+ D 016:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.017">
     <display-name>CA TSN+ D 017</display-name>
-    <display-name>CA TSN+ D 017: 10:00 TSN Raptors in 30: Raptors vs Grizzlies J 12-24</display-name>
+    <display-name>CA TSN+ D 017:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.018">
     <display-name>CA TSN+ D 018</display-name>
-    <display-name>CA TSN+ D 018: 10:30 TSN Raptors in 30: Raptors vs Grizzlies K 12-24</display-name>
+    <display-name>CA TSN+ D 018:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.019">
     <display-name>CA TSN+ D 019</display-name>
-    <display-name>CA TSN+ D 019: 11:00 SPORTSCENTRE G 12-24</display-name>
+    <display-name>CA TSN+ D 019:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.020">
     <display-name>CA TSN+ D 020</display-name>
-    <display-name>CA TSN+ D 020: 11:00 TSN Raptors in 30: Raptors vs Grizzlies L 12-24</display-name>
+    <display-name>CA TSN+ D 020:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.021">
     <display-name>CA TSN+ D 021</display-name>
-    <display-name>CA TSN+ D 021: 11:30 Tangerine Raptors Basketball: Raptors vs Grizzlies B 12-24</display-name>
+    <display-name>CA TSN+ D 021:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.022">
     <display-name>CA TSN+ D 022</display-name>
-    <display-name>CA TSN+ D 022: 12:00 STIHL Timbersports: World Championship vs Men&#x27;s Individual 12-24</display-name>
+    <display-name>CA TSN+ D 022:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.023">
     <display-name>CA TSN+ D 023</display-name>
-    <display-name>CA TSN+ D 023: 12:00 First Take A 12-24</display-name>
+    <display-name>CA TSN+ D 023:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.024">
     <display-name>CA TSN+ D 024</display-name>
-    <display-name>CA TSN+ D 024: 12:00 SC: CFL Plays of the Year 12-24</display-name>
+    <display-name>CA TSN+ D 024:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.025">
     <display-name>CA TSN+ D 025</display-name>
-    <display-name>CA TSN+ D 025: 12:00 SPORTSCENTRE H 12-24</display-name>
+    <display-name>CA TSN+ D 025:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.026">
     <display-name>CA TSN+ D 026</display-name>
-    <display-name>CA TSN+ D 026: 12:30 SC: November Plays of the Month A 12-24</display-name>
+    <display-name>CA TSN+ D 026:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.027">
     <display-name>CA TSN+ D 027</display-name>
-    <display-name>CA TSN+ D 027: 12:30 SC: CFL Games of the Year 12-24</display-name>
+    <display-name>CA TSN+ D 027:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.028">
     <display-name>CA TSN+ D 028</display-name>
-    <display-name>CA TSN+ D 028: 13:00 Motorcycle Experience 12-24</display-name>
+    <display-name>CA TSN+ D 028:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.029">
     <display-name>CA TSN+ D 029</display-name>
-    <display-name>CA TSN+ D 029: 13:00 Film Never Lies with Luke Willson A 12-24</display-name>
+    <display-name>CA TSN+ D 029:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.030">
     <display-name>CA TSN+ D 030</display-name>
-    <display-name>CA TSN+ D 030: 13:30 Canadian Superbike Championship: Pro Supersport Race 4 of 8 12-24</display-name>
+    <display-name>CA TSN+ D 030:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.031">
     <display-name>CA TSN+ D 031</display-name>
-    <display-name>CA TSN+ D 031: 13:30 NFL GameDay: Week 15 A 12-24</display-name>
+    <display-name>CA TSN+ D 031:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.032">
     <display-name>CA TSN+ D 032</display-name>
-    <display-name>CA TSN+ D 032: 14:00 Golf Talk Canada vs Year in Review A 12-24</display-name>
+    <display-name>CA TSN+ D 032:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.033">
     <display-name>CA TSN+ D 033</display-name>
-    <display-name>CA TSN+ D 033: 14:00 CFL Playoffs in 30: Grey Cup A 12-24</display-name>
+    <display-name>CA TSN+ D 033:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.034">
     <display-name>CA TSN+ D 034</display-name>
-    <display-name>CA TSN+ D 034: 14:00 Big Day with Peter Schrager 12-24</display-name>
+    <display-name>CA TSN+ D 034:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.035">
     <display-name>CA TSN+ D 035</display-name>
-    <display-name>CA TSN+ D 035: 14:30 SC: Top Moments of the FIFA World Cup 12-24</display-name>
+    <display-name>CA TSN+ D 035:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.036">
     <display-name>CA TSN+ D 036</display-name>
-    <display-name>CA TSN+ D 036: 14:30 NCAA Football: New Mexico Bowl vs Wyoming vs Tulane 12-24</display-name>
+    <display-name>CA TSN+ D 036:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.037">
     <display-name>CA TSN+ D 037</display-name>
-    <display-name>CA TSN+ D 037: 15:00 NBA Today: Christmas Special 12-24</display-name>
+    <display-name>CA TSN+ D 037:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.038">
     <display-name>CA TSN+ D 038</display-name>
-    <display-name>CA TSN+ D 038: 15:00 IIHF World Junior Preview Show A 12-24</display-name>
+    <display-name>CA TSN+ D 038:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.039">
     <display-name>CA TSN+ D 039</display-name>
-    <display-name>CA TSN+ D 039: 16:00 OverDrive 12-24</display-name>
+    <display-name>CA TSN+ D 039:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.040">
     <display-name>CA TSN+ D 040</display-name>
-    <display-name>CA TSN+ D 040: 18:00 SPORTSCENTRE I 12-24</display-name>
+    <display-name>CA TSN+ D 040:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.041">
     <display-name>CA TSN+ D 041</display-name>
-    <display-name>CA TSN+ D 041: 18:00 Film Never Lies with Luke Willson B 12-24</display-name>
+    <display-name>CA TSN+ D 041:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.042">
     <display-name>CA TSN+ D 042</display-name>
-    <display-name>CA TSN+ D 042: 18:30 NFL GameDay: Week 15 B 12-24</display-name>
+    <display-name>CA TSN+ D 042:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.043">
     <display-name>CA TSN+ D 043</display-name>
-    <display-name>CA TSN+ D 043: 19:00 TNF Tonight A 12-24</display-name>
+    <display-name>CA TSN+ D 043:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.044">
     <display-name>CA TSN+ D 044</display-name>
-    <display-name>CA TSN+ D 044: 19:00 IIHF World Junior Preview Show B 12-24</display-name>
+    <display-name>CA TSN+ D 044:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.045">
     <display-name>CA TSN+ D 045</display-name>
-    <display-name>CA TSN+ D 045: 19:00 NCAA Football: Hawai&#x27;i Bowl vs San Diego State vs UNLV 12-24</display-name>
+    <display-name>CA TSN+ D 045:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.046">
     <display-name>CA TSN+ D 046</display-name>
-    <display-name>CA TSN+ D 046: 20:00 TNF Tonight B 12-24</display-name>
+    <display-name>CA TSN+ D 046:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.047">
     <display-name>CA TSN+ D 047</display-name>
-    <display-name>CA TSN+ D 047: 20:15 NFL Thursday Night Football: Texans vs Eagles 12-24</display-name>
+    <display-name>CA TSN+ D 047:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.048">
     <display-name>CA TSN+ D 048</display-name>
-    <display-name>CA TSN+ D 048: 22:30 SC: Top Plays of the Year A 12-24</display-name>
+    <display-name>CA TSN+ D 048:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.049">
     <display-name>CA TSN+ D 049</display-name>
-    <display-name>CA TSN+ D 049: 23:00 SC: Top Games of the Year A 12-24</display-name>
+    <display-name>CA TSN+ D 049:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.050">
     <display-name>CA TSN+ D 050</display-name>
-    <display-name>CA TSN+ D 050: 23:30 IIHF World Junior Preview Show C 12-24</display-name>
+    <display-name>CA TSN+ D 050:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.051">
     <display-name>CA TSN+ D 051</display-name>
-    <display-name>CA TSN+ D 051: 23:30 Why We Love Sports A 12-24</display-name>
+    <display-name>CA TSN+ D 051:</display-name>
     <display-name>CA TSN+</display-name>
   </channel>
   <channel id="custom.CA.TSN.CA.TSN.D.052">
@@ -14733,46 +14733,6 @@
     <category>Sports</category>
     <desc>Zulip #stan-sport • AU STAN</desc>
   </programme>
-  <programme start="20261224190000 -0500" stop="20261224230000 -0500" channel="custom.CA.SPORTSNET.SN.01">
-    <title>1:00 PM Plays of the Year - Countdown</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224193000 -0500" stop="20261224233000 -0500" channel="custom.CA.SPORTSNET.SN.02">
-    <title>1:30 PM Misplays of the Year - Countdown</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261225000000 -0500" channel="custom.CA.SPORTSNET.SN.03">
-    <title>2:00 PM NHL&#x27;s Best of 2026</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261225000000 -0500" channel="custom.CA.SPORTSNET.SN.04">
-    <title>2:00 PM TNA iMPACT!</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224190000 -0500" stop="20261224230000 -0500" channel="custom.CA.SPORTSNET.SN.B.001">
-    <title>1:00 PM Plays of the Year - Countdown</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224193000 -0500" stop="20261224233000 -0500" channel="custom.CA.SPORTSNET.SN.B.002">
-    <title>1:30 PM Misplays of the Year - Countdown</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261225000000 -0500" channel="custom.CA.SPORTSNET.SN.B.003">
-    <title>2:00 PM NHL`s Best of 2026</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261225000000 -0500" channel="custom.CA.SPORTSNET.SN.B.004">
-    <title>2:00 PM TNA iMPACT!</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
   <programme start="20261225200000 -0500" stop="20261226000000 -0500" channel="custom.CA.SPORTSNET.SN.B.005">
     <title>2:00 PM Oklahoma City vs Minnesota</title>
     <category>Sports</category>
@@ -14875,26 +14835,6 @@
   </programme>
   <programme start="20261227095000 -0500" stop="20261227135000 -0500" channel="custom.CA.SPORTSNET.SN.B.025">
     <title>3:50 AM Edinburgh vs Glasgow Warriors</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224190000 -0500" stop="20261224230000 -0500" channel="custom.CA.SPORTSNET.SN.C.01">
-    <title>1:00 PM Plays of the Year - Countdown</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224193000 -0500" stop="20261224233000 -0500" channel="custom.CA.SPORTSNET.SN.C.02">
-    <title>1:30 PM Misplays of the Year - Countdown</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261225000000 -0500" channel="custom.CA.SPORTSNET.SN.C.03">
-    <title>2:00 PM NHL`s Best of 2026</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA SPORTSNET+</desc>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261225000000 -0500" channel="custom.CA.SPORTSNET.SN.C.04">
-    <title>2:00 PM TNA iMPACT!</title>
     <category>Sports</category>
     <desc>Vortex M3U • CA SPORTSNET+</desc>
   </programme>
@@ -15313,256 +15253,6 @@
     <category>Sports</category>
     <desc>Vortex M3U • CA TSN+</desc>
   </programme>
-  <programme start="20261224030000 -0500" stop="20261224070000 -0500" channel="custom.CA.TSN.CA.TSN.D.001">
-    <title>9:00 PM Tangerine Raptors Basketball: Raptors vs Grizzlies A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224050000 -0500" stop="20261224090000 -0500" channel="custom.CA.TSN.CA.TSN.D.002">
-    <title>11:00 PM SPORTSCENTRE A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224053000 -0500" stop="20261224093000 -0500" channel="custom.CA.TSN.CA.TSN.D.003">
-    <title>11:30 PM TSN Raptors in 30: Raptors vs Grizzlies A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224060000 -0500" stop="20261224100000 -0500" channel="custom.CA.TSN.CA.TSN.D.005">
-    <title>12:00 AM TSN Raptors in 30: Raptors vs Grizzlies B</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224063000 -0500" stop="20261224103000 -0500" channel="custom.CA.TSN.CA.TSN.D.006">
-    <title>12:30 AM TSN Raptors in 30: Raptors vs Grizzlies C</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224070000 -0500" stop="20261224110000 -0500" channel="custom.CA.TSN.CA.TSN.D.007">
-    <title>1:00 AM SPORTSCENTRE C</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224070000 -0500" stop="20261224110000 -0500" channel="custom.CA.TSN.CA.TSN.D.008">
-    <title>1:00 AM TSN Raptors in 30: Raptors vs Grizzlies D</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224073000 -0500" stop="20261224113000 -0500" channel="custom.CA.TSN.CA.TSN.D.009">
-    <title>1:30 AM TSN Raptors in 30: Raptors vs Grizzlies E</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224080000 -0500" stop="20261224120000 -0500" channel="custom.CA.TSN.CA.TSN.D.010">
-    <title>2:00 AM SPORTSCENTRE D</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224080000 -0500" stop="20261224120000 -0500" channel="custom.CA.TSN.CA.TSN.D.011">
-    <title>2:00 AM TSN Raptors in 30: Raptors vs Grizzlies F</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224083000 -0500" stop="20261224123000 -0500" channel="custom.CA.TSN.CA.TSN.D.012">
-    <title>2:30 AM TSN Raptors in 30: Raptors vs Grizzlies G</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224090000 -0500" stop="20261224130000 -0500" channel="custom.CA.TSN.CA.TSN.D.013">
-    <title>3:00 AM SPORTSCENTRE E</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224090000 -0500" stop="20261224130000 -0500" channel="custom.CA.TSN.CA.TSN.D.014">
-    <title>3:00 AM TSN Raptors in 30: Raptors vs Grizzlies H</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224093000 -0500" stop="20261224133000 -0500" channel="custom.CA.TSN.CA.TSN.D.015">
-    <title>3:30 AM TSN Raptors in 30: Raptors vs Grizzlies I</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224100000 -0500" stop="20261224140000 -0500" channel="custom.CA.TSN.CA.TSN.D.016">
-    <title>4:00 AM SPORTSCENTRE F</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224100000 -0500" stop="20261224140000 -0500" channel="custom.CA.TSN.CA.TSN.D.017">
-    <title>4:00 AM TSN Raptors in 30: Raptors vs Grizzlies J</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224103000 -0500" stop="20261224143000 -0500" channel="custom.CA.TSN.CA.TSN.D.018">
-    <title>4:30 AM TSN Raptors in 30: Raptors vs Grizzlies K</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224110000 -0500" stop="20261224150000 -0500" channel="custom.CA.TSN.CA.TSN.D.019">
-    <title>5:00 AM SPORTSCENTRE G</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224110000 -0500" stop="20261224150000 -0500" channel="custom.CA.TSN.CA.TSN.D.020">
-    <title>5:00 AM TSN Raptors in 30: Raptors vs Grizzlies L</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224113000 -0500" stop="20261224153000 -0500" channel="custom.CA.TSN.CA.TSN.D.021">
-    <title>5:30 AM Tangerine Raptors Basketball: Raptors vs Grizzlies B</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261224160000 -0500" channel="custom.CA.TSN.CA.TSN.D.022">
-    <title>6:00 AM STIHL Timbersports: World Championship vs Men&#x27;s Individual</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261224160000 -0500" channel="custom.CA.TSN.CA.TSN.D.023">
-    <title>6:00 AM First Take A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261224160000 -0500" channel="custom.CA.TSN.CA.TSN.D.024">
-    <title>6:00 AM SC: CFL Plays of the Year</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261224160000 -0500" channel="custom.CA.TSN.CA.TSN.D.025">
-    <title>6:00 AM SPORTSCENTRE H</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224123000 -0500" stop="20261224163000 -0500" channel="custom.CA.TSN.CA.TSN.D.026">
-    <title>6:30 AM SC: November Plays of the Month A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224123000 -0500" stop="20261224163000 -0500" channel="custom.CA.TSN.CA.TSN.D.027">
-    <title>6:30 AM SC: CFL Games of the Year</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224130000 -0500" stop="20261224170000 -0500" channel="custom.CA.TSN.CA.TSN.D.028">
-    <title>7:00 AM Motorcycle Experience</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224130000 -0500" stop="20261224170000 -0500" channel="custom.CA.TSN.CA.TSN.D.029">
-    <title>7:00 AM Film Never Lies with Luke Willson A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224133000 -0500" stop="20261224173000 -0500" channel="custom.CA.TSN.CA.TSN.D.030">
-    <title>7:30 AM Canadian Superbike Championship: Pro Supersport Race 4 of 8</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224133000 -0500" stop="20261224173000 -0500" channel="custom.CA.TSN.CA.TSN.D.031">
-    <title>7:30 AM NFL GameDay: Week 15 A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224140000 -0500" stop="20261224180000 -0500" channel="custom.CA.TSN.CA.TSN.D.032">
-    <title>8:00 AM Golf Talk Canada vs Year in Review A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224140000 -0500" stop="20261224180000 -0500" channel="custom.CA.TSN.CA.TSN.D.033">
-    <title>8:00 AM CFL Playoffs in 30: Grey Cup A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224140000 -0500" stop="20261224180000 -0500" channel="custom.CA.TSN.CA.TSN.D.034">
-    <title>8:00 AM Big Day with Peter Schrager</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224143000 -0500" stop="20261224183000 -0500" channel="custom.CA.TSN.CA.TSN.D.035">
-    <title>8:30 AM SC: Top Moments of the FIFA World Cup</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224143000 -0500" stop="20261224183000 -0500" channel="custom.CA.TSN.CA.TSN.D.036">
-    <title>8:30 AM NCAA Football: New Mexico Bowl vs Wyoming vs Tulane</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224150000 -0500" stop="20261224190000 -0500" channel="custom.CA.TSN.CA.TSN.D.037">
-    <title>9:00 AM NBA Today: Christmas Special</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224150000 -0500" stop="20261224190000 -0500" channel="custom.CA.TSN.CA.TSN.D.038">
-    <title>9:00 AM IIHF World Junior Preview Show A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224160000 -0500" stop="20261224200000 -0500" channel="custom.CA.TSN.CA.TSN.D.039">
-    <title>10:00 AM OverDrive</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224180000 -0500" stop="20261224220000 -0500" channel="custom.CA.TSN.CA.TSN.D.040">
-    <title>12:00 PM SPORTSCENTRE I</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224180000 -0500" stop="20261224220000 -0500" channel="custom.CA.TSN.CA.TSN.D.041">
-    <title>12:00 PM Film Never Lies with Luke Willson B</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224183000 -0500" stop="20261224223000 -0500" channel="custom.CA.TSN.CA.TSN.D.042">
-    <title>12:30 PM NFL GameDay: Week 15 B</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224190000 -0500" stop="20261224230000 -0500" channel="custom.CA.TSN.CA.TSN.D.043">
-    <title>1:00 PM TNF Tonight A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224190000 -0500" stop="20261224230000 -0500" channel="custom.CA.TSN.CA.TSN.D.044">
-    <title>1:00 PM IIHF World Junior Preview Show B</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224190000 -0500" stop="20261224230000 -0500" channel="custom.CA.TSN.CA.TSN.D.045">
-    <title>1:00 PM NCAA Football: Hawai&#x27;i Bowl vs San Diego State vs UNLV</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224200000 -0500" stop="20261225000000 -0500" channel="custom.CA.TSN.CA.TSN.D.046">
-    <title>2:00 PM TNF Tonight B</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224201500 -0500" stop="20261225001500 -0500" channel="custom.CA.TSN.CA.TSN.D.047">
-    <title>2:15 PM NFL Thursday Night Football: Texans vs Eagles</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224223000 -0500" stop="20261225023000 -0500" channel="custom.CA.TSN.CA.TSN.D.048">
-    <title>4:30 PM SC: Top Plays of the Year A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224230000 -0500" stop="20261225030000 -0500" channel="custom.CA.TSN.CA.TSN.D.049">
-    <title>5:00 PM SC: Top Games of the Year A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224233000 -0500" stop="20261225033000 -0500" channel="custom.CA.TSN.CA.TSN.D.050">
-    <title>5:30 PM IIHF World Junior Preview Show C</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
-  <programme start="20261224233000 -0500" stop="20261225033000 -0500" channel="custom.CA.TSN.CA.TSN.D.051">
-    <title>5:30 PM Why We Love Sports A</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • CA TSN+</desc>
-  </programme>
   <programme start="20261225003000 -0500" stop="20261225043000 -0500" channel="custom.CA.TSN.CA.TSN.D.052">
     <title>6:30 PM SC: Top Plays of the Year B</title>
     <category>Sports</category>
@@ -15858,46 +15548,6 @@
     <category>Sports</category>
     <desc>Zulip #pay-per-view2 • PAY PER VIEW 2</desc>
   </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.01">
-    <title>6:00 AM &lt;t:1798115400:t&gt; (07:30 ET) Paul vs Doumbe</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.01">
-    <title>6:00 AM &lt;t:1798115400:t&gt; (07:30 ET) Paul vs Doumbe</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
-    <title>6:00 AM &lt;t:1798117200:t&gt; (08:00 ET) Jake Paul vs Doumbe: Prelims and Main</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.002">
-    <title>6:00 AM &lt;t:1798156800:t&gt; (19:00 ET) Jake Paul vs Doumbe vs FHD</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.003">
-    <title>6:00 AM &lt;t:1798156800:t&gt; (19:00 ET) Jake Paul vs Doumbe vs HD</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.004">
-    <title>6:00 AM &lt;t:1798156800:t&gt; (19:00 ET) Jake Paul vs Doumbe vs SD</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.005">
-    <title>6:00 AM &lt;t:1798138800:t&gt; (14:00 ET) Jake Paul vs Doumbe</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.006">
-    <title>6:00 AM &lt;t:1798138800:t&gt; (14:00 ET) Jake Paul vs Doumbe</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
   <programme start="20261224120000 -0500" stop="20261225000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.01">
     <title>6:00 AM &lt;t:1798117200:t&gt; (08:00 ET) PRELIMS Paul vs Doumbe</title>
     <category>Sports</category>
@@ -15967,81 +15617,6 @@
     <title>12:50 AM Silvaplana | Half Pipe</title>
     <category>Sports</category>
     <desc>Zulip #discovery-plus • UK DISCOVERY+</desc>
-  </programme>
-  <programme start="20261224110000 -0500" stop="20261224150000 -0500" channel="custom.US.ESPN.ESPN.001">
-    <title>5:00 AM ESPN FC</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224180000 -0500" stop="20261224220000 -0500" channel="custom.US.ESPN.ESPN.002">
-    <title>12:00 PM Isleta New Mexico Bowl Trophy Presentation</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224223000 -0500" stop="20261225023000 -0500" channel="custom.US.ESPN.ESPN.003">
-    <title>4:30 PM Sheraton Hawai&#x27;i Bowl Trophy Presentation</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224080000 -0500" stop="20261224120000 -0500" channel="custom.US.ESPN.ESPN.B.001">
-    <title>2:00 AM Football: Good Morning Football</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224110000 -0500" stop="20261224150000 -0500" channel="custom.US.ESPN.ESPN.B.002">
-    <title>5:00 AM ESPN FC</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224120000 -0500" stop="20261224160000 -0500" channel="custom.US.ESPN.ESPN.B.003">
-    <title>6:00 AM Football: Total Access</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224130000 -0500" stop="20261224170000 -0500" channel="custom.US.ESPN.ESPN.B.004">
-    <title>7:00 AM Basketball: NBA Today: Christmas Special</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224143000 -0500" stop="20261224183000 -0500" channel="custom.US.ESPN.ESPN.B.005">
-    <title>8:30 AM Football: Wyoming vs Tulane</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224143000 -0500" stop="20261224183000 -0500" channel="custom.US.ESPN.ESPN.B.006">
-    <title>8:30 AM Football: Wyoming vs Tulane (ESP)</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224170000 -0500" stop="20261224210000 -0500" channel="custom.US.ESPN.ESPN.B.007">
-    <title>11:00 AM Football: NFL Fantasy Live</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224180000 -0500" stop="20261224220000 -0500" channel="custom.US.ESPN.ESPN.B.008">
-    <title>12:00 PM Football: NFL Gameday Kickoff</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224180000 -0500" stop="20261224220000 -0500" channel="custom.US.ESPN.ESPN.B.009">
-    <title>12:00 PM NCAA Football: Isleta New Mexico Bowl Trophy</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224190000 -0500" stop="20261224230000 -0500" channel="custom.US.ESPN.ESPN.B.010">
-    <title>1:00 PM Football: San Diego St vs UNLV</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224223000 -0500" stop="20261225023000 -0500" channel="custom.US.ESPN.ESPN.B.011">
-    <title>4:30 PM NCAA Football: Sheraton Hawai`i Bowl Trophy</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
-  </programme>
-  <programme start="20261224233000 -0500" stop="20261225033000 -0500" channel="custom.US.ESPN.ESPN.B.012">
-    <title>5:30 PM Football: NFL Gameday Final</title>
-    <category>Sports</category>
-    <desc>Vortex M3U • US ESPN+</desc>
   </programme>
   <programme start="20261225003000 -0500" stop="20261225043000 -0500" channel="custom.US.ESPN.ESPN.B.013">
     <title>6:30 PM Football: NFL Football: 2026 Week 15 Houston Texans vs Kansas City Chiefs</title>
