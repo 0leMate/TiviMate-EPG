@@ -112,213 +112,189 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798282800:t> (06:00 ET) CBS Sports HQ: Scoreboard Final",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) Stoke City vs Wrexham",
+          "slot": "PARAMOUNT B 003",
+          "slot_norm": "PARAMOUNT B 3",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798282800:t> (06:00 ET) CBS Sports HQ: Scoreboard Final"
+          "title": "<t:1798295400:t> (09:30 ET) Stoke City vs Wrexham"
         },
         {
-          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) English Football League: Bolton Wanderers vs Burnley",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) Blackburn Rovers vs Birmingham City",
+          "slot": "PARAMOUNT B 004",
+          "slot_norm": "PARAMOUNT B 4",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798287600:t> (07:20 ET) English Football League: Bolton Wanderers vs Burnley"
+          "title": "<t:1798295400:t> (09:30 ET) Blackburn Rovers vs Birmingham City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) West Ham United vs Norwich City",
+          "slot": "PARAMOUNT B 005",
+          "slot_norm": "PARAMOUNT B 5",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) West Ham United vs Norwich City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) Peterborough United vs Wycombe Wanderers",
+          "slot": "PARAMOUNT B 006",
+          "slot_norm": "PARAMOUNT B 6",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) Peterborough United vs Wycombe Wanderers"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) Wolves vs Swansea City",
+          "slot": "PARAMOUNT B 007",
+          "slot_norm": "PARAMOUNT B 7",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) Wolves vs Swansea City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) Salford City vs Grimsby Town",
+          "slot": "PARAMOUNT B 008",
+          "slot_norm": "PARAMOUNT B 8",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) Salford City vs Grimsby Town"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) Charlton Athletic vs Southampton",
+          "slot": "PARAMOUNT B 009",
+          "slot_norm": "PARAMOUNT B 9",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) Charlton Athletic vs Southampton"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) The Golazo Show",
+          "slot": "PARAMOUNT B 010",
+          "slot_norm": "PARAMOUNT B 10",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) The Golazo Show"
+        },
+        {
+          "display_title": "6:00 AM <t:1798306800:t> (12:40 ET) Kilmarnock vs Rangers",
+          "slot": "PARAMOUNT B 011",
+          "slot_norm": "PARAMOUNT B 11",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798306800:t> (12:40 ET) Kilmarnock vs Rangers"
         },
         {
           "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) English Football League: Sheffield United vs Middlesbrough",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
           "title": "<t:1798287600:t> (07:20 ET) English Football League: Sheffield United vs Middlesbrough"
         },
         {
+          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) English Football League: Bolton Wanderers vs Burnley",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798287600:t> (07:20 ET) English Football League: Bolton Wanderers vs Burnley"
+        },
+        {
           "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Stoke City vs Wrexham",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
+          "slot": "PARAMOUNT C 03",
+          "slot_norm": "PARAMOUNT C 3",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
           "title": "<t:1798295400:t> (09:30 ET) English Football League: Stoke City vs Wrexham"
         },
         {
-          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: The Golazo Show",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798295400:t> (09:30 ET) English Football League: The Golazo Show"
-        },
-        {
-          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Charlton Athletic vs Southampton",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798295400:t> (09:30 ET) English Football League: Charlton Athletic vs Southampton"
-        },
-        {
-          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Salford City vs Grimsby Town",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798295400:t> (09:30 ET) English Football League: Salford City vs Grimsby Town"
-        },
-        {
-          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Wolves vs Swansea City",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798295400:t> (09:30 ET) English Football League: Wolves vs Swansea City"
-        },
-        {
-          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Peterborough United vs Wycombe Wanderers",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798295400:t> (09:30 ET) English Football League: Peterborough United vs Wycombe Wanderers"
-        },
-        {
-          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: West Ham United vs Norwich City",
-          "slot": "PARAMOUNT 010",
-          "slot_norm": "PARAMOUNT 10",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798295400:t> (09:30 ET) English Football League: West Ham United vs Norwich City"
-        },
-        {
           "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Blackburn Rovers vs Birmingham City",
-          "slot": "PARAMOUNT 011",
-          "slot_norm": "PARAMOUNT 11",
+          "slot": "PARAMOUNT C 04",
+          "slot_norm": "PARAMOUNT C 4",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
           "title": "<t:1798295400:t> (09:30 ET) English Football League: Blackburn Rovers vs Birmingham City"
         },
         {
-          "display_title": "6:00 AM <t:1798297200:t> (10:00 ET) CBS Sports HQ: Cover 3",
-          "slot": "PARAMOUNT 012",
-          "slot_norm": "PARAMOUNT 12",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: West Ham United vs Norwich City",
+          "slot": "PARAMOUNT C 05",
+          "slot_norm": "PARAMOUNT C 5",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798297200:t> (10:00 ET) CBS Sports HQ: Cover 3"
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: West Ham United vs Norwich City"
         },
         {
-          "display_title": "6:00 AM <t:1798300800:t> (11:00 ET) CBS Sports HQ: College Football Pregame",
-          "slot": "PARAMOUNT 013",
-          "slot_norm": "PARAMOUNT 13",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Peterborough United vs Wycombe Wanderers",
+          "slot": "PARAMOUNT C 06",
+          "slot_norm": "PARAMOUNT C 6",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798300800:t> (11:00 ET) CBS Sports HQ: College Football Pregame"
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Peterborough United vs Wycombe Wanderers"
         },
         {
-          "display_title": "6:00 AM <t:1798304400:t> (12:00 ET) CBS Sports HQ: HQ Gameday Scoreboard",
-          "slot": "PARAMOUNT 014",
-          "slot_norm": "PARAMOUNT 14",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Wolves vs Swansea City",
+          "slot": "PARAMOUNT C 07",
+          "slot_norm": "PARAMOUNT C 7",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798304400:t> (12:00 ET) CBS Sports HQ: HQ Gameday Scoreboard"
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Wolves vs Swansea City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Salford City vs Grimsby Town",
+          "slot": "PARAMOUNT C 08",
+          "slot_norm": "PARAMOUNT C 8",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Salford City vs Grimsby Town"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Charlton Athletic vs Southampton",
+          "slot": "PARAMOUNT C 09",
+          "slot_norm": "PARAMOUNT C 9",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Charlton Athletic vs Southampton"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: The Golazo Show",
+          "slot": "PARAMOUNT C 10",
+          "slot_norm": "PARAMOUNT C 10",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: The Golazo Show"
         },
         {
           "display_title": "6:00 AM <t:1798306800:t> (12:40 ET) Scottish Professional Football League: Kilmarnock vs Rangers",
-          "slot": "PARAMOUNT 015",
-          "slot_norm": "PARAMOUNT 15",
+          "slot": "PARAMOUNT C 11",
+          "slot_norm": "PARAMOUNT C 11",
           "start": "2026-12-26T12:00:00-05:00",
           "stop": "2026-12-27T00:00:00-05:00",
           "title": "<t:1798306800:t> (12:40 ET) Scottish Professional Football League: Kilmarnock vs Rangers"
-        },
-        {
-          "display_title": "6:00 AM <t:1798311600:t> (14:00 ET) CBS Sports HQ: College Football Today+",
-          "slot": "PARAMOUNT 016",
-          "slot_norm": "PARAMOUNT 16",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798311600:t> (14:00 ET) CBS Sports HQ: College Football Today+"
-        },
-        {
-          "display_title": "6:00 AM <t:1798313400:t> (14:30 ET) CBS Sports HQ: Gameday Pregame",
-          "slot": "PARAMOUNT 017",
-          "slot_norm": "PARAMOUNT 17",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798313400:t> (14:30 ET) CBS Sports HQ: Gameday Pregame"
-        },
-        {
-          "display_title": "6:00 AM <t:1798327800:t> (18:30 ET) CBS Sports HQ: College Football Postgame",
-          "slot": "PARAMOUNT 018",
-          "slot_norm": "PARAMOUNT 18",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798327800:t> (18:30 ET) CBS Sports HQ: College Football Postgame"
-        },
-        {
-          "display_title": "6:00 AM <t:1798333200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 019",
-          "slot_norm": "PARAMOUNT 19",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798333200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
-        },
-        {
-          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) Sheffield United vs Middlesbrough",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798287600:t> (07:20 ET) Sheffield United vs Middlesbrough"
-        },
-        {
-          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) Bolton Wanderers vs Burnley",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798287600:t> (07:20 ET) Bolton Wanderers vs Burnley"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 655229234,
-      "message_timestamp": 1798273843,
+      "message_id": 655237535,
+      "message_timestamp": 1798277447,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-26T08:52:14.220865+00:00"
+      "updated_at": "2026-12-26T16:30:39.693129+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798117200:t> (08:00 ET) PRELIMS Paul vs Doumbe",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-24T12:00:00-05:00",
-          "stop": "2026-12-25T00:00:00-05:00",
-          "title": "<t:1798117200:t> (08:00 ET) PRELIMS Paul vs Doumbe"
-        },
-        {
-          "display_title": "6:00 AM <t:1798138800:t> (14:00 ET) Paul vs Doumbe",
-          "slot": "PPV D 02",
-          "slot_norm": "PPV D 2",
-          "start": "2026-12-24T12:00:00-05:00",
-          "stop": "2026-12-25T00:00:00-05:00",
-          "title": "<t:1798138800:t> (14:00 ET) Paul vs Doumbe"
-        },
-        {
-          "display_title": "6:00 AM <t:1798138800:t> (14:00 ET) LBW Paul vs Doumbe",
-          "slot": "PPV D 03",
-          "slot_norm": "PPV D 3",
-          "start": "2026-12-24T12:00:00-05:00",
-          "stop": "2026-12-25T00:00:00-05:00",
-          "title": "<t:1798138800:t> (14:00 ET) LBW Paul vs Doumbe"
+          "display_title": "6:00 AM <t:1798287000:t> (07:10 ET) RWS 81st Anniversary: Superfight Night",
+          "slot": "PPV C 001",
+          "slot_norm": "PPV C 1",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798287000:t> (07:10 ET) RWS 81st Anniversary: Superfight Night"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 654836155,
-      "message_timestamp": 1798156852,
+      "message_id": 655246329,
+      "message_timestamp": 1798281041,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-25T06:35:04.058146+00:00"
+      "updated_at": "2026-12-26T16:30:39.766768+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -454,93 +430,309 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1797967800:t> (19:30 UTC) Mansfield vs Leyton Orient",
-          "slot": "SKY SPORTS+ B 01",
-          "slot_norm": "SKY SPORTS+ B 1",
-          "start": "2026-12-22T12:00:00+00:00",
-          "stop": "2026-12-23T00:00:00+00:00",
-          "title": "<t:1797967800:t> (19:30 UTC) Mansfield vs Leyton Orient"
+          "display_title": "1:00 AM <t:1798286100:t> (11:55 UTC) Bolton vs Burnley",
+          "slot": "SKY SPORTS+ B 06",
+          "slot_norm": "SKY SPORTS+ B 6",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798286100:t> (11:55 UTC) Bolton vs Burnley"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296000:t> (14:40 UTC) Wolves vs Swansea",
+          "slot": "SKY SPORTS+ B 07",
+          "slot_norm": "SKY SPORTS+ B 7",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296000:t> (14:40 UTC) Wolves vs Swansea"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Barnet vs Colchester",
+          "slot": "SKY SPORTS+ B 08",
+          "slot_norm": "SKY SPORTS+ B 8",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Barnet vs Colchester"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Blackburn vs Birmingham",
+          "slot": "SKY SPORTS+ B 09",
+          "slot_norm": "SKY SPORTS+ B 9",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Blackburn vs Birmingham"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Bradford vs Stockport",
+          "slot": "SKY SPORTS+ B 10",
+          "slot_norm": "SKY SPORTS+ B 10",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Bradford vs Stockport"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Bristol R vs Walsall",
+          "slot": "SKY SPORTS+ B 11",
+          "slot_norm": "SKY SPORTS+ B 11",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Bristol R vs Walsall"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Burton vs Sheffield Wednesday",
+          "slot": "SKY SPORTS+ B 12",
+          "slot_norm": "SKY SPORTS+ B 12",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Burton vs Sheffield Wednesday"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Cardiff vs Millwall",
+          "slot": "SKY SPORTS+ B 13",
+          "slot_norm": "SKY SPORTS+ B 13",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Cardiff vs Millwall"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Charlton vs Southampton",
+          "slot": "SKY SPORTS+ B 14",
+          "slot_norm": "SKY SPORTS+ B 14",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Charlton vs Southampton"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Cheltenham vs Port Vale",
+          "slot": "SKY SPORTS+ B 15",
+          "slot_norm": "SKY SPORTS+ B 15",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Cheltenham vs Port Vale"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Chesterfield vs Northampton",
+          "slot": "SKY SPORTS+ B 16",
+          "slot_norm": "SKY SPORTS+ B 16",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Chesterfield vs Northampton"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Crawley vs Gillingham",
+          "slot": "SKY SPORTS+ B 17",
+          "slot_norm": "SKY SPORTS+ B 17",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Crawley vs Gillingham"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Doncaster vs Wigan",
+          "slot": "SKY SPORTS+ B 18",
+          "slot_norm": "SKY SPORTS+ B 18",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Doncaster vs Wigan"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Exeter vs Newport",
+          "slot": "SKY SPORTS+ B 19",
+          "slot_norm": "SKY SPORTS+ B 19",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Exeter vs Newport"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Fleetwood vs Crewe",
+          "slot": "SKY SPORTS+ B 20",
+          "slot_norm": "SKY SPORTS+ B 20",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Fleetwood vs Crewe"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Huddersfield vs Blackpool",
+          "slot": "SKY SPORTS+ B 21",
+          "slot_norm": "SKY SPORTS+ B 21",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Huddersfield vs Blackpool"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Leicester vs Wimbledon",
+          "slot": "SKY SPORTS+ B 22",
+          "slot_norm": "SKY SPORTS+ B 22",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Leicester vs Wimbledon"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Lincoln vs West Brom",
+          "slot": "SKY SPORTS+ B 23",
+          "slot_norm": "SKY SPORTS+ B 23",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Lincoln vs West Brom"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Luton vs Bromley",
+          "slot": "SKY SPORTS+ B 24",
+          "slot_norm": "SKY SPORTS+ B 24",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Luton vs Bromley"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Mansfield vs Barnsley",
+          "slot": "SKY SPORTS+ B 25",
+          "slot_norm": "SKY SPORTS+ B 25",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Mansfield vs Barnsley"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Mk Dons vs L Orient",
+          "slot": "SKY SPORTS+ B 26",
+          "slot_norm": "SKY SPORTS+ B 26",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Mk Dons vs L Orient"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Notts vs Cambridge U",
+          "slot": "SKY SPORTS+ B 27",
+          "slot_norm": "SKY SPORTS+ B 27",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Notts vs Cambridge U"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Oldham vs York",
+          "slot": "SKY SPORTS+ B 28",
+          "slot_norm": "SKY SPORTS+ B 28",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Oldham vs York"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Portsmouth vs Watford",
+          "slot": "SKY SPORTS+ B 29",
+          "slot_norm": "SKY SPORTS+ B 29",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Portsmouth vs Watford"
+        },
+        {
+          "display_title": "1:00 AM <t:1798296300:t> (14:45 UTC) Rotherham vs Rochdale",
+          "slot": "SKY SPORTS+ B 31",
+          "slot_norm": "SKY SPORTS+ B 31",
+          "start": "2026-12-26T12:00:00+00:00",
+          "stop": "2026-12-27T00:00:00+00:00",
+          "title": "<t:1798296300:t> (14:45 UTC) Rotherham vs Rochdale"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 653829762,
-      "message_timestamp": 1797933638,
+      "message_id": 655255523,
+      "message_timestamp": 1798284636,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-22T15:58:57.069778+00:00"
+      "updated_at": "2026-12-26T16:30:39.894482+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Tottenham Hotspur vs Bournemouth Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 006",
-          "slot_norm": "AU STAN B 6",
+          "display_title": "2:00 PM <t:1798347600:t> (16:00 AEDT) Afternoon Show: Day 2 • Sydney Hobart 2026",
+          "slot": "AU STAN B 016",
+          "slot_norm": "AU STAN B 16",
           "start": "2026-12-27T12:00:00+11:00",
           "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798296600:t> (01:50 AEDT) Tottenham Hotspur vs Bournemouth Premier League Matchweek 17 2026/2027"
+          "title": "<t:1798347600:t> (16:00 AEDT) Afternoon Show: Day 2 • Sydney Hobart 2026"
         },
         {
-          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Ipswich Town vs Brentford Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 007",
-          "slot_norm": "AU STAN B 7",
+          "display_title": "2:00 PM <t:1798369200:t> (22:00 AEDT) Line Honours Show • Sydney Hobart 2026",
+          "slot": "AU STAN B 017",
+          "slot_norm": "AU STAN B 17",
           "start": "2026-12-27T12:00:00+11:00",
           "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798296600:t> (01:50 AEDT) Ipswich Town vs Brentford Premier League Matchweek 17 2026/2027"
+          "title": "<t:1798369200:t> (22:00 AEDT) Line Honours Show • Sydney Hobart 2026"
         },
         {
-          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Fulham vs Brighton & Hove Albion Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 008",
-          "slot_norm": "AU STAN B 8",
+          "display_title": "2:00 PM <t:1798374600:t> (23:30 AEDT) Women\\`s Elite: Namur UCI Cyclocross World Cup 2026/27",
+          "slot": "AU STAN B 018",
+          "slot_norm": "AU STAN B 18",
           "start": "2026-12-27T12:00:00+11:00",
           "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798296600:t> (01:50 AEDT) Fulham vs Brighton & Hove Albion Premier League Matchweek 17 2026/2027"
+          "title": "<t:1798374600:t> (23:30 AEDT) Women\\`s Elite: Namur UCI Cyclocross World Cup 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Goal Rush: Spurs vs Bournemouth • 27 Dec Premier League 2026/2027",
-          "slot": "AU STAN B 009",
-          "slot_norm": "AU STAN B 9",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798296600:t> (01:50 AEDT) Goal Rush: Spurs vs Bournemouth • 27 Dec Premier League 2026/2027"
+          "display_title": "2:00 PM <t:1798376400:t> (00:00 AEDT) Coventry City vs Chelsea Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 019",
+          "slot_norm": "AU STAN B 19",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798376400:t> (00:00 AEDT) Coventry City vs Chelsea Premier League Matchweek 17 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1798297200:t> (02:00 AEDT) Bristol vs Newcastle PREM Rugby Round 8 2026/27",
-          "slot": "AU STAN B 010",
-          "slot_norm": "AU STAN B 10",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798297200:t> (02:00 AEDT) Bristol vs Newcastle PREM Rugby Round 8 2026/27"
+          "display_title": "2:00 PM <t:1798380000:t> (01:00 AEDT) Men\\`s Elite: Namur UCI Cyclocross World Cup 2026/27",
+          "slot": "AU STAN B 020",
+          "slot_norm": "AU STAN B 20",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798380000:t> (01:00 AEDT) Men\\`s Elite: Namur UCI Cyclocross World Cup 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1798305600:t> (04:20 AEDT) Hull City vs Liverpool Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 011",
-          "slot_norm": "AU STAN B 11",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798305600:t> (04:20 AEDT) Hull City vs Liverpool Premier League Matchweek 17 2026/2027"
+          "display_title": "2:00 PM <t:1798383600:t> (02:00 AEDT) Exeter vs Saracens PREM Rugby Round 8 2026/27",
+          "slot": "AU STAN B 021",
+          "slot_norm": "AU STAN B 21",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798383600:t> (02:00 AEDT) Exeter vs Saracens PREM Rugby Round 8 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1798305600:t> (04:20 AEDT) • Hull City vs Liverpool Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 012",
-          "slot_norm": "AU STAN B 12",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798305600:t> (04:20 AEDT) • Hull City vs Liverpool Premier League Matchweek 17 2026/2027"
+          "display_title": "2:00 PM <t:1798388400:t> (03:20 AEDT) Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 022",
+          "slot_norm": "AU STAN B 22",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798388400:t> (03:20 AEDT) Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1798305900:t> (04:25 AEDT) Sale vs Gloucester PREM Rugby Round 8 2026/27",
-          "slot": "AU STAN B 013",
-          "slot_norm": "AU STAN B 13",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798305900:t> (04:25 AEDT) Sale vs Gloucester PREM Rugby Round 8 2026/27"
+          "display_title": "2:00 PM <t:1798388400:t> (03:20 AEDT) • Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 023",
+          "slot_norm": "AU STAN B 23",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798388400:t> (03:20 AEDT) • Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798392300:t> (04:25 AEDT) Bath vs Leicester PREM Rugby Round 8 2026/27",
+          "slot": "AU STAN B 024",
+          "slot_norm": "AU STAN B 24",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798392300:t> (04:25 AEDT) Bath vs Leicester PREM Rugby Round 8 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1798397400:t> (05:50 AEDT) Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 025",
+          "slot_norm": "AU STAN B 25",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798397400:t> (05:50 AEDT) Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798397400:t> (05:50 AEDT) • Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 026",
+          "slot_norm": "AU STAN B 26",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798397400:t> (05:50 AEDT) • Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 655152785,
-      "message_timestamp": 1798246870,
+      "message_id": 655269659,
+      "message_timestamp": 1798290054,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-26T02:27:11.331307+00:00"
+      "updated_at": "2026-12-26T16:30:40.010038+00:00"
     }
   },
   "version": 1
