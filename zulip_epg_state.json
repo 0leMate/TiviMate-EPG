@@ -112,75 +112,179 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798034400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
+          "display_title": "6:00 AM <t:1798282800:t> (06:00 ET) CBS Sports HQ: Scoreboard Final",
           "slot": "PARAMOUNT 001",
           "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798034400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798282800:t> (06:00 ET) CBS Sports HQ: Scoreboard Final"
         },
         {
-          "display_title": "6:00 AM <t:1798041600:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
+          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) English Football League: Bolton Wanderers vs Burnley",
           "slot": "PARAMOUNT 002",
           "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798041600:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798287600:t> (07:20 ET) English Football League: Bolton Wanderers vs Burnley"
         },
         {
-          "display_title": "6:00 AM <t:1798045200:t> (12:00 ET) CBS Sports HQ: Just Football",
+          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) English Football League: Sheffield United vs Middlesbrough",
           "slot": "PARAMOUNT 003",
           "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798045200:t> (12:00 ET) CBS Sports HQ: Just Football"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798287600:t> (07:20 ET) English Football League: Sheffield United vs Middlesbrough"
         },
         {
-          "display_title": "6:00 AM <t:1798052400:t> (14:00 ET) CBS Sports HQ: Set, Hut!",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Stoke City vs Wrexham",
           "slot": "PARAMOUNT 004",
           "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798052400:t> (14:00 ET) CBS Sports HQ: Set, Hut!"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Stoke City vs Wrexham"
         },
         {
-          "display_title": "6:00 AM <t:1798056000:t> (15:00 ET) CBS Sports HQ: This Just In",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: The Golazo Show",
           "slot": "PARAMOUNT 005",
           "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798056000:t> (15:00 ET) CBS Sports HQ: This Just In"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: The Golazo Show"
         },
         {
-          "display_title": "6:00 AM <t:1798059600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Charlton Athletic vs Southampton",
           "slot": "PARAMOUNT 006",
           "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798059600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Charlton Athletic vs Southampton"
         },
         {
-          "display_title": "6:00 AM <t:1798066800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Salford City vs Grimsby Town",
           "slot": "PARAMOUNT 007",
           "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798066800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Salford City vs Grimsby Town"
         },
         {
-          "display_title": "6:00 AM <t:1798070400:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights",
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Wolves vs Swansea City",
           "slot": "PARAMOUNT 008",
           "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-23T12:00:00-05:00",
-          "stop": "2026-12-24T00:00:00-05:00",
-          "title": "<t:1798070400:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Wolves vs Swansea City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Peterborough United vs Wycombe Wanderers",
+          "slot": "PARAMOUNT 009",
+          "slot_norm": "PARAMOUNT 9",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Peterborough United vs Wycombe Wanderers"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: West Ham United vs Norwich City",
+          "slot": "PARAMOUNT 010",
+          "slot_norm": "PARAMOUNT 10",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: West Ham United vs Norwich City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798295400:t> (09:30 ET) English Football League: Blackburn Rovers vs Birmingham City",
+          "slot": "PARAMOUNT 011",
+          "slot_norm": "PARAMOUNT 11",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798295400:t> (09:30 ET) English Football League: Blackburn Rovers vs Birmingham City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798297200:t> (10:00 ET) CBS Sports HQ: Cover 3",
+          "slot": "PARAMOUNT 012",
+          "slot_norm": "PARAMOUNT 12",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798297200:t> (10:00 ET) CBS Sports HQ: Cover 3"
+        },
+        {
+          "display_title": "6:00 AM <t:1798300800:t> (11:00 ET) CBS Sports HQ: College Football Pregame",
+          "slot": "PARAMOUNT 013",
+          "slot_norm": "PARAMOUNT 13",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798300800:t> (11:00 ET) CBS Sports HQ: College Football Pregame"
+        },
+        {
+          "display_title": "6:00 AM <t:1798304400:t> (12:00 ET) CBS Sports HQ: HQ Gameday Scoreboard",
+          "slot": "PARAMOUNT 014",
+          "slot_norm": "PARAMOUNT 14",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798304400:t> (12:00 ET) CBS Sports HQ: HQ Gameday Scoreboard"
+        },
+        {
+          "display_title": "6:00 AM <t:1798306800:t> (12:40 ET) Scottish Professional Football League: Kilmarnock vs Rangers",
+          "slot": "PARAMOUNT 015",
+          "slot_norm": "PARAMOUNT 15",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798306800:t> (12:40 ET) Scottish Professional Football League: Kilmarnock vs Rangers"
+        },
+        {
+          "display_title": "6:00 AM <t:1798311600:t> (14:00 ET) CBS Sports HQ: College Football Today+",
+          "slot": "PARAMOUNT 016",
+          "slot_norm": "PARAMOUNT 16",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798311600:t> (14:00 ET) CBS Sports HQ: College Football Today+"
+        },
+        {
+          "display_title": "6:00 AM <t:1798313400:t> (14:30 ET) CBS Sports HQ: Gameday Pregame",
+          "slot": "PARAMOUNT 017",
+          "slot_norm": "PARAMOUNT 17",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798313400:t> (14:30 ET) CBS Sports HQ: Gameday Pregame"
+        },
+        {
+          "display_title": "6:00 AM <t:1798327800:t> (18:30 ET) CBS Sports HQ: College Football Postgame",
+          "slot": "PARAMOUNT 018",
+          "slot_norm": "PARAMOUNT 18",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798327800:t> (18:30 ET) CBS Sports HQ: College Football Postgame"
+        },
+        {
+          "display_title": "6:00 AM <t:1798333200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
+          "slot": "PARAMOUNT 019",
+          "slot_norm": "PARAMOUNT 19",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798333200:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+        },
+        {
+          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) Sheffield United vs Middlesbrough",
+          "slot": "PARAMOUNT B 001",
+          "slot_norm": "PARAMOUNT B 1",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798287600:t> (07:20 ET) Sheffield United vs Middlesbrough"
+        },
+        {
+          "display_title": "6:00 AM <t:1798287600:t> (07:20 ET) Bolton Wanderers vs Burnley",
+          "slot": "PARAMOUNT B 002",
+          "slot_norm": "PARAMOUNT B 2",
+          "start": "2026-12-26T12:00:00-05:00",
+          "stop": "2026-12-27T00:00:00-05:00",
+          "title": "<t:1798287600:t> (07:20 ET) Bolton Wanderers vs Burnley"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 654324463,
-      "message_timestamp": 1798032641,
+      "message_id": 655229234,
+      "message_timestamp": 1798273843,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-23T19:10:52.712342+00:00"
+      "updated_at": "2026-12-26T08:52:14.220865+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
