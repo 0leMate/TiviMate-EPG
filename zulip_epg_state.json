@@ -368,27 +368,75 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-22T12:00:00+11:00",
-          "stop": "2026-12-23T00:00:00+11:00",
-          "title": "<t:1797881400:t> (06:30 AEDT) Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
+          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Tottenham Hotspur vs Bournemouth Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 006",
+          "slot_norm": "AU STAN B 6",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798296600:t> (01:50 AEDT) Tottenham Hotspur vs Bournemouth Premier League Matchweek 17 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027",
-          "slot": "AU STAN B 002",
-          "slot_norm": "AU STAN B 2",
-          "start": "2026-12-22T12:00:00+11:00",
-          "stop": "2026-12-23T00:00:00+11:00",
-          "title": "<t:1797882600:t> (06:50 AEDT) • Chelsea vs Aston Villa Premier League Matchweek 16 2026/2027"
+          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Ipswich Town vs Brentford Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 007",
+          "slot_norm": "AU STAN B 7",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798296600:t> (01:50 AEDT) Ipswich Town vs Brentford Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Fulham vs Brighton & Hove Albion Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 008",
+          "slot_norm": "AU STAN B 8",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798296600:t> (01:50 AEDT) Fulham vs Brighton & Hove Albion Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798296600:t> (01:50 AEDT) Goal Rush: Spurs vs Bournemouth • 27 Dec Premier League 2026/2027",
+          "slot": "AU STAN B 009",
+          "slot_norm": "AU STAN B 9",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798296600:t> (01:50 AEDT) Goal Rush: Spurs vs Bournemouth • 27 Dec Premier League 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798297200:t> (02:00 AEDT) Bristol vs Newcastle PREM Rugby Round 8 2026/27",
+          "slot": "AU STAN B 010",
+          "slot_norm": "AU STAN B 10",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798297200:t> (02:00 AEDT) Bristol vs Newcastle PREM Rugby Round 8 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1798305600:t> (04:20 AEDT) Hull City vs Liverpool Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 011",
+          "slot_norm": "AU STAN B 11",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798305600:t> (04:20 AEDT) Hull City vs Liverpool Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798305600:t> (04:20 AEDT) • Hull City vs Liverpool Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 012",
+          "slot_norm": "AU STAN B 12",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798305600:t> (04:20 AEDT) • Hull City vs Liverpool Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798305900:t> (04:25 AEDT) Sale vs Gloucester PREM Rugby Round 8 2026/27",
+          "slot": "AU STAN B 013",
+          "slot_norm": "AU STAN B 13",
+          "start": "2026-12-27T12:00:00+11:00",
+          "stop": "2026-12-28T00:00:00+11:00",
+          "title": "<t:1798305900:t> (04:25 AEDT) Sale vs Gloucester PREM Rugby Round 8 2026/27"
         }
       ],
       "group": "AU STAN",
-      "message_id": 653837463,
-      "message_timestamp": 1797935450,
+      "message_id": 655152785,
+      "message_timestamp": 1798246870,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-22T15:58:57.170676+00:00"
+      "updated_at": "2026-12-26T02:27:11.331307+00:00"
     }
   },
   "version": 1
