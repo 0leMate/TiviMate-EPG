@@ -161,18 +161,26 @@
         },
         {
           "display_title": "6:00 AM <t:1798372500:t> (06:55 ET) Heart of Midlothian vs Hibernian",
-          "slot": "PARAMOUNT B 012",
-          "slot_norm": "PARAMOUNT B 12",
+          "slot": "PARAMOUNT B 001",
+          "slot_norm": "PARAMOUNT B 1",
           "start": "2026-12-27T12:00:00-05:00",
           "stop": "2026-12-28T00:00:00-05:00",
           "title": "<t:1798372500:t> (06:55 ET) Heart of Midlothian vs Hibernian"
+        },
+        {
+          "display_title": "6:00 AM <t:1798372500:t> (06:55 ET) Scottish Professional Football League: Heart of Midlothian vs Hibernian",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-12-27T12:00:00-05:00",
+          "stop": "2026-12-28T00:00:00-05:00",
+          "title": "<t:1798372500:t> (06:55 ET) Scottish Professional Football League: Heart of Midlothian vs Hibernian"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 655453921,
-      "message_timestamp": 1798360234,
+      "message_id": 655481518,
+      "message_timestamp": 1798372843,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-27T09:02:39.489819+00:00"
+      "updated_at": "2026-12-27T17:01:05.309039+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -536,99 +544,163 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1798347600:t> (16:00 AEDT) Afternoon Show: Day 2 • Sydney Hobart 2026",
-          "slot": "AU STAN B 016",
-          "slot_norm": "AU STAN B 16",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798347600:t> (16:00 AEDT) Afternoon Show: Day 2 • Sydney Hobart 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1798369200:t> (22:00 AEDT) Line Honours Show • Sydney Hobart 2026",
-          "slot": "AU STAN B 017",
-          "slot_norm": "AU STAN B 17",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798369200:t> (22:00 AEDT) Line Honours Show • Sydney Hobart 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1798374600:t> (23:30 AEDT) Women\\`s Elite: Namur UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN B 018",
-          "slot_norm": "AU STAN B 18",
-          "start": "2026-12-27T12:00:00+11:00",
-          "stop": "2026-12-28T00:00:00+11:00",
-          "title": "<t:1798374600:t> (23:30 AEDT) Women\\`s Elite: Namur UCI Cyclocross World Cup 2026/27"
-        },
-        {
           "display_title": "2:00 PM <t:1798376400:t> (00:00 AEDT) Coventry City vs Chelsea Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 019",
-          "slot_norm": "AU STAN B 19",
+          "slot": "AU STAN 002",
+          "slot_norm": "AU STAN 2",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798376400:t> (00:00 AEDT) Coventry City vs Chelsea Premier League Matchweek 17 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1798380000:t> (01:00 AEDT) Men\\`s Elite: Namur UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN B 020",
-          "slot_norm": "AU STAN B 20",
+          "slot": "AU STAN 003",
+          "slot_norm": "AU STAN 3",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798380000:t> (01:00 AEDT) Men\\`s Elite: Namur UCI Cyclocross World Cup 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1798383600:t> (02:00 AEDT) Exeter vs Saracens PREM Rugby Round 8 2026/27",
-          "slot": "AU STAN B 021",
-          "slot_norm": "AU STAN B 21",
+          "slot": "AU STAN 004",
+          "slot_norm": "AU STAN 4",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798383600:t> (02:00 AEDT) Exeter vs Saracens PREM Rugby Round 8 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1798388400:t> (03:20 AEDT) Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 022",
-          "slot_norm": "AU STAN B 22",
+          "slot": "AU STAN 005",
+          "slot_norm": "AU STAN 5",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798388400:t> (03:20 AEDT) Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1798388400:t> (03:20 AEDT) • Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 023",
-          "slot_norm": "AU STAN B 23",
+          "slot": "AU STAN 006",
+          "slot_norm": "AU STAN 6",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798388400:t> (03:20 AEDT) • Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1798392300:t> (04:25 AEDT) Bath vs Leicester PREM Rugby Round 8 2026/27",
-          "slot": "AU STAN B 024",
-          "slot_norm": "AU STAN B 24",
+          "slot": "AU STAN 007",
+          "slot_norm": "AU STAN 7",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798392300:t> (04:25 AEDT) Bath vs Leicester PREM Rugby Round 8 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1798397400:t> (05:50 AEDT) Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 025",
-          "slot_norm": "AU STAN B 25",
+          "slot": "AU STAN 008",
+          "slot_norm": "AU STAN 8",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798397400:t> (05:50 AEDT) Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027"
         },
         {
           "display_title": "2:00 PM <t:1798397400:t> (05:50 AEDT) • Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027",
-          "slot": "AU STAN B 026",
-          "slot_norm": "AU STAN B 26",
+          "slot": "AU STAN 009",
+          "slot_norm": "AU STAN 9",
           "start": "2026-12-28T12:00:00+11:00",
           "stop": "2026-12-29T00:00:00+11:00",
           "title": "<t:1798397400:t> (05:50 AEDT) • Crystal Palace vs Arsenal Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798407000:t> (08:30 AEDT) PL Weekend Wrap: Matchweek 17 Dec 28",
+          "slot": "AU STAN 010",
+          "slot_norm": "AU STAN 10",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798407000:t> (08:30 AEDT) PL Weekend Wrap: Matchweek 17 Dec 28"
+        },
+        {
+          "display_title": "2:00 PM <t:1798412400:t> (10:00 AEDT) Morning Show: Day 3 • Sydney Hobart 2026",
+          "slot": "AU STAN 011",
+          "slot_norm": "AU STAN 11",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798412400:t> (10:00 AEDT) Morning Show: Day 3 • Sydney Hobart 2026"
+        },
+        {
+          "display_title": "2:00 PM <t:1798434000:t> (16:00 AEDT) Afternoon Show: Day 3 • Sydney Hobart 2026",
+          "slot": "AU STAN 012",
+          "slot_norm": "AU STAN 12",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798434000:t> (16:00 AEDT) Afternoon Show: Day 3 • Sydney Hobart 2026"
+        },
+        {
+          "display_title": "2:00 PM <t:1798434000:t> (16:00 AEDT) Line Honours Show • Sydney Hobart 2026",
+          "slot": "AU STAN 013",
+          "slot_norm": "AU STAN 13",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798434000:t> (16:00 AEDT) Line Honours Show • Sydney Hobart 2026"
+        },
+        {
+          "display_title": "2:00 PM <t:1798476900:t> (03:55 AEDT) Harlequins vs Northampton PREM Rugby Round 8 2026/27",
+          "slot": "AU STAN 014",
+          "slot_norm": "AU STAN 14",
+          "start": "2026-12-29T12:00:00+11:00",
+          "stop": "2026-12-30T00:00:00+11:00",
+          "title": "<t:1798476900:t> (03:55 AEDT) Harlequins vs Northampton PREM Rugby Round 8 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1798376400:t> (00:00 AEDT) Coventry City vs Chelsea Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 002",
+          "slot_norm": "AU STAN B 2",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798376400:t> (00:00 AEDT) Coventry City vs Chelsea Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798380000:t> (01:00 AEDT) Men\\`s Elite: Namur UCI Cyclocross World Cup 2026/27",
+          "slot": "AU STAN B 003",
+          "slot_norm": "AU STAN B 3",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798380000:t> (01:00 AEDT) Men\\`s Elite: Namur UCI Cyclocross World Cup 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1798383600:t> (02:00 AEDT) Exeter vs Saracens PREM Rugby Round 8 2026/27",
+          "slot": "AU STAN B 004",
+          "slot_norm": "AU STAN B 4",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798383600:t> (02:00 AEDT) Exeter vs Saracens PREM Rugby Round 8 2026/27"
+        },
+        {
+          "display_title": "2:00 PM <t:1798388400:t> (03:20 AEDT) Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 005",
+          "slot_norm": "AU STAN B 5",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798388400:t> (03:20 AEDT) Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798388400:t> (03:20 AEDT) • Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027",
+          "slot": "AU STAN B 006",
+          "slot_norm": "AU STAN B 6",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798388400:t> (03:20 AEDT) • Manchester United vs Nottingham Forest Premier League Matchweek 17 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798392300:t> (04:25 AEDT) Bath vs Leicester PREM Rugby Round 8 2026/27",
+          "slot": "AU STAN B 007",
+          "slot_norm": "AU STAN B 7",
+          "start": "2026-12-28T12:00:00+11:00",
+          "stop": "2026-12-29T00:00:00+11:00",
+          "title": "<t:1798392300:t> (04:25 AEDT) Bath vs Leicester PREM Rugby Round 8 2026/27"
         }
       ],
       "group": "AU STAN",
-      "message_id": 655269659,
-      "message_timestamp": 1798290054,
+      "message_id": 655490813,
+      "message_timestamp": 1798376447,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-26T16:30:40.010038+00:00"
+      "updated_at": "2026-12-27T17:01:05.702221+00:00"
     }
   },
   "version": 1
