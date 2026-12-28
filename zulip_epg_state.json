@@ -177,28 +177,60 @@
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 655481518,
-      "message_timestamp": 1798372843,
+      "message_id": 655610042,
+      "message_timestamp": 1798416099,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-27T17:01:05.309039+00:00"
+      "updated_at": "2026-12-28T07:03:11.480618+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798287000:t> (07:10 ET) RWS 81st Anniversary: Superfight Night",
+          "display_title": "6:00 AM <t:1798466400:t> (09:00 ET) Tulsa Shootout",
+          "slot": "PPV 01",
+          "slot_norm": "PPV 1",
+          "start": "2026-12-28T12:00:00-05:00",
+          "stop": "2026-12-29T00:00:00-05:00",
+          "title": "<t:1798466400:t> (09:00 ET) Tulsa Shootout"
+        },
+        {
+          "display_title": "6:00 AM <t:1798502400:t> (19:00 ET) WWE Monday Night RAW",
+          "slot": "PPV 02",
+          "slot_norm": "PPV 2",
+          "start": "2026-12-28T12:00:00-05:00",
+          "stop": "2026-12-29T00:00:00-05:00",
+          "title": "<t:1798502400:t> (19:00 ET) WWE Monday Night RAW"
+        },
+        {
+          "display_title": "6:00 AM <t:1798466400:t> (09:00 ET) Tulsa Shootout",
+          "slot": "PPV B 01",
+          "slot_norm": "PPV B 1",
+          "start": "2026-12-28T12:00:00-05:00",
+          "stop": "2026-12-29T00:00:00-05:00",
+          "title": "<t:1798466400:t> (09:00 ET) Tulsa Shootout"
+        },
+        {
+          "display_title": "6:00 AM <t:1798502400:t> (19:00 ET) WWE Monday Night RAW",
+          "slot": "PPV B 02",
+          "slot_norm": "PPV B 2",
+          "start": "2026-12-28T12:00:00-05:00",
+          "stop": "2026-12-29T00:00:00-05:00",
+          "title": "<t:1798502400:t> (19:00 ET) WWE Monday Night RAW"
+        },
+        {
+          "display_title": "6:00 AM <t:1798470000:t> (10:00 ET) Globe Soccer Awards",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
-          "start": "2026-12-26T12:00:00-05:00",
-          "stop": "2026-12-27T00:00:00-05:00",
-          "title": "<t:1798287000:t> (07:10 ET) RWS 81st Anniversary: Superfight Night"
+          "start": "2026-12-28T12:00:00-05:00",
+          "stop": "2026-12-29T00:00:00-05:00",
+          "title": "<t:1798470000:t> (10:00 ET) Globe Soccer Awards"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 655246329,
-      "message_timestamp": 1798281041,
+      "message_id": 655668635,
+      "message_timestamp": 1798434059,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-26T16:30:39.766768+00:00"
+      "updated_at": "2026-12-28T07:03:11.908081+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -697,10 +729,10 @@
         }
       ],
       "group": "AU STAN",
-      "message_id": 655490813,
-      "message_timestamp": 1798376447,
+      "message_id": 655610028,
+      "message_timestamp": 1798416097,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-27T17:01:05.702221+00:00"
+      "updated_at": "2026-12-28T07:03:13.102684+00:00"
     }
   },
   "version": 1
