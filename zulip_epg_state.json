@@ -194,20 +194,12 @@
           "title": "<t:1798466400:t> (09:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798502400:t> (19:00 ET) WWE Monday Night RAW",
+          "display_title": "6:00 AM <t:1798509600:t> (21:00 ET) CFFC BJJ 19",
           "slot": "PPV 02",
           "slot_norm": "PPV 2",
           "start": "2026-12-28T12:00:00-05:00",
           "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798502400:t> (19:00 ET) WWE Monday Night RAW"
-        },
-        {
-          "display_title": "6:00 AM <t:1798462800:t> (08:00 ET) High Limit International at Perth",
-          "slot": "PPV 03",
-          "slot_norm": "PPV 3",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798462800:t> (08:00 ET) High Limit International at Perth"
+          "title": "<t:1798509600:t> (21:00 ET) CFFC BJJ 19"
         },
         {
           "display_title": "6:00 AM <t:1798466400:t> (09:00 ET) Tulsa Shootout",
@@ -226,28 +218,12 @@
           "title": "<t:1798502400:t> (19:00 ET) WWE Monday Night RAW"
         },
         {
-          "display_title": "6:00 AM <t:1798462800:t> (08:00 ET) High Limit International at Perth",
-          "slot": "PPV B 03",
-          "slot_norm": "PPV B 3",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798462800:t> (08:00 ET) High Limit International at Perth"
-        },
-        {
-          "display_title": "6:00 AM <t:1798470000:t> (10:00 ET) Globe Soccer Awards",
+          "display_title": "6:00 AM <t:1798477200:t> (12:00 ET) OKTAGON 100: Jotko vs Muradov",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
           "start": "2026-12-28T12:00:00-05:00",
           "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798470000:t> (10:00 ET) Globe Soccer Awards"
-        },
-        {
-          "display_title": "6:00 AM <t:1798475400:t> (11:30 ET) / 11:30am ET TENNIS: Six Kings Slam Tennis",
-          "slot": "PPV C 002",
-          "slot_norm": "PPV C 2",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798475400:t> (11:30 ET) / 11:30am ET TENNIS: Six Kings Slam Tennis"
+          "title": "<t:1798477200:t> (12:00 ET) OKTAGON 100: Jotko vs Muradov"
         },
         {
           "display_title": "6:00 AM <t:1798502400:t> (19:00 ET) WWE Monday Night RAW",
@@ -267,10 +243,10 @@
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 655812573,
-      "message_timestamp": 1798471838,
+      "message_id": 655963466,
+      "message_timestamp": 1798513253,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-28T19:15:55.911683+00:00"
+      "updated_at": "2026-12-29T03:04:53.865300+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",

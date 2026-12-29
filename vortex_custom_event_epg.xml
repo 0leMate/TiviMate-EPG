@@ -9257,12 +9257,12 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.02">
     <display-name>PPV 02</display-name>
-    <display-name>PPV 02: 19:00 WWE Monday Night RAW</display-name>
+    <display-name>PPV 02: 21:00 CFFC BJJ 19</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.03">
     <display-name>PPV 03</display-name>
-    <display-name>PPV 03: 08:00 High Limit International at Perth</display-name>
+    <display-name>PPV 03:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.Saudi.Arabia.tvg-logo.https">
@@ -9462,7 +9462,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.03">
     <display-name>PPV B 03</display-name>
-    <display-name>PPV B 03: 08:00 High Limit International at Perth</display-name>
+    <display-name>PPV B 03:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.04">
@@ -9622,12 +9622,12 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001: 10:00 Globe Soccer Awards</display-name>
+    <display-name>PPV C 001: 12:00 OKTAGON 100: Jotko vs Muradov</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
     <display-name>PPV C 002</display-name>
-    <display-name>PPV C 002: 11:30 / 11:30am ET TENNIS: Six Kings Slam Tennis</display-name>
+    <display-name>PPV C 002:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.003">
@@ -16435,12 +16435,7 @@
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
   <programme start="20261228120000 -0500" stop="20261229000000 -0500" channel="custom.PAY.PER.VIEW.PPV.02">
-    <title>6:00 AM &lt;t:1798502400:t&gt; (19:00 ET) WWE Monday Night RAW</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261228120000 -0500" stop="20261229000000 -0500" channel="custom.PAY.PER.VIEW.PPV.03">
-    <title>6:00 AM &lt;t:1798462800:t&gt; (08:00 ET) High Limit International at Perth</title>
+    <title>6:00 AM &lt;t:1798509600:t&gt; (21:00 ET) CFFC BJJ 19</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
@@ -16454,18 +16449,8 @@
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
-  <programme start="20261228120000 -0500" stop="20261229000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.03">
-    <title>6:00 AM &lt;t:1798462800:t&gt; (08:00 ET) High Limit International at Perth</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
   <programme start="20261228120000 -0500" stop="20261229000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
-    <title>6:00 AM &lt;t:1798470000:t&gt; (10:00 ET) Globe Soccer Awards</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261228120000 -0500" stop="20261229000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.002">
-    <title>6:00 AM &lt;t:1798475400:t&gt; (11:30 ET) / 11:30am ET TENNIS: Six Kings Slam Tennis</title>
+    <title>6:00 AM &lt;t:1798477200:t&gt; (12:00 ET) OKTAGON 100: Jotko vs Muradov</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
