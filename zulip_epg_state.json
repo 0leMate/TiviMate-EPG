@@ -584,14 +584,6 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN 001",
-          "slot_norm": "AU STAN 1",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27"
-        },
-        {
           "display_title": "2:00 PM <t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
           "slot": "AU STAN 002",
           "slot_norm": "AU STAN 2",
@@ -608,12 +600,36 @@
           "title": "<t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27"
+          "display_title": "2:00 PM <t:1798572000:t> (06:20 AEDT) Hull City vs Leeds United Premier League Matchweek 18 2026/2027",
+          "slot": "AU STAN 004",
+          "slot_norm": "AU STAN 4",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798572000:t> (06:20 AEDT) Hull City vs Leeds United Premier League Matchweek 18 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798574700:t> (07:05 AEDT) Everton vs Manchester City Premier League Matchweek 18 2026/2027",
+          "slot": "AU STAN 005",
+          "slot_norm": "AU STAN 5",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798574700:t> (07:05 AEDT) Everton vs Manchester City Premier League Matchweek 18 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798585200:t> (10:00 AEDT) Morning Show: Day 5 • Sydney Hobart 2026",
+          "slot": "AU STAN 006",
+          "slot_norm": "AU STAN 6",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798585200:t> (10:00 AEDT) Morning Show: Day 5 • Sydney Hobart 2026"
+        },
+        {
+          "display_title": "2:00 PM <t:1798606800:t> (16:00 AEDT) Afternoon Show: Day 5 • Sydney Hobart 2026",
+          "slot": "AU STAN 007",
+          "slot_norm": "AU STAN 7",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798606800:t> (16:00 AEDT) Afternoon Show: Day 5 • Sydney Hobart 2026"
         },
         {
           "display_title": "2:00 PM <t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
@@ -630,13 +646,45 @@
           "start": "2026-12-30T12:00:00+11:00",
           "stop": "2026-12-31T00:00:00+11:00",
           "title": "<t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798572000:t> (06:20 AEDT) Hull City vs Leeds United Premier League Matchweek 18 2026/2027",
+          "slot": "AU STAN B 004",
+          "slot_norm": "AU STAN B 4",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798572000:t> (06:20 AEDT) Hull City vs Leeds United Premier League Matchweek 18 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798574700:t> (07:05 AEDT) Everton vs Manchester City Premier League Matchweek 18 2026/2027",
+          "slot": "AU STAN B 005",
+          "slot_norm": "AU STAN B 5",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798574700:t> (07:05 AEDT) Everton vs Manchester City Premier League Matchweek 18 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798585200:t> (10:00 AEDT) Morning Show: Day 5 • Sydney Hobart 2026",
+          "slot": "AU STAN B 006",
+          "slot_norm": "AU STAN B 6",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798585200:t> (10:00 AEDT) Morning Show: Day 5 • Sydney Hobart 2026"
+        },
+        {
+          "display_title": "2:00 PM <t:1798606800:t> (16:00 AEDT) Afternoon Show: Day 5 • Sydney Hobart 2026",
+          "slot": "AU STAN B 007",
+          "slot_norm": "AU STAN B 7",
+          "start": "2026-12-30T12:00:00+11:00",
+          "stop": "2026-12-31T00:00:00+11:00",
+          "title": "<t:1798606800:t> (16:00 AEDT) Afternoon Show: Day 5 • Sydney Hobart 2026"
         }
       ],
       "group": "AU STAN",
-      "message_id": 656150091,
-      "message_timestamp": 1798543838,
+      "message_id": 656194454,
+      "message_timestamp": 1798549254,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-29T12:52:06.871278+00:00"
+      "updated_at": "2026-12-29T21:24:00.112951+00:00"
     }
   },
   "version": 1
