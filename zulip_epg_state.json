@@ -112,141 +112,133 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798466400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798466400:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+          "display_title": "6:00 AM <t:1798563600:t> (12:00 ET) English Football League: Wrexham vs Blackburn Rovers",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798563600:t> (12:00 ET) English Football League: Wrexham vs Blackburn Rovers"
         },
         {
-          "display_title": "6:00 AM <t:1798473600:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798473600:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+          "display_title": "6:00 AM <t:1798572900:t> (14:35 ET) English Football League: Middlesbrough vs Bolton Wanderers",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798572900:t> (14:35 ET) English Football League: Middlesbrough vs Bolton Wanderers"
         },
         {
-          "display_title": "6:00 AM <t:1798477200:t> (12:00 ET) CBS Sports HQ: Just Football",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798477200:t> (12:00 ET) CBS Sports HQ: Just Football"
+          "display_title": "6:00 AM <t:1798572900:t> (14:35 ET) English Football League: Watford vs Wolves",
+          "slot": "PARAMOUNT C 03",
+          "slot_norm": "PARAMOUNT C 3",
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798572900:t> (14:35 ET) English Football League: Watford vs Wolves"
         },
         {
-          "display_title": "6:00 AM <t:1798484400:t> (14:00 ET) CBS Sports HQ: Trending Now",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798484400:t> (14:00 ET) CBS Sports HQ: Trending Now"
+          "display_title": "6:00 AM <t:1798572900:t> (14:35 ET) English Football League: Swansea City vs Queens Park Rangers",
+          "slot": "PARAMOUNT C 04",
+          "slot_norm": "PARAMOUNT C 4",
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798572900:t> (14:35 ET) English Football League: Swansea City vs Queens Park Rangers"
         },
         {
-          "display_title": "6:00 AM <t:1798488000:t> (15:00 ET) CBS Sports HQ: This Just In",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798488000:t> (15:00 ET) CBS Sports HQ: This Just In"
+          "display_title": "6:00 AM <t:1798572900:t> (14:35 ET) English Football League: Burnley vs Lincoln City",
+          "slot": "PARAMOUNT C 05",
+          "slot_norm": "PARAMOUNT C 5",
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798572900:t> (14:35 ET) English Football League: Burnley vs Lincoln City"
         },
         {
-          "display_title": "6:00 AM <t:1798491600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798491600:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
+          "display_title": "6:00 AM <t:1798573800:t> (14:50 ET) English Football League: Birmingham City vs Cardiff City",
+          "slot": "PARAMOUNT C 06",
+          "slot_norm": "PARAMOUNT C 6",
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798573800:t> (14:50 ET) English Football League: Birmingham City vs Cardiff City"
         },
         {
-          "display_title": "6:00 AM <t:1798498800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798498800:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
-        },
-        {
-          "display_title": "6:00 AM <t:1798506000:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798506000:t> (20:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+          "display_title": "6:00 AM <t:1798574400:t> (15:00 ET) English Football League: Southampton vs West Ham United",
+          "slot": "PARAMOUNT C 07",
+          "slot_norm": "PARAMOUNT C 7",
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798574400:t> (15:00 ET) English Football League: Southampton vs West Ham United"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 655698730,
-      "message_timestamp": 1798443050,
+      "message_id": 656124872,
+      "message_timestamp": 1798540285,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-28T19:15:55.809741+00:00"
+      "updated_at": "2026-12-29T12:52:05.896305+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798466400:t> (09:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798552800:t> (09:00 ET) Tulsa Shootout",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798466400:t> (09:00 ET) Tulsa Shootout"
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798552800:t> (09:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798509600:t> (21:00 ET) CFFC BJJ 19",
+          "display_title": "6:00 AM <t:1798596000:t> (21:00 ET) CFFC BJJ 19",
           "slot": "PPV 02",
           "slot_norm": "PPV 2",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798509600:t> (21:00 ET) CFFC BJJ 19"
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798596000:t> (21:00 ET) CFFC BJJ 19"
         },
         {
-          "display_title": "6:00 AM <t:1798466400:t> (09:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798552800:t> (09:00 ET) Tulsa Shootout",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798466400:t> (09:00 ET) Tulsa Shootout"
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798552800:t> (09:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798502400:t> (19:00 ET) WWE Monday Night RAW",
+          "display_title": "6:00 AM <t:1798596000:t> (21:00 ET) CFFC BJJ 19",
           "slot": "PPV B 02",
           "slot_norm": "PPV B 2",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798502400:t> (19:00 ET) WWE Monday Night RAW"
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798596000:t> (21:00 ET) CFFC BJJ 19"
         },
         {
-          "display_title": "6:00 AM <t:1798477200:t> (12:00 ET) OKTAGON 100: Jotko vs Muradov",
+          "display_title": "6:00 AM <t:1798563600:t> (12:00 ET) OKTAGON 100: Jotko vs Muradov",
           "slot": "PPV C 001",
           "slot_norm": "PPV C 1",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798477200:t> (12:00 ET) OKTAGON 100: Jotko vs Muradov"
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798563600:t> (12:00 ET) OKTAGON 100: Jotko vs Muradov"
         },
         {
-          "display_title": "6:00 AM <t:1798502400:t> (19:00 ET) WWE Monday Night RAW",
+          "display_title": "6:00 AM <t:1798533000:t> (03:30 ET) High Limit International at Perth",
           "slot": "PPV D 01",
           "slot_norm": "PPV D 1",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798502400:t> (19:00 ET) WWE Monday Night RAW"
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798533000:t> (03:30 ET) High Limit International at Perth"
         },
         {
-          "display_title": "6:00 AM <t:1798466400:t> (09:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798552800:t> (09:00 ET) Tulsa Shootout",
           "slot": "PPV D 02",
           "slot_norm": "PPV D 2",
-          "start": "2026-12-28T12:00:00-05:00",
-          "stop": "2026-12-29T00:00:00-05:00",
-          "title": "<t:1798466400:t> (09:00 ET) Tulsa Shootout"
+          "start": "2026-12-29T12:00:00-05:00",
+          "stop": "2026-12-30T00:00:00-05:00",
+          "title": "<t:1798552800:t> (09:00 ET) Tulsa Shootout"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 655963466,
-      "message_timestamp": 1798513253,
+      "message_id": 656150163,
+      "message_timestamp": 1798543846,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-29T03:04:53.865300+00:00"
+      "updated_at": "2026-12-29T12:52:06.165858+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -592,107 +584,59 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1798476900:t> (03:55 AEDT) Harlequins vs Northampton PREM Rugby Round 8 2026/27",
+          "display_title": "2:00 PM <t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
           "slot": "AU STAN 001",
           "slot_norm": "AU STAN 1",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798476900:t> (03:55 AEDT) Harlequins vs Northampton PREM Rugby Round 8 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1798498800:t> (10:00 AEDT) Morning Show: Day 4 • Sydney Hobart 2026",
-          "slot": "AU STAN 002",
-          "slot_norm": "AU STAN 2",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798498800:t> (10:00 AEDT) Morning Show: Day 4 • Sydney Hobart 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1798520400:t> (16:00 AEDT) Afternoon Show: Day 4 • Sydney Hobart 2026",
-          "slot": "AU STAN 003",
-          "slot_norm": "AU STAN 3",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798520400:t> (16:00 AEDT) Afternoon Show: Day 4 • Sydney Hobart 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN 004",
-          "slot_norm": "AU STAN 4",
           "start": "2026-12-29T12:00:00+11:00",
           "stop": "2026-12-30T00:00:00+11:00",
           "title": "<t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN 005",
-          "slot_norm": "AU STAN 5",
+          "slot": "AU STAN 002",
+          "slot_norm": "AU STAN 2",
           "start": "2026-12-30T12:00:00+11:00",
           "stop": "2026-12-31T00:00:00+11:00",
           "title": "<t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027",
-          "slot": "AU STAN 006",
-          "slot_norm": "AU STAN 6",
+          "slot": "AU STAN 003",
+          "slot_norm": "AU STAN 3",
           "start": "2026-12-30T12:00:00+11:00",
           "stop": "2026-12-31T00:00:00+11:00",
           "title": "<t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1798476900:t> (03:55 AEDT) Harlequins vs Northampton PREM Rugby Round 8 2026/27",
+          "display_title": "2:00 PM <t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
           "slot": "AU STAN B 001",
           "slot_norm": "AU STAN B 1",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798476900:t> (03:55 AEDT) Harlequins vs Northampton PREM Rugby Round 8 2026/27"
-        },
-        {
-          "display_title": "2:00 PM <t:1798498800:t> (10:00 AEDT) Morning Show: Day 4 • Sydney Hobart 2026",
-          "slot": "AU STAN B 002",
-          "slot_norm": "AU STAN B 2",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798498800:t> (10:00 AEDT) Morning Show: Day 4 • Sydney Hobart 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1798520400:t> (16:00 AEDT) Afternoon Show: Day 4 • Sydney Hobart 2026",
-          "slot": "AU STAN B 003",
-          "slot_norm": "AU STAN B 3",
-          "start": "2026-12-29T12:00:00+11:00",
-          "stop": "2026-12-30T00:00:00+11:00",
-          "title": "<t:1798520400:t> (16:00 AEDT) Afternoon Show: Day 4 • Sydney Hobart 2026"
-        },
-        {
-          "display_title": "2:00 PM <t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN B 004",
-          "slot_norm": "AU STAN B 4",
           "start": "2026-12-29T12:00:00+11:00",
           "stop": "2026-12-30T00:00:00+11:00",
           "title": "<t:1798547400:t> (23:30 AEDT) Women\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
-          "slot": "AU STAN B 005",
-          "slot_norm": "AU STAN B 5",
+          "slot": "AU STAN B 002",
+          "slot_norm": "AU STAN B 2",
           "start": "2026-12-30T12:00:00+11:00",
           "stop": "2026-12-31T00:00:00+11:00",
           "title": "<t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27"
         },
         {
           "display_title": "2:00 PM <t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027",
-          "slot": "AU STAN B 006",
-          "slot_norm": "AU STAN B 6",
+          "slot": "AU STAN B 003",
+          "slot_norm": "AU STAN B 3",
           "start": "2026-12-30T12:00:00+11:00",
           "stop": "2026-12-31T00:00:00+11:00",
           "title": "<t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 655777413,
-      "message_timestamp": 1798462883,
+      "message_id": 656150091,
+      "message_timestamp": 1798543838,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-28T19:15:56.175832+00:00"
+      "updated_at": "2026-12-29T12:52:06.871278+00:00"
     }
   },
   "version": 1
