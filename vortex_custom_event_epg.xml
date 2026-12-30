@@ -9622,7 +9622,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001: 12:00 OKTAGON 100: Jotko vs Muradov</display-name>
+    <display-name>PPV C 001:</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
@@ -16571,11 +16571,6 @@
   </programme>
   <programme start="20261229120000 -0500" stop="20261230000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.02">
     <title>6:00 AM &lt;t:1798596000:t&gt; (21:00 ET) CFFC BJJ 19</title>
-    <category>Sports</category>
-    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
-  </programme>
-  <programme start="20261229120000 -0500" stop="20261230000000 -0500" channel="custom.PAY.PER.VIEW.PPV.C.001">
-    <title>6:00 AM &lt;t:1798563600:t&gt; (12:00 ET) OKTAGON 100: Jotko vs Muradov</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
