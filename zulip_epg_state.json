@@ -226,6 +226,14 @@
           "title": "<t:1798644600:t> (10:30 ET) APFC: IFL 6 MUMBAI vs CHENNAI"
         },
         {
+          "display_title": "6:00 AM <t:1798650000:t> (12:00 ET) Six Kings Slam",
+          "slot": "PPV 03",
+          "slot_norm": "PPV 3",
+          "start": "2026-12-30T12:00:00-05:00",
+          "stop": "2026-12-31T00:00:00-05:00",
+          "title": "<t:1798650000:t> (12:00 ET) Six Kings Slam"
+        },
+        {
           "display_title": "6:00 AM <t:1798639200:t> (09:00 ET) Tulsa Shootout",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
@@ -240,13 +248,29 @@
           "start": "2026-12-30T12:00:00-05:00",
           "stop": "2026-12-31T00:00:00-05:00",
           "title": "<t:1798644600:t> (10:30 ET) APFC: IFL 6 MUMBAI vs CHENNAI"
+        },
+        {
+          "display_title": "6:00 AM <t:1798650000:t> (12:00 ET) Six Kings Slam",
+          "slot": "PPV B 03",
+          "slot_norm": "PPV B 3",
+          "start": "2026-12-30T12:00:00-05:00",
+          "stop": "2026-12-31T00:00:00-05:00",
+          "title": "<t:1798650000:t> (12:00 ET) Six Kings Slam"
+        },
+        {
+          "display_title": "6:00 AM <t:1798639200:t> (09:00 ET) Tulsa Shootout",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-12-30T12:00:00-05:00",
+          "stop": "2026-12-31T00:00:00-05:00",
+          "title": "<t:1798639200:t> (09:00 ET) Tulsa Shootout"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 656614655,
-      "message_timestamp": 1798608635,
+      "message_id": 656910477,
+      "message_timestamp": 1798653667,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-30T12:02:48.701794+00:00"
+      "updated_at": "2026-12-30T19:45:46.538017+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -452,13 +476,77 @@
           "start": "2026-12-30T12:00:00+00:00",
           "stop": "2026-12-31T00:00:00+00:00",
           "title": "<t:1798659900:t> (19:45 UTC) Aston Villa vs Liverpool: Performance View"
+        },
+        {
+          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Man Utd vs Sunderland",
+          "slot": "SKY SPORTS+ B 01",
+          "slot_norm": "SKY SPORTS+ B 1",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798653300:t> (17:55 UTC) Man Utd vs Sunderland"
+        },
+        {
+          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Coventry vs Brentford",
+          "slot": "SKY SPORTS+ B 02",
+          "slot_norm": "SKY SPORTS+ B 2",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798653300:t> (17:55 UTC) Coventry vs Brentford"
+        },
+        {
+          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Crystal Palace vs Bournemouth",
+          "slot": "SKY SPORTS+ B 03",
+          "slot_norm": "SKY SPORTS+ B 3",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798653300:t> (17:55 UTC) Crystal Palace vs Bournemouth"
+        },
+        {
+          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Newcastle vs Nott'm Forest",
+          "slot": "SKY SPORTS+ B 04",
+          "slot_norm": "SKY SPORTS+ B 4",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798653300:t> (17:55 UTC) Newcastle vs Nott'm Forest"
+        },
+        {
+          "display_title": "1:00 AM <t:1798656900:t> (18:55 UTC) Ipswich vs Chelsea",
+          "slot": "SKY SPORTS+ B 05",
+          "slot_norm": "SKY SPORTS+ B 5",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798656900:t> (18:55 UTC) Ipswich vs Chelsea"
+        },
+        {
+          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Fulham vs Arsenal",
+          "slot": "SKY SPORTS+ B 06",
+          "slot_norm": "SKY SPORTS+ B 6",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798653300:t> (17:55 UTC) Fulham vs Arsenal"
+        },
+        {
+          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Aston Villa vs Liverpool",
+          "slot": "SKY SPORTS+ B 07",
+          "slot_norm": "SKY SPORTS+ B 7",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798653300:t> (17:55 UTC) Aston Villa vs Liverpool"
+        },
+        {
+          "display_title": "1:00 AM <t:1798659900:t> (19:45 UTC) Aston Villa vs Liverpool: Performance View",
+          "slot": "SKY SPORTS+ B 08",
+          "slot_norm": "SKY SPORTS+ B 8",
+          "start": "2026-12-30T12:00:00+00:00",
+          "stop": "2026-12-31T00:00:00+00:00",
+          "title": "<t:1798659900:t> (19:45 UTC) Aston Villa vs Liverpool: Performance View"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 656686156,
-      "message_timestamp": 1798619465,
+      "message_id": 656795210,
+      "message_timestamp": 1798635633,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-30T12:02:49.425346+00:00"
+      "updated_at": "2026-12-30T19:45:46.682822+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",

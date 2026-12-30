@@ -9262,7 +9262,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.03">
     <display-name>PPV 03</display-name>
-    <display-name>PPV 03:</display-name>
+    <display-name>PPV 03: 12:00 Six Kings Slam</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.Saudi.Arabia.tvg-logo.https">
@@ -9462,7 +9462,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.03">
     <display-name>PPV B 03</display-name>
-    <display-name>PPV B 03:</display-name>
+    <display-name>PPV B 03: 12:00 Six Kings Slam</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.B.04">
@@ -9622,7 +9622,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.001">
     <display-name>PPV C 001</display-name>
-    <display-name>PPV C 001:</display-name>
+    <display-name>PPV C 001: Six Kings Slam</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.C.002">
@@ -10122,7 +10122,7 @@
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.D.01">
     <display-name>PPV D 01</display-name>
-    <display-name>PPV D 01:</display-name>
+    <display-name>PPV D 01: 09:00 Tulsa Shootout 12-30</display-name>
     <display-name>PAY PER VIEW</display-name>
   </channel>
   <channel id="custom.PAY.PER.VIEW.PPV.D.02">
@@ -14755,6 +14755,38 @@
     <display-name>SKY SPORTS+ 09</display-name>
     <display-name>SKY SPORTS+</display-name>
   </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.01">
+    <display-name>SKY SPORTS+ B 01</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.02">
+    <display-name>SKY SPORTS+ B 02</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.03">
+    <display-name>SKY SPORTS+ B 03</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.04">
+    <display-name>SKY SPORTS+ B 04</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.05">
+    <display-name>SKY SPORTS+ B 05</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.06">
+    <display-name>SKY SPORTS+ B 06</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.07">
+    <display-name>SKY SPORTS+ B 07</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
+  <channel id="custom.SKY.SPORTS.SKY.SPORTS.B.08">
+    <display-name>SKY SPORTS+ B 08</display-name>
+    <display-name>SKY SPORTS+</display-name>
+  </channel>
   <programme start="20261230120000 +1100" stop="20261231000000 +1100" channel="custom.AU.STAN.AU.STAN.B.002">
     <title>2:00 PM &lt;t:1798552800:t&gt; (01:00 AEDT) Men\`s Elite: Besançon UCI Cyclocross World Cup 2026/27</title>
     <category>Sports</category>
@@ -16295,6 +16327,11 @@
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
+  <programme start="20261230120000 -0500" stop="20261231000000 -0500" channel="custom.PAY.PER.VIEW.PPV.03">
+    <title>6:00 AM &lt;t:1798650000:t&gt; (12:00 ET) Six Kings Slam</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
   <programme start="20261230120000 -0500" stop="20261231000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.01">
     <title>6:00 AM &lt;t:1798639200:t&gt; (09:00 ET) Tulsa Shootout</title>
     <category>Sports</category>
@@ -16302,6 +16339,16 @@
   </programme>
   <programme start="20261230120000 -0500" stop="20261231000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.02">
     <title>6:00 AM &lt;t:1798644600:t&gt; (10:30 ET) APFC: IFL 6 MUMBAI vs CHENNAI</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261230120000 -0500" stop="20261231000000 -0500" channel="custom.PAY.PER.VIEW.PPV.B.03">
+    <title>6:00 AM &lt;t:1798650000:t&gt; (12:00 ET) Six Kings Slam</title>
+    <category>Sports</category>
+    <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
+  </programme>
+  <programme start="20261230120000 -0500" stop="20261231000000 -0500" channel="custom.PAY.PER.VIEW.PPV.D.01">
+    <title>6:00 AM &lt;t:1798639200:t&gt; (09:00 ET) Tulsa Shootout</title>
     <category>Sports</category>
     <desc>Zulip #pay-per-view • PAY PER VIEW</desc>
   </programme>
@@ -16346,6 +16393,46 @@
     <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
   </programme>
   <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.09">
+    <title>1:00 AM &lt;t:1798659900:t&gt; (19:45 UTC) Aston Villa vs Liverpool: Performance View</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.01">
+    <title>1:00 AM &lt;t:1798653300:t&gt; (17:55 UTC) Man Utd vs Sunderland</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.02">
+    <title>1:00 AM &lt;t:1798653300:t&gt; (17:55 UTC) Coventry vs Brentford</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.03">
+    <title>1:00 AM &lt;t:1798653300:t&gt; (17:55 UTC) Crystal Palace vs Bournemouth</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.04">
+    <title>1:00 AM &lt;t:1798653300:t&gt; (17:55 UTC) Newcastle vs Nott&#x27;m Forest</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.05">
+    <title>1:00 AM &lt;t:1798656900:t&gt; (18:55 UTC) Ipswich vs Chelsea</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.06">
+    <title>1:00 AM &lt;t:1798653300:t&gt; (17:55 UTC) Fulham vs Arsenal</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.07">
+    <title>1:00 AM &lt;t:1798653300:t&gt; (17:55 UTC) Aston Villa vs Liverpool</title>
+    <category>Sports</category>
+    <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="custom.SKY.SPORTS.SKY.SPORTS.B.08">
     <title>1:00 AM &lt;t:1798659900:t&gt; (19:45 UTC) Aston Villa vs Liverpool: Performance View</title>
     <category>Sports</category>
     <desc>Zulip #sky-sports-plus • SKY SPORTS+</desc>
