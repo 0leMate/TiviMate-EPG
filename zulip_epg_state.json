@@ -112,99 +112,51 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798639200:t> (09:00 ET) CBS Sports HQ: Morning Boxscore",
+          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) CBS Sports HQ: Morning Boxscore",
           "slot": "PARAMOUNT 001",
           "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798639200:t> (09:00 ET) CBS Sports HQ: Morning Boxscore"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798729200:t> (10:00 ET) CBS Sports HQ: Morning Boxscore"
         },
         {
-          "display_title": "6:00 AM <t:1798646400:t> (11:00 ET) CBS Sports HQ: What 2 Watch",
+          "display_title": "6:00 AM <t:1798732800:t> (11:00 ET) CBS Sports HQ: HQ Gameday Scoreboard",
           "slot": "PARAMOUNT 002",
           "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798646400:t> (11:00 ET) CBS Sports HQ: What 2 Watch"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798732800:t> (11:00 ET) CBS Sports HQ: HQ Gameday Scoreboard"
         },
         {
-          "display_title": "6:00 AM <t:1798650000:t> (12:00 ET) CBS Sports HQ: Just Football",
+          "display_title": "6:00 AM <t:1798740000:t> (13:00 ET) CBS Sports HQ: College Football Pregame",
           "slot": "PARAMOUNT 003",
           "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798650000:t> (12:00 ET) CBS Sports HQ: Just Football"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798740000:t> (13:00 ET) CBS Sports HQ: College Football Pregame"
         },
         {
-          "display_title": "6:00 AM <t:1798657200:t> (14:00 ET) CBS Sports HQ: Trending Now",
+          "display_title": "6:00 AM <t:1798743600:t> (14:00 ET) CBS Sports HQ: Scoreboard & Highlights",
           "slot": "PARAMOUNT 004",
           "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798657200:t> (14:00 ET) CBS Sports HQ: Trending Now"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798743600:t> (14:00 ET) CBS Sports HQ: Scoreboard & Highlights"
         },
         {
-          "display_title": "6:00 AM <t:1798659600:t> (14:40 ET) Scottish Professional Football League: Dundee United vs Celtic",
+          "display_title": "6:00 AM <t:1798758000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
           "slot": "PARAMOUNT 005",
           "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798659600:t> (14:40 ET) Scottish Professional Football League: Dundee United vs Celtic"
-        },
-        {
-          "display_title": "6:00 AM <t:1798660800:t> (15:00 ET) CBS Sports HQ: This Just In",
-          "slot": "PARAMOUNT 006",
-          "slot_norm": "PARAMOUNT 6",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798660800:t> (15:00 ET) CBS Sports HQ: This Just In"
-        },
-        {
-          "display_title": "6:00 AM <t:1798664400:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight",
-          "slot": "PARAMOUNT 007",
-          "slot_norm": "PARAMOUNT 7",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798664400:t> (16:00 ET) CBS Sports HQ: CBS Sports HQ Spotlight"
-        },
-        {
-          "display_title": "6:00 AM <t:1798671600:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
-          "slot": "PARAMOUNT 008",
-          "slot_norm": "PARAMOUNT 8",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798671600:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
-        },
-        {
-          "display_title": "6:00 AM <t:1798675200:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 009",
-          "slot_norm": "PARAMOUNT 9",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798675200:t> (19:00 ET) CBS Sports HQ: Scoreboard & Highlights"
-        },
-        {
-          "display_title": "6:00 AM <t:1798659600:t> (14:40 ET) Dundee United vs Celtic",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798659600:t> (14:40 ET) Dundee United vs Celtic"
-        },
-        {
-          "display_title": "6:00 AM <t:1798659600:t> (14:40 ET) Scottish Professional Football League: Dundee United vs Celtic",
-          "slot": "PARAMOUNT C 01",
-          "slot_norm": "PARAMOUNT C 1",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798659600:t> (14:40 ET) Scottish Professional Football League: Dundee United vs Celtic"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798758000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 656976880,
-      "message_timestamp": 1798664450,
+      "message_id": 657378887,
+      "message_timestamp": 1798731082,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-31T01:10:00.526165+00:00"
+      "updated_at": "2026-12-31T17:58:35.378723+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -264,13 +216,53 @@
           "start": "2026-12-31T12:00:00-05:00",
           "stop": "2027-01-01T00:00:00-05:00",
           "title": "<t:1798736400:t> (12:00 ET) Six Kings Slam"
+        },
+        {
+          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) Dick Clarks New Yearâ€™s Rockin Eve with Ryan Seacrest",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798765200:t> (20:00 ET) Dick Clarks New Yearâ€™s Rockin Eve with Ryan Seacrest"
+        },
+        {
+          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) New Years Eve Live Nashvilleâ€™s Big Bash",
+          "slot": "PPV D 02",
+          "slot_norm": "PPV D 2",
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798765200:t> (20:00 ET) New Years Eve Live Nashvilleâ€™s Big Bash"
+        },
+        {
+          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) CNNâ€™s New Yearâ€™s Eve Live with Anderson Cooper and Andy Cohen",
+          "slot": "PPV D 03",
+          "slot_norm": "PPV D 3",
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798765200:t> (20:00 ET) CNNâ€™s New Yearâ€™s Eve Live with Anderson Cooper and Andy Cohen"
+        },
+        {
+          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) Tulsa Shootout",
+          "slot": "PPV D 04",
+          "slot_norm": "PPV D 4",
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798729200:t> (10:00 ET) Tulsa Shootout"
+        },
+        {
+          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) GCW Til Infinity",
+          "slot": "PPV D 05",
+          "slot_norm": "PPV D 5",
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798765200:t> (20:00 ET) GCW Til Infinity"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 657145431,
-      "message_timestamp": 1798693257,
+      "message_id": 657378879,
+      "message_timestamp": 1798731080,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-31T09:38:11.673235+00:00"
+      "updated_at": "2026-12-31T17:58:35.769169+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -488,59 +480,123 @@
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27",
+          "display_title": "2:00 PM <t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027",
+          "slot": "AU STAN 001",
+          "slot_norm": "AU STAN 1",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027",
+          "slot": "AU STAN 002",
+          "slot_norm": "AU STAN 2",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027",
+          "slot": "AU STAN 003",
+          "slot_norm": "AU STAN 3",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027",
+          "slot": "AU STAN 004",
+          "slot_norm": "AU STAN 4",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027",
+          "slot": "AU STAN 005",
+          "slot_norm": "AU STAN 5",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027",
+          "slot": "AU STAN 006",
+          "slot_norm": "AU STAN 6",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027",
+          "slot": "AU STAN 007",
+          "slot_norm": "AU STAN 7",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027",
+          "slot": "AU STAN B 001",
+          "slot_norm": "AU STAN B 1",
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027",
           "slot": "AU STAN B 002",
           "slot_norm": "AU STAN B 2",
-          "start": "2026-12-30T12:00:00+11:00",
-          "stop": "2026-12-31T00:00:00+11:00",
-          "title": "<t:1798552800:t> (01:00 AEDT) Men\\`s Elite: Besançon UCI Cyclocross World Cup 2026/27"
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027",
+          "display_title": "2:00 PM <t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027",
           "slot": "AU STAN B 003",
           "slot_norm": "AU STAN B 3",
-          "start": "2026-12-30T12:00:00+11:00",
-          "stop": "2026-12-31T00:00:00+11:00",
-          "title": "<t:1798569000:t> (05:30 AEDT) Tottenham Hotspur vs Brighton & Hove Albion Premier League Matchweek 18 2026/2027"
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798572000:t> (06:20 AEDT) Hull City vs Leeds United Premier League Matchweek 18 2026/2027",
+          "display_title": "2:00 PM <t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027",
           "slot": "AU STAN B 004",
           "slot_norm": "AU STAN B 4",
-          "start": "2026-12-30T12:00:00+11:00",
-          "stop": "2026-12-31T00:00:00+11:00",
-          "title": "<t:1798572000:t> (06:20 AEDT) Hull City vs Leeds United Premier League Matchweek 18 2026/2027"
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798574700:t> (07:05 AEDT) Everton vs Manchester City Premier League Matchweek 18 2026/2027",
+          "display_title": "2:00 PM <t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027",
           "slot": "AU STAN B 005",
           "slot_norm": "AU STAN B 5",
-          "start": "2026-12-30T12:00:00+11:00",
-          "stop": "2026-12-31T00:00:00+11:00",
-          "title": "<t:1798574700:t> (07:05 AEDT) Everton vs Manchester City Premier League Matchweek 18 2026/2027"
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798585200:t> (10:00 AEDT) Morning Show: Day 5 • Sydney Hobart 2026",
+          "display_title": "2:00 PM <t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027",
           "slot": "AU STAN B 006",
           "slot_norm": "AU STAN B 6",
-          "start": "2026-12-30T12:00:00+11:00",
-          "stop": "2026-12-31T00:00:00+11:00",
-          "title": "<t:1798585200:t> (10:00 AEDT) Morning Show: Day 5 • Sydney Hobart 2026"
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798606800:t> (16:00 AEDT) Afternoon Show: Day 5 • Sydney Hobart 2026",
+          "display_title": "2:00 PM <t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027",
           "slot": "AU STAN B 007",
           "slot_norm": "AU STAN B 7",
-          "start": "2026-12-30T12:00:00+11:00",
-          "stop": "2026-12-31T00:00:00+11:00",
-          "title": "<t:1798606800:t> (16:00 AEDT) Afternoon Show: Day 5 • Sydney Hobart 2026"
+          "start": "2027-01-01T12:00:00+11:00",
+          "stop": "2027-01-02T00:00:00+11:00",
+          "title": "<t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 656733394,
-      "message_timestamp": 1798626650,
+      "message_id": 657324708,
+      "message_timestamp": 1798722053,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-30T12:02:49.872481+00:00"
+      "updated_at": "2026-12-31T17:58:36.838500+00:00"
     }
   },
   "version": 1
