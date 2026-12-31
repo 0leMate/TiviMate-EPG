@@ -210,59 +210,67 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798639200:t> (09:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) Tulsa Shootout",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798639200:t> (09:00 ET) Tulsa Shootout"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798729200:t> (10:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798689600:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+          "display_title": "6:00 AM <t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
           "slot": "PPV 02",
           "slot_norm": "PPV 2",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798689600:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
         },
         {
-          "display_title": "6:00 AM <t:1798650000:t> (12:00 ET) Six Kings Slam",
+          "display_title": "6:00 AM <t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
           "slot": "PPV 03",
           "slot_norm": "PPV 3",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798650000:t> (12:00 ET) Six Kings Slam"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
         },
         {
-          "display_title": "6:00 AM <t:1798639200:t> (09:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+          "slot": "PPV 05",
+          "slot_norm": "PPV 5",
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
+        },
+        {
+          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) Tulsa Shootout",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798639200:t> (09:00 ET) Tulsa Shootout"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798729200:t> (10:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798650000:t> (12:00 ET) Six Kings Slam",
+          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) GCW Til Infinity 2026",
+          "slot": "PPV B 02",
+          "slot_norm": "PPV B 2",
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798765200:t> (20:00 ET) GCW Til Infinity 2026"
+        },
+        {
+          "display_title": "6:00 AM <t:1798736400:t> (12:00 ET) Six Kings Slam",
           "slot": "PPV B 03",
           "slot_norm": "PPV B 3",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798650000:t> (12:00 ET) Six Kings Slam"
-        },
-        {
-          "display_title": "6:00 AM <t:1798639200:t> (09:00 ET) Tulsa Shootout",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-30T12:00:00-05:00",
-          "stop": "2026-12-31T00:00:00-05:00",
-          "title": "<t:1798639200:t> (09:00 ET) Tulsa Shootout"
+          "start": "2026-12-31T12:00:00-05:00",
+          "stop": "2027-01-01T00:00:00-05:00",
+          "title": "<t:1798736400:t> (12:00 ET) Six Kings Slam"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 657060999,
-      "message_timestamp": 1798678872,
+      "message_id": 657145431,
+      "message_timestamp": 1798693257,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-31T01:10:00.942614+00:00"
+      "updated_at": "2026-12-31T09:38:11.673235+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
