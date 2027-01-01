@@ -112,62 +112,6 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798806000:t> (07:20 ET) Millwall vs Wolves",
-          "slot": "PARAMOUNT B 001",
-          "slot_norm": "PARAMOUNT B 1",
-          "start": "2027-01-01T12:00:00-05:00",
-          "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798806000:t> (07:20 ET) Millwall vs Wolves"
-        },
-        {
-          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Wrexham vs Bolton Wanderers",
-          "slot": "PARAMOUNT B 002",
-          "slot_norm": "PARAMOUNT B 2",
-          "start": "2027-01-01T12:00:00-05:00",
-          "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798813800:t> (09:30 ET) Wrexham vs Bolton Wanderers"
-        },
-        {
-          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Middlesbrough vs Preston North End",
-          "slot": "PARAMOUNT B 003",
-          "slot_norm": "PARAMOUNT B 3",
-          "start": "2027-01-01T12:00:00-05:00",
-          "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798813800:t> (09:30 ET) Middlesbrough vs Preston North End"
-        },
-        {
-          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Accrington Stanley vs Shrewsbury Town",
-          "slot": "PARAMOUNT B 004",
-          "slot_norm": "PARAMOUNT B 4",
-          "start": "2027-01-01T12:00:00-05:00",
-          "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798813800:t> (09:30 ET) Accrington Stanley vs Shrewsbury Town"
-        },
-        {
-          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Bristol City vs West Ham United",
-          "slot": "PARAMOUNT B 005",
-          "slot_norm": "PARAMOUNT B 5",
-          "start": "2027-01-01T12:00:00-05:00",
-          "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798813800:t> (09:30 ET) Bristol City vs West Ham United"
-        },
-        {
-          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Birmingham City vs Portsmouth",
-          "slot": "PARAMOUNT B 006",
-          "slot_norm": "PARAMOUNT B 6",
-          "start": "2027-01-01T12:00:00-05:00",
-          "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798813800:t> (09:30 ET) Birmingham City vs Portsmouth"
-        },
-        {
-          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) West Bromwich Albion vs Stoke City",
-          "slot": "PARAMOUNT B 007",
-          "slot_norm": "PARAMOUNT B 7",
-          "start": "2027-01-01T12:00:00-05:00",
-          "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798813800:t> (09:30 ET) West Bromwich Albion vs Stoke City"
-        },
-        {
           "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Sheffield Wednesday vs Huddersfield Town",
           "slot": "PARAMOUNT B 008",
           "slot_norm": "PARAMOUNT B 8",
@@ -190,13 +134,93 @@
           "start": "2027-01-01T12:00:00-05:00",
           "stop": "2027-01-02T00:00:00-05:00",
           "title": "<t:1798822800:t> (12:00 ET) Burnley vs Sheffield United"
+        },
+        {
+          "display_title": "6:00 AM <t:1798806000:t> (07:20 ET) English Football League: Millwall vs Wolves",
+          "slot": "PARAMOUNT C 01",
+          "slot_norm": "PARAMOUNT C 1",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798806000:t> (07:20 ET) English Football League: Millwall vs Wolves"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: Wrexham vs Bolton Wanderers",
+          "slot": "PARAMOUNT C 02",
+          "slot_norm": "PARAMOUNT C 2",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: Wrexham vs Bolton Wanderers"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: Middlesbrough vs Preston North End",
+          "slot": "PARAMOUNT C 03",
+          "slot_norm": "PARAMOUNT C 3",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: Middlesbrough vs Preston North End"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: Accrington Stanley vs Shrewsbury Town",
+          "slot": "PARAMOUNT C 04",
+          "slot_norm": "PARAMOUNT C 4",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: Accrington Stanley vs Shrewsbury Town"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: Bristol City vs West Ham United",
+          "slot": "PARAMOUNT C 05",
+          "slot_norm": "PARAMOUNT C 5",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: Bristol City vs West Ham United"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: Birmingham City vs Portsmouth",
+          "slot": "PARAMOUNT C 06",
+          "slot_norm": "PARAMOUNT C 6",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: Birmingham City vs Portsmouth"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: West Bromwich Albion vs Stoke City",
+          "slot": "PARAMOUNT C 07",
+          "slot_norm": "PARAMOUNT C 7",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: West Bromwich Albion vs Stoke City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: Sheffield Wednesday vs Huddersfield Town",
+          "slot": "PARAMOUNT C 08",
+          "slot_norm": "PARAMOUNT C 8",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: Sheffield Wednesday vs Huddersfield Town"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) English Football League: The Golazo Show",
+          "slot": "PARAMOUNT C 09",
+          "slot_norm": "PARAMOUNT C 9",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) English Football League: The Golazo Show"
+        },
+        {
+          "display_title": "6:00 AM <t:1798822800:t> (12:00 ET) English Football League: Burnley vs Sheffield United",
+          "slot": "PARAMOUNT C 10",
+          "slot_norm": "PARAMOUNT C 10",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798822800:t> (12:00 ET) English Football League: Burnley vs Sheffield United"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 657645976,
-      "message_timestamp": 1798779686,
+      "message_id": 657835682,
+      "message_timestamp": 1798815654,
       "timezone": "America/New_York",
-      "updated_at": "2027-01-01T07:20:42.201624+00:00"
+      "updated_at": "2027-01-01T16:49:37.077655+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
@@ -242,19 +266,35 @@
           "title": "<t:1798815600:t> (10:00 ET) Tulsa Shootout"
         },
         {
+          "display_title": "6:00 AM <t:1798819200:t> (11:00 ET) Mummers Parade",
+          "slot": "PPV B 02",
+          "slot_norm": "PPV B 2",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798819200:t> (11:00 ET) Mummers Parade"
+        },
+        {
           "display_title": "6:00 AM <t:1798822800:t> (12:00 ET) Six Kings Slam",
           "slot": "PPV B 03",
           "slot_norm": "PPV B 3",
           "start": "2027-01-01T12:00:00-05:00",
           "stop": "2027-01-02T00:00:00-05:00",
           "title": "<t:1798822800:t> (12:00 ET) Six Kings Slam"
+        },
+        {
+          "display_title": "6:00 AM <t:1798815600:t> (10:00 ET) Tulsa Shootout",
+          "slot": "PPV D 01",
+          "slot_norm": "PPV D 1",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798815600:t> (10:00 ET) Tulsa Shootout"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 657645915,
-      "message_timestamp": 1798779676,
+      "message_id": 657845893,
+      "message_timestamp": 1798817434,
       "timezone": "America/New_York",
-      "updated_at": "2027-01-01T07:20:42.279370+00:00"
+      "updated_at": "2027-01-01T16:49:37.149607+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
@@ -390,205 +430,245 @@
       "channel": "sky-sports-plus",
       "events": [
         {
-          "display_title": "1:00 AM <t:1798617900:t> (08:05 UTC) Big Bash League Perth Scorchers vs Sydney Thunder",
-          "slot": "SKY SPORTS+ 01",
-          "slot_norm": "SKY SPORTS+ 1",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798617900:t> (08:05 UTC) Big Bash League Perth Scorchers vs Sydney Thunder"
+          "display_title": "1:00 AM <t:1798814700:t> (14:45 UTC) Sky Bet League Two Grimsby vs Tranmere",
+          "slot": "SKY SPORTS+ 23",
+          "slot_norm": "SKY SPORTS+ 23",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798814700:t> (14:45 UTC) Sky Bet League Two Grimsby vs Tranmere"
         },
         {
-          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Premier League Coventry vs Brentford",
-          "slot": "SKY SPORTS+ 02",
-          "slot_norm": "SKY SPORTS+ 2",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798653300:t> (17:55 UTC) Premier League Coventry vs Brentford"
+          "display_title": "1:00 AM <t:1798814700:t> (14:45 UTC) Sky Bet League Two Newport vs Barnet",
+          "slot": "SKY SPORTS+ 24",
+          "slot_norm": "SKY SPORTS+ 24",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798814700:t> (14:45 UTC) Sky Bet League Two Newport vs Barnet"
         },
         {
-          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Premier League Crystal Palace vs Bournemouth",
-          "slot": "SKY SPORTS+ 03",
-          "slot_norm": "SKY SPORTS+ 3",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798653300:t> (17:55 UTC) Premier League Crystal Palace vs Bournemouth"
+          "display_title": "1:00 AM <t:1798814700:t> (14:45 UTC) Sky Bet League Two Port Vale vs Fleetwood",
+          "slot": "SKY SPORTS+ 25",
+          "slot_norm": "SKY SPORTS+ 25",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798814700:t> (14:45 UTC) Sky Bet League Two Port Vale vs Fleetwood"
         },
         {
-          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Premier League Fulham vs Arsenal",
-          "slot": "SKY SPORTS+ 04",
-          "slot_norm": "SKY SPORTS+ 4",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798653300:t> (17:55 UTC) Premier League Fulham vs Arsenal"
+          "display_title": "1:00 AM <t:1798814700:t> (14:45 UTC) Sky Bet League Two Rochdale vs Chesterfield",
+          "slot": "SKY SPORTS+ 26",
+          "slot_norm": "SKY SPORTS+ 26",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798814700:t> (14:45 UTC) Sky Bet League Two Rochdale vs Chesterfield"
         },
         {
-          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Premier League Man Utd vs Sunderland",
-          "slot": "SKY SPORTS+ 05",
-          "slot_norm": "SKY SPORTS+ 5",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798653300:t> (17:55 UTC) Premier League Man Utd vs Sunderland"
+          "display_title": "1:00 AM <t:1798814700:t> (14:45 UTC) Sky Bet League Two Swindon vs Crawley",
+          "slot": "SKY SPORTS+ 27",
+          "slot_norm": "SKY SPORTS+ 27",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798814700:t> (14:45 UTC) Sky Bet League Two Swindon vs Crawley"
         },
         {
-          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Premier League Newcastle vs Nott'm Forest",
-          "slot": "SKY SPORTS+ 06",
-          "slot_norm": "SKY SPORTS+ 6",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798653300:t> (17:55 UTC) Premier League Newcastle vs Nott'm Forest"
+          "display_title": "1:00 AM <t:1798814700:t> (14:45 UTC) Sky Bet League Two Walsall vs Cheltenham",
+          "slot": "SKY SPORTS+ 28",
+          "slot_norm": "SKY SPORTS+ 28",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798814700:t> (14:45 UTC) Sky Bet League Two Walsall vs Cheltenham"
         },
         {
-          "display_title": "1:00 AM <t:1798653300:t> (17:55 UTC) Premier League Aston Villa vs Liverpool",
-          "slot": "SKY SPORTS+ 07",
-          "slot_norm": "SKY SPORTS+ 7",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798653300:t> (17:55 UTC) Premier League Aston Villa vs Liverpool"
+          "display_title": "1:00 AM <t:1798814700:t> (14:45 UTC) Sky Bet League Two York vs Salford",
+          "slot": "SKY SPORTS+ 29",
+          "slot_norm": "SKY SPORTS+ 29",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798814700:t> (14:45 UTC) Sky Bet League Two York vs Salford"
         },
         {
-          "display_title": "1:00 AM <t:1798656900:t> (18:55 UTC) Premier League Ipswich vs Chelsea",
-          "slot": "SKY SPORTS+ 08",
-          "slot_norm": "SKY SPORTS+ 8",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798656900:t> (18:55 UTC) Premier League Ipswich vs Chelsea"
+          "display_title": "1:00 AM <t:1798831500:t> (19:25 UTC) Premier League Leeds vs Everton",
+          "slot": "SKY SPORTS+ 30",
+          "slot_norm": "SKY SPORTS+ 30",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798831500:t> (19:25 UTC) Premier League Leeds vs Everton"
         },
         {
-          "display_title": "1:00 AM <t:1798659900:t> (19:45 UTC) Aston Villa vs Liverpool: Performance View",
-          "slot": "SKY SPORTS+ 09",
-          "slot_norm": "SKY SPORTS+ 9",
-          "start": "2026-12-30T12:00:00+00:00",
-          "stop": "2026-12-31T00:00:00+00:00",
-          "title": "<t:1798659900:t> (19:45 UTC) Aston Villa vs Liverpool: Performance View"
+          "display_title": "1:00 AM <t:1798845900:t> (23:25 UTC) Tennis United Cup D. Parry vs E. Raducanu",
+          "slot": "SKY SPORTS+ 31",
+          "slot_norm": "SKY SPORTS+ 31",
+          "start": "2027-01-01T12:00:00+00:00",
+          "stop": "2027-01-02T00:00:00+00:00",
+          "title": "<t:1798845900:t> (23:25 UTC) Tennis United Cup D. Parry vs E. Raducanu"
         }
       ],
       "group": "SKY SPORTS+",
-      "message_id": 657020089,
-      "message_timestamp": 1798671677,
+      "message_id": 657785542,
+      "message_timestamp": 1798806659,
       "timezone": "Europe/London",
-      "updated_at": "2026-12-31T01:10:01.694176+00:00"
+      "updated_at": "2027-01-01T16:49:37.261023+00:00"
     },
     "stan-sport": {
       "channel": "stan-sport",
       "events": [
         {
-          "display_title": "2:00 PM <t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027",
-          "slot": "AU STAN 001",
-          "slot_norm": "AU STAN 1",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027",
-          "slot": "AU STAN 002",
-          "slot_norm": "AU STAN 2",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027",
-          "slot": "AU STAN 003",
-          "slot_norm": "AU STAN 3",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027"
-        },
-        {
-          "display_title": "2:00 PM <t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027",
+          "display_title": "2:00 PM <t:1798831800:t> (06:30 AEDT) Leeds United vs Everton Premier League Matchweek 19 2026/2027",
           "slot": "AU STAN 004",
           "slot_norm": "AU STAN 4",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027"
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798831800:t> (06:30 AEDT) Leeds United vs Everton Premier League Matchweek 19 2026/2027"
         },
         {
-          "display_title": "2:00 PM <t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027",
+          "display_title": "2:00 PM <t:1798832400:t> (06:40 AEDT) Gloucester vs Bristol PREM Rugby Round 9 2026/27",
           "slot": "AU STAN 005",
           "slot_norm": "AU STAN 5",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027"
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798832400:t> (06:40 AEDT) Gloucester vs Bristol PREM Rugby Round 9 2026/27"
         },
         {
-          "display_title": "2:00 PM <t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027",
+          "display_title": "2:00 PM <t:1798845600:t> (10:20 AEDT) Parry vs Raducanu Group D United Cup 2027",
           "slot": "AU STAN 006",
           "slot_norm": "AU STAN 6",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027"
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798845600:t> (10:20 AEDT) Parry vs Raducanu Group D United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027",
+          "display_title": "2:00 PM <t:1798851600:t> (12:00 AEDT) Fils vs Fery Group D United Cup 2027",
           "slot": "AU STAN 007",
           "slot_norm": "AU STAN 7",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027"
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798851600:t> (12:00 AEDT) Fils vs Fery Group D United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027",
-          "slot": "AU STAN B 001",
-          "slot_norm": "AU STAN B 1",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798767000:t> (12:30 AEDT) Day 1 Channel United Cup 2027"
+          "display_title": "2:00 PM <t:1798854600:t> (12:50 AEDT) Cocciaretto vs Tauson Group C United Cup 2027",
+          "slot": "AU STAN 008",
+          "slot_norm": "AU STAN 8",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798854600:t> (12:50 AEDT) Cocciaretto vs Tauson Group C United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027",
-          "slot": "AU STAN B 002",
-          "slot_norm": "AU STAN B 2",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798768200:t> (12:50 AEDT) Prizmic vs Shevchenko Group A United Cup 2027"
+          "display_title": "2:00 PM <t:1798857000:t> (13:30 AEDT) Jeanjean/Guinard vs Nicholls/Skupski Group D United Cup 2027",
+          "slot": "AU STAN 009",
+          "slot_norm": "AU STAN 9",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798857000:t> (13:30 AEDT) Jeanjean/Guinard vs Nicholls/Skupski Group D United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027",
-          "slot": "AU STAN B 003",
-          "slot_norm": "AU STAN B 3",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798774200:t> (14:30 AEDT) Vekic vs Putintseva Group A United Cup 2027"
+          "display_title": "2:00 PM <t:1798860600:t> (14:30 AEDT) Cobolli vs Rune Group C United Cup 2027",
+          "slot": "AU STAN 010",
+          "slot_norm": "AU STAN 10",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798860600:t> (14:30 AEDT) Cobolli vs Rune Group C United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027",
-          "slot": "AU STAN B 004",
-          "slot_norm": "AU STAN B 4",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798779600:t> (16:00 AEDT) TBD vs TBD Group A United Cup 2027"
+          "display_title": "2:00 PM <t:1798866000:t> (16:00 AEDT) Moratelli/Pellegrino vs Tauson/Rune Group C United Cup 2027",
+          "slot": "AU STAN 011",
+          "slot_norm": "AU STAN 11",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798866000:t> (16:00 AEDT) Moratelli/Pellegrino vs Tauson/Rune Group C United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027",
-          "slot": "AU STAN B 005",
-          "slot_norm": "AU STAN B 5",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798794000:t> (20:00 AEDT) Chwalinska vs Bencic Group E United Cup 2027"
+          "display_title": "2:00 PM <t:1798870800:t> (17:20 AEDT) Noskova vs Sakkari Group B United Cup 2027",
+          "slot": "AU STAN 012",
+          "slot_norm": "AU STAN 12",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798870800:t> (17:20 AEDT) Noskova vs Sakkari Group B United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027",
-          "slot": "AU STAN B 006",
-          "slot_norm": "AU STAN B 6",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798799400:t> (21:30 AEDT) Hurkacz vs Kym Group E United Cup 2027"
+          "display_title": "2:00 PM <t:1798876800:t> (19:00 AEDT) Lehecka vs Tsitsipas Group B United Cup 2027",
+          "slot": "AU STAN 013",
+          "slot_norm": "AU STAN 13",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798876800:t> (19:00 AEDT) Lehecka vs Tsitsipas Group B United Cup 2027"
         },
         {
-          "display_title": "2:00 PM <t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027",
-          "slot": "AU STAN B 007",
-          "slot_norm": "AU STAN B 7",
-          "start": "2027-01-01T12:00:00+11:00",
-          "stop": "2027-01-02T00:00:00+11:00",
-          "title": "<t:1798804800:t> (23:00 AEDT) TBD vs TBD Group E United Cup 2027"
+          "display_title": "2:00 PM <t:1798880400:t> (20:00 AEDT) Gauff vs Putintseva Group A United Cup 2027",
+          "slot": "AU STAN 014",
+          "slot_norm": "AU STAN 14",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798880400:t> (20:00 AEDT) Gauff vs Putintseva Group A United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798882200:t> (20:30 AEDT) Maleckova/Nouza vs Sakkari/Tsitsipas Group B United Cup 2027",
+          "slot": "AU STAN 015",
+          "slot_norm": "AU STAN 15",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798882200:t> (20:30 AEDT) Maleckova/Nouza vs Sakkari/Tsitsipas Group B United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798885800:t> (21:30 AEDT) Shelton vs Shevchenko Group A United Cup 2027",
+          "slot": "AU STAN 016",
+          "slot_norm": "AU STAN 16",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798885800:t> (21:30 AEDT) Shelton vs Shevchenko Group A United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798889400:t> (22:30 AEDT) Brighton & Hove Albion vs Manchester United Premier League Matchweek 19 2026/2027",
+          "slot": "AU STAN 017",
+          "slot_norm": "AU STAN 17",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798889400:t> (22:30 AEDT) Brighton & Hove Albion vs Manchester United Premier League Matchweek 19 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798891200:t> (23:00 AEDT) Gauff/Harrison vs Kulambayeva/Popko Group A United Cup 2027",
+          "slot": "AU STAN 018",
+          "slot_norm": "AU STAN 18",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798891200:t> (23:00 AEDT) Gauff/Harrison vs Kulambayeva/Popko Group A United Cup 2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798892400:t> (23:20 AEDT) • Brighton & Hove Albion vs Manchester United Premier League Matchweek 19 2026/2027",
+          "slot": "AU STAN 019",
+          "slot_norm": "AU STAN 19",
+          "start": "2027-01-02T12:00:00+11:00",
+          "stop": "2027-01-03T00:00:00+11:00",
+          "title": "<t:1798892400:t> (23:20 AEDT) • Brighton & Hove Albion vs Manchester United Premier League Matchweek 19 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798901400:t> (01:50 AEDT) Liverpool vs Coventry City Premier League Matchweek 19 2026/2027",
+          "slot": "AU STAN 020",
+          "slot_norm": "AU STAN 20",
+          "start": "2027-01-03T12:00:00+11:00",
+          "stop": "2027-01-04T00:00:00+11:00",
+          "title": "<t:1798901400:t> (01:50 AEDT) Liverpool vs Coventry City Premier League Matchweek 19 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798901400:t> (01:50 AEDT) Arsenal vs Ipswich Town Premier League Matchweek 19 2026/2027",
+          "slot": "AU STAN 021",
+          "slot_norm": "AU STAN 21",
+          "start": "2027-01-03T12:00:00+11:00",
+          "stop": "2027-01-04T00:00:00+11:00",
+          "title": "<t:1798901400:t> (01:50 AEDT) Arsenal vs Ipswich Town Premier League Matchweek 19 2026/2027"
+        },
+        {
+          "display_title": "2:00 PM <t:1798901400:t> (01:50 AEDT) Sunderland vs Hull City Premier League Matchweek 19 2026/2027",
+          "slot": "AU STAN 022",
+          "slot_norm": "AU STAN 22",
+          "start": "2027-01-03T12:00:00+11:00",
+          "stop": "2027-01-04T00:00:00+11:00",
+          "title": "<t:1798901400:t> (01:50 AEDT) Sunderland vs Hull City Premier League Matchweek 19 2026/2027"
         }
       ],
       "group": "AU STAN",
-      "message_id": 657324708,
-      "message_timestamp": 1798722053,
+      "message_id": 657795750,
+      "message_timestamp": 1798808494,
       "timezone": "Australia/Sydney",
-      "updated_at": "2026-12-31T17:58:36.838500+00:00"
+      "updated_at": "2027-01-01T16:49:37.357267+00:00"
     }
   },
   "version": 1
