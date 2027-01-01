@@ -112,157 +112,149 @@
       "channel": "paramount",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) CBS Sports HQ: Morning Boxscore",
-          "slot": "PARAMOUNT 001",
-          "slot_norm": "PARAMOUNT 1",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798729200:t> (10:00 ET) CBS Sports HQ: Morning Boxscore"
+          "display_title": "6:00 AM <t:1798806000:t> (07:20 ET) Millwall vs Wolves",
+          "slot": "PARAMOUNT B 001",
+          "slot_norm": "PARAMOUNT B 1",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798806000:t> (07:20 ET) Millwall vs Wolves"
         },
         {
-          "display_title": "6:00 AM <t:1798732800:t> (11:00 ET) CBS Sports HQ: HQ Gameday Scoreboard",
-          "slot": "PARAMOUNT 002",
-          "slot_norm": "PARAMOUNT 2",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798732800:t> (11:00 ET) CBS Sports HQ: HQ Gameday Scoreboard"
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Wrexham vs Bolton Wanderers",
+          "slot": "PARAMOUNT B 002",
+          "slot_norm": "PARAMOUNT B 2",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) Wrexham vs Bolton Wanderers"
         },
         {
-          "display_title": "6:00 AM <t:1798740000:t> (13:00 ET) CBS Sports HQ: College Football Pregame",
-          "slot": "PARAMOUNT 003",
-          "slot_norm": "PARAMOUNT 3",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798740000:t> (13:00 ET) CBS Sports HQ: College Football Pregame"
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Middlesbrough vs Preston North End",
+          "slot": "PARAMOUNT B 003",
+          "slot_norm": "PARAMOUNT B 3",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) Middlesbrough vs Preston North End"
         },
         {
-          "display_title": "6:00 AM <t:1798743600:t> (14:00 ET) CBS Sports HQ: Scoreboard & Highlights",
-          "slot": "PARAMOUNT 004",
-          "slot_norm": "PARAMOUNT 4",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798743600:t> (14:00 ET) CBS Sports HQ: Scoreboard & Highlights"
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Accrington Stanley vs Shrewsbury Town",
+          "slot": "PARAMOUNT B 004",
+          "slot_norm": "PARAMOUNT B 4",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) Accrington Stanley vs Shrewsbury Town"
         },
         {
-          "display_title": "6:00 AM <t:1798758000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE",
-          "slot": "PARAMOUNT 005",
-          "slot_norm": "PARAMOUNT 5",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798758000:t> (18:00 ET) CBS Sports HQ: Primetime Pregame LIVE"
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Bristol City vs West Ham United",
+          "slot": "PARAMOUNT B 005",
+          "slot_norm": "PARAMOUNT B 5",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) Bristol City vs West Ham United"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Birmingham City vs Portsmouth",
+          "slot": "PARAMOUNT B 006",
+          "slot_norm": "PARAMOUNT B 6",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) Birmingham City vs Portsmouth"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) West Bromwich Albion vs Stoke City",
+          "slot": "PARAMOUNT B 007",
+          "slot_norm": "PARAMOUNT B 7",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) West Bromwich Albion vs Stoke City"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) Sheffield Wednesday vs Huddersfield Town",
+          "slot": "PARAMOUNT B 008",
+          "slot_norm": "PARAMOUNT B 8",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) Sheffield Wednesday vs Huddersfield Town"
+        },
+        {
+          "display_title": "6:00 AM <t:1798813800:t> (09:30 ET) The Golazo Show",
+          "slot": "PARAMOUNT B 009",
+          "slot_norm": "PARAMOUNT B 9",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798813800:t> (09:30 ET) The Golazo Show"
+        },
+        {
+          "display_title": "6:00 AM <t:1798822800:t> (12:00 ET) Burnley vs Sheffield United",
+          "slot": "PARAMOUNT B 010",
+          "slot_norm": "PARAMOUNT B 10",
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798822800:t> (12:00 ET) Burnley vs Sheffield United"
         }
       ],
       "group": "US PARAMOUNT",
-      "message_id": 657378887,
-      "message_timestamp": 1798731082,
+      "message_id": 657645976,
+      "message_timestamp": 1798779686,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-31T17:58:35.378723+00:00"
+      "updated_at": "2027-01-01T07:20:42.201624+00:00"
     },
     "pay-per-view": {
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798815600:t> (10:00 ET) Tulsa Shootout",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798729200:t> (10:00 ET) Tulsa Shootout"
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798815600:t> (10:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+          "display_title": "6:00 AM <t:1798851600:t> (20:00 ET) Kill Tony New Years Eve 2026",
           "slot": "PPV 02",
           "slot_norm": "PPV 2",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798851600:t> (20:00 ET) Kill Tony New Years Eve 2026"
         },
         {
-          "display_title": "6:00 AM <t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+          "display_title": "6:00 AM <t:1798862400:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
           "slot": "PPV 03",
           "slot_norm": "PPV 3",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798862400:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
         },
         {
-          "display_title": "6:00 AM <t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+          "display_title": "6:00 AM <t:1798862400:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
           "slot": "PPV 05",
           "slot_norm": "PPV 5",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798776000:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798862400:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
         },
         {
-          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798815600:t> (10:00 ET) Tulsa Shootout",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798729200:t> (10:00 ET) Tulsa Shootout"
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798815600:t> (10:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) GCW Til Infinity 2026",
-          "slot": "PPV B 02",
-          "slot_norm": "PPV B 2",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798765200:t> (20:00 ET) GCW Til Infinity 2026"
-        },
-        {
-          "display_title": "6:00 AM <t:1798736400:t> (12:00 ET) Six Kings Slam",
+          "display_title": "6:00 AM <t:1798822800:t> (12:00 ET) Six Kings Slam",
           "slot": "PPV B 03",
           "slot_norm": "PPV B 3",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798736400:t> (12:00 ET) Six Kings Slam"
-        },
-        {
-          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) Dick Clarks New Yearâ€™s Rockin Eve with Ryan Seacrest",
-          "slot": "PPV D 01",
-          "slot_norm": "PPV D 1",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798765200:t> (20:00 ET) Dick Clarks New Yearâ€™s Rockin Eve with Ryan Seacrest"
-        },
-        {
-          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) New Years Eve Live Nashvilleâ€™s Big Bash",
-          "slot": "PPV D 02",
-          "slot_norm": "PPV D 2",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798765200:t> (20:00 ET) New Years Eve Live Nashvilleâ€™s Big Bash"
-        },
-        {
-          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) CNNâ€™s New Yearâ€™s Eve Live with Anderson Cooper and Andy Cohen",
-          "slot": "PPV D 03",
-          "slot_norm": "PPV D 3",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798765200:t> (20:00 ET) CNNâ€™s New Yearâ€™s Eve Live with Anderson Cooper and Andy Cohen"
-        },
-        {
-          "display_title": "6:00 AM <t:1798729200:t> (10:00 ET) Tulsa Shootout",
-          "slot": "PPV D 04",
-          "slot_norm": "PPV D 4",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798729200:t> (10:00 ET) Tulsa Shootout"
-        },
-        {
-          "display_title": "6:00 AM <t:1798765200:t> (20:00 ET) GCW Til Infinity",
-          "slot": "PPV D 05",
-          "slot_norm": "PPV D 5",
-          "start": "2026-12-31T12:00:00-05:00",
-          "stop": "2027-01-01T00:00:00-05:00",
-          "title": "<t:1798765200:t> (20:00 ET) GCW Til Infinity"
+          "start": "2027-01-01T12:00:00-05:00",
+          "stop": "2027-01-02T00:00:00-05:00",
+          "title": "<t:1798822800:t> (12:00 ET) Six Kings Slam"
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 657378879,
-      "message_timestamp": 1798731080,
+      "message_id": 657645915,
+      "message_timestamp": 1798779676,
       "timezone": "America/New_York",
-      "updated_at": "2026-12-31T17:58:35.769169+00:00"
+      "updated_at": "2027-01-01T07:20:42.279370+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
