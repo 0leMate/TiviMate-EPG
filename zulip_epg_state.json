@@ -226,12 +226,12 @@
       "channel": "pay-per-view",
       "events": [
         {
-          "display_title": "6:00 AM <t:1798815600:t> (10:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798819200:t> (11:00 ET) Tulsa Shootout",
           "slot": "PPV 01",
           "slot_norm": "PPV 1",
           "start": "2027-01-01T12:00:00-05:00",
           "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798815600:t> (10:00 ET) Tulsa Shootout"
+          "title": "<t:1798819200:t> (11:00 ET) Tulsa Shootout"
         },
         {
           "display_title": "6:00 AM <t:1798851600:t> (20:00 ET) Kill Tony New Years Eve 2026",
@@ -258,20 +258,20 @@
           "title": "<t:1798862400:t> (23:00 ET) SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
         },
         {
-          "display_title": "6:00 AM <t:1798815600:t> (10:00 ET) Tulsa Shootout",
+          "display_title": "6:00 AM <t:1798819200:t> (11:00 ET) Tulsa Shootout",
           "slot": "PPV B 01",
           "slot_norm": "PPV B 1",
           "start": "2027-01-01T12:00:00-05:00",
           "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798815600:t> (10:00 ET) Tulsa Shootout"
+          "title": "<t:1798819200:t> (11:00 ET) Tulsa Shootout"
         },
         {
-          "display_title": "6:00 AM <t:1798819200:t> (11:00 ET) Mummers Parade",
+          "display_title": "6:00 AM <t:1798812000:t> (09:00 ET) Hartford Snocross",
           "slot": "PPV B 02",
           "slot_norm": "PPV B 2",
           "start": "2027-01-01T12:00:00-05:00",
           "stop": "2027-01-02T00:00:00-05:00",
-          "title": "<t:1798819200:t> (11:00 ET) Mummers Parade"
+          "title": "<t:1798812000:t> (09:00 ET) Hartford Snocross"
         },
         {
           "display_title": "6:00 AM <t:1798822800:t> (12:00 ET) Six Kings Slam",
@@ -291,10 +291,10 @@
         }
       ],
       "group": "PAY PER VIEW",
-      "message_id": 657845893,
-      "message_timestamp": 1798817434,
+      "message_id": 658017796,
+      "message_timestamp": 1798844454,
       "timezone": "America/New_York",
-      "updated_at": "2027-01-01T16:49:37.149607+00:00"
+      "updated_at": "2027-01-01T23:54:11.823014+00:00"
     },
     "pay-per-view2": {
       "channel": "pay-per-view2",
